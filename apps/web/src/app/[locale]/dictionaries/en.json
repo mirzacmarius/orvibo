@@ -321,6 +321,96 @@
         "title": "Featured projects",
         "lead": "Selected case studies across smart home, hospitality, real estate, and workspace."
       }
+    },
+    "company": {
+      "about": {
+        "meta": {
+          "title": "About us",
+          "description": "ORVIBO has designed and made smart home systems in Shenzhen since 2011: more than 4.5 million households, 500+ real estate projects, 100+ countries and 17 iF Design Awards."
+        },
+        "title": "About us",
+        "lead": "ORVIBO has designed and made smart home systems in Shenzhen since 2011: more than 4.5 million households, 500+ real estate projects, 100+ countries and 17 iF Design Awards."
+      },
+      "contact": {
+        "meta": {
+          "title": "Contact",
+          "description": "Talk to the ORVIBO international team about distribution, projects and product questions."
+        },
+        "title": "Contact",
+        "lead": "Talk to the ORVIBO international team about distribution, projects and product questions."
+      },
+      "partners": {
+        "meta": {
+          "title": "Become a partner",
+          "description": "The ORVIBO partner program for distributors, integrators and installers: Silver, Gold and Platinum levels, with websites, advertising, leads and training."
+        },
+        "title": "Become a partner",
+        "lead": "The ORVIBO partner program for distributors, integrators and installers: Silver, Gold and Platinum levels, with websites, advertising, leads and training."
+      },
+      "projects": {
+        "meta": {
+          "title": "Projects",
+          "description": "ORVIBO smart home projects in Dubai, Ho Chi Minh City, Bangkok, Indonesia, the Philippines, Australia and China: apartments, residences and hotels."
+        },
+        "title": "Projects",
+        "lead": "ORVIBO smart home projects in Dubai, Ho Chi Minh City, Bangkok, Indonesia, the Philippines, Australia and China: apartments, residences and hotels."
+      },
+      "news": {
+        "meta": {
+          "title": "News and insights",
+          "description": "ORVIBO company news and practical guides to smart home systems for distributors, installers, property developers and hotels."
+        },
+        "title": "News and insights",
+        "lead": "ORVIBO company news and practical guides to smart home systems for distributors, installers, property developers and hotels."
+      },
+      "support": {
+        "meta": {
+          "title": "Support",
+          "description": "Download the ORVIBO Home app, read common questions and get service through your local partner or the ORVIBO international team."
+        },
+        "title": "Support",
+        "lead": "Download the ORVIBO Home app, read common questions and get service through your local partner or the ORVIBO international team."
+      },
+      "privacy": {
+        "meta": {
+          "title": "Privacy policy",
+          "description": "How ORVIBO uses the details you send through this website."
+        },
+        "title": "Privacy policy",
+        "lead": "How ORVIBO uses the details you send through this website."
+      },
+      "solutions": {
+        "meta": {
+          "title": "Solutions",
+          "description": "ORVIBO smart home systems for villas, apartment developments and hotels: panels, switches, lighting, curtains, locks, sensors and climate control."
+        },
+        "title": "Solutions",
+        "lead": "ORVIBO smart home systems for villas, apartment developments and hotels: panels, switches, lighting, curtains, locks, sensors and climate control."
+      },
+      "homes": {
+        "meta": {
+          "title": "Smart homes",
+          "description": "Whole-home control for villas and apartments: MixPad panels, smart switches, lighting, curtains, locks and sensors, installed by local partners."
+        },
+        "title": "Smart homes",
+        "lead": "Whole-home control for villas and apartments: MixPad panels, smart switches, lighting, curtains, locks and sensors, installed by local partners."
+      },
+      "developers": {
+        "meta": {
+          "title": "Real estate developers",
+          "description": "Smart home packages for residential developments: locks, MixPad panels, switches and sensors for each unit type, a sample apartment and support through to handover."
+        },
+        "title": "Real estate developers",
+        "lead": "Smart home packages for residential developments: locks, MixPad panels, switches and sensors for each unit type, a sample apartment and support through to handover."
+      },
+      "hospitality": {
+        "meta": {
+          "title": "Hotels",
+          "description": "Guest room control for hotels and serviced apartments: MixPad panels, curtain motors, lighting and air conditioning control with simple scenes."
+        },
+        "title": "Hotels",
+        "lead": "Guest room control for hotels and serviced apartments: MixPad panels, curtain motors, lighting and air conditioning control with simple scenes."
+      }
     }
   },
   "products": {
@@ -816,6 +906,27 @@
     },
     "w300": {
       "title": "ORVIBO Integrated HVAC W300",
+      "tabs": {
+        "overview": "Overview"
+      },
+      "sections": {}
+    },
+    "co_alarm": {
+      "title": "Carbon Monoxide Alarm",
+      "tabs": {
+        "overview": "Overview"
+      },
+      "sections": {}
+    },
+    "gas_sensor": {
+      "title": "Combustible Gas Sensor",
+      "tabs": {
+        "overview": "Overview"
+      },
+      "sections": {}
+    },
+    "photoelectric_alarm": {
+      "title": "Smoke Alarm",
       "tabs": {
         "overview": "Overview"
       },

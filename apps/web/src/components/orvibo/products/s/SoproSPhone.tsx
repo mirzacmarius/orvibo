@@ -88,7 +88,7 @@ const SENSOR = [
  * bedroom scene, the first butler room, sec13 and sec16); so does this one. */
 export function SoproSPhone({ locale, text, base, common }: ProductViewProps) {
   const { t, ts, img, bg, lines } = productPageHelpers(locale, text);
-  const plan = orviboRoutes(base).service("customization");
+  const plan = orviboRoutes(base).contact;
   /** A film, muted and looped while on screen; `words` for the ones redrawn per language. */
   const film = (name: string, className: string, words = false) => {
     const path = words

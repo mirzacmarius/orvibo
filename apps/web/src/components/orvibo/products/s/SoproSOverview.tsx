@@ -79,8 +79,8 @@ export function SoproSOverview({
   common,
 }: ProductViewProps) {
   const { t, ts, img, bg, pseudoBg, lines } = productPageHelpers(locale, text);
-  /** CN's sales-lead buttons lead to the custom solutions page here. */
-  const plan = orviboRoutes(base).service("customization");
+  /** CN's sales-lead buttons lead to the contact page (its inquiry form) here. */
+  const plan = orviboRoutes(base).contact;
   /** One copy of the sec11 voice commands: three rows of chips, the rows spread to one width. */
   const chips = (hidden = false) => (
     <div
