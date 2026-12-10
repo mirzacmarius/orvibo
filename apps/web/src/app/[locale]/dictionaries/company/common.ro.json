@@ -78,5 +78,18 @@
       "text": "Apasă Trimite acolo ca să ajungă la echipa noastră internațională, care răspunde în cel mult o zi lucrătoare. Dacă nu s‑a deschis nicio aplicație de e‑mail, scrie‑ne la {email} sau pe WhatsApp.",
       "again": "Modifică mesajul"
     }
+  },
+  "productPage": {
+    "specs": "Specificații",
+    "family": "Familie",
+    "model": "Model",
+    "app": "Aplicație",
+    "appValue": "ORVIBO Home (iOS, Android)",
+    "datasheet": "Fișă tehnică",
+    "datasheetLink": "Cere fișa tehnică",
+    "datasheetSubject": "Cerere fișă tehnică: {name}",
+    "partnerNote": "Ești deja partener ORVIBO? Documentele tehnice și cazurile de service trec prin Partner Hub.",
+    "partnerLink": "Intră în Partner Hub",
+    "whatsappHello": "Bună ziua, ORVIBO! Mă interesează {name}."
   }
 }

@@ -755,6 +755,126 @@
         "spec": "Specifications"
       },
       "sections": {}
+    },
+    "c1": {
+      "title": "Smart Lock C1",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "camera_s3": {
+      "title": "S3 Outdoor Camera",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "g1_curtain_motor": {
+      "title": "G1 Curtain Motor",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "gauss_q10": {
+      "title": "Gauss Anti-glare Spotlight Q10",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "halo": {
+      "title": "Halo Ceiling Light",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "magic_dot": {
+      "title": "Magic Dot IR Controller",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "mixpad_m5": {
+      "title": "MixPad M5 Smart Panel",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "mixsense_s361": {
+      "title": "MixSense S361 Presence Sensor",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "mixswitch_gauss_ii": {
+      "title": "MixSwitch Gauss II Smart Switch",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "moon": {
+      "title": "Moon Ceiling Light",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "sky_dome_lite": {
+      "title": "Sky Dome Lite Ceiling Light",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "sopro_s0": {
+      "title": "SOPRO S0 Spotlight & Downlight",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "starfield": {
+      "title": "Starfield Ceiling Light",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "touch_pro": {
+      "title": "Touch Pro Smart Switch",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "ts41_thermostat": {
+      "title": "TS41 Three-in-one Thermostat",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
     }
   }
 }

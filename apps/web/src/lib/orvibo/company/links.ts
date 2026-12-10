@@ -7,6 +7,7 @@ const GLOBAL_PRODUCTS: Record<string, { slug: string; family?: string }> = {
   "mixpad-7": { slug: "mixpad_7" },
   "mixpad-10": { slug: "mixpad_7_ultra" },
   "mixpad-12": { slug: "mixpad_x" },
+  "c1-smart-lock": { slug: "c1", family: "locks" },
   "mixpad-m5": { slug: "mixpad_m5", family: "panels" },
   mixswitch: { slug: "mixpad_switch" },
   "mixswitch-gauss-ii": { slug: "mixswitch_gauss_ii", family: "switches" },

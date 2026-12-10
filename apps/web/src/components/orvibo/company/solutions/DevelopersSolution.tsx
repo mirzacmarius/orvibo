@@ -36,7 +36,7 @@ const DEVICE_IMAGES: Record<PlannerDevice, string> = {
   door: "/site/c/p/sensor-door-s.webp",
 };
 
-/** orvibo.ro slug of each device (global-only ones link to their family until built). */
+/** orvibo.ro slug of each device, and the family its link falls back to. */
 const DEVICE_SLUGS: Record<PlannerDevice, [string, string?]> = {
   c1: ["c1", "locks"],
   v5: ["v5"],

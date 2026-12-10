@@ -67,6 +67,21 @@ export const PRODUCT_SLUGS = [
   "roundmirror",
   "p20",
   "mixpad_s",
+  "c1",
+  "camera_s3",
+  "g1_curtain_motor",
+  "gauss_q10",
+  "halo",
+  "magic_dot",
+  "mixpad_m5",
+  "mixsense_s361",
+  "mixswitch_gauss_ii",
+  "moon",
+  "sky_dome_lite",
+  "sopro_s0",
+  "starfield",
+  "touch_pro",
+  "ts41_thermostat",
 ] as const;
 
 export type ProductSlug = (typeof PRODUCT_SLUGS)[number];

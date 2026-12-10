@@ -755,6 +755,126 @@
         "spec": "Specificații"
       },
       "sections": {}
+    },
+    "c1": {
+      "title": "Încuietoare inteligentă C1",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "camera_s3": {
+      "title": "Cameră de exterior S3",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "g1_curtain_motor": {
+      "title": "Motor pentru draperii G1",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "gauss_q10": {
+      "title": "Spot antiorbire Gauss Q10",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "halo": {
+      "title": "Plafonieră Halo",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "magic_dot": {
+      "title": "Controler IR Magic Dot",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "mixpad_m5": {
+      "title": "Panou inteligent MixPad M5",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "mixsense_s361": {
+      "title": "Senzor de prezență MixSense S361",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "mixswitch_gauss_ii": {
+      "title": "Întrerupător inteligent MixSwitch Gauss II",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "moon": {
+      "title": "Plafonieră Moon",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "sky_dome_lite": {
+      "title": "Plafonieră Sky Dome Lite",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "sopro_s0": {
+      "title": "Spot încastrat SOPRO S0",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "starfield": {
+      "title": "Plafonieră Starfield",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "touch_pro": {
+      "title": "Întrerupător inteligent Touch Pro",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
+    },
+    "ts41_thermostat": {
+      "title": "Termostat trei în unu TS41",
+      "tabs": {
+        "overview": "Prezentare",
+        "specs": "Specificații"
+      },
+      "sections": {}
     }
   }
 }

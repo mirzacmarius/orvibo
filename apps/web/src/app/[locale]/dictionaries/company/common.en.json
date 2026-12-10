@@ -78,5 +78,18 @@
       "text": "Press Send there to deliver it to our international team; it replies within one business day. If no email app opened, write to {email} or message us on WhatsApp.",
       "again": "Edit the message"
     }
+  },
+  "productPage": {
+    "specs": "Specifications",
+    "family": "Family",
+    "model": "Model",
+    "app": "App",
+    "appValue": "ORVIBO Home (iOS, Android)",
+    "datasheet": "Datasheet",
+    "datasheetLink": "Request the datasheet",
+    "datasheetSubject": "Datasheet request: {name}",
+    "partnerNote": "Already an ORVIBO partner? Technical documents and after-sales cases go through the Partner Hub.",
+    "partnerLink": "Partner Hub login",
+    "whatsappHello": "Hello ORVIBO, I am interested in {name}."
   }
 }

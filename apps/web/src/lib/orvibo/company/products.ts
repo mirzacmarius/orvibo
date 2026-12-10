@@ -12,8 +12,7 @@ import type { OrviboRoutes } from "../routes";
 
 /**
  * The first slug of each list that has a page: global.orvibo.com's product
- * where orvibo.ro has it (e.g. `touch_pro`, once built), otherwise the
- * closest product it already has.
+ * (e.g. `touch_pro`), otherwise the closest product orvibo.ro has.
  */
 export function pickProducts(choices: string[][]): string[] {
   return choices.flatMap((slugs) => {
