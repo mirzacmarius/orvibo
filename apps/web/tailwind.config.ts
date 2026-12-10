@@ -120,7 +120,7 @@ export default {
           "on-2": "#a4a9af",
           gold: "#b8996a",
           "gold-2": "#d9c39b",
-          "gold-ink": "#8a6d36",
+          "gold-ink": "#806432",
         },
       },
       fontFamily: {
