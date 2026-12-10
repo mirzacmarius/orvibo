@@ -31,7 +31,7 @@ export function FamilyBento({ tiles }: { tiles: BentoTile[] }) {
           >
             <SiteImg
               alt=""
-              className="absolute inset-0 -z-[2] transition-transform duration-[1400ms] ease-ov group-hover:scale-[1.05]"
+              className="absolute inset-0 -z-[2] transition-transform [transition-duration:1400ms] ease-ov group-hover:scale-[1.05]"
               image={tile.image}
               sizes={
                 tile.size
