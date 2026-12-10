@@ -36,6 +36,8 @@ import { DownlightPhone } from "@/components/orvibo/products/downlight/Downlight
 import { DownlightSpec } from "@/components/orvibo/products/downlight/DownlightSpec";
 import { GaosiOverview } from "@/components/orvibo/products/gaosi/GaosiOverview";
 import { GaosiPhone } from "@/components/orvibo/products/gaosi/GaosiPhone";
+import { GasSensorOverview } from "@/components/orvibo/products/gas_sensor/GasSensorOverview";
+import { GasSensorPhone } from "@/components/orvibo/products/gas_sensor/GasSensorPhone";
 import { JidachengOverview } from "@/components/orvibo/products/jidacheng/JidachengOverview";
 import { JidachengPhone } from "@/components/orvibo/products/jidacheng/JidachengPhone";
 import { LightOverview } from "@/components/orvibo/products/light/LightOverview";
@@ -64,6 +66,8 @@ import { MixstationOverview } from "@/components/orvibo/products/mixstation/Mixs
 import { MixstationPhone } from "@/components/orvibo/products/mixstation/MixstationPhone";
 import { MotorDb28Overview } from "@/components/orvibo/products/motor_db28/MotorDb28Overview";
 import { MotorDb28Phone } from "@/components/orvibo/products/motor_db28/MotorDb28Phone";
+import { PhotoelectricAlarmOverview } from "@/components/orvibo/products/photoelectric_alarm/PhotoelectricAlarmOverview";
+import { PhotoelectricAlarmPhone } from "@/components/orvibo/products/photoelectric_alarm/PhotoelectricAlarmPhone";
 import { SoproQOverview } from "@/components/orvibo/products/q/SoproQOverview";
 import { SoproQSpec } from "@/components/orvibo/products/q/SoproQSpec";
 import { Q3Overview } from "@/components/orvibo/products/q3/Q3Overview";
@@ -606,6 +610,22 @@ const definitions: ProductDefinition[] = [
     tabs: [{ id: "overview", label: "Overview" }],
     View: CoAlarmOverview,
     PhoneView: CoAlarmPhone,
+  },
+  {
+    slug: "gas_sensor",
+    title: "Combustible Gas Sensor",
+    rootClass: "gas_sensor",
+    tabs: [{ id: "overview", label: "Overview" }],
+    View: GasSensorOverview,
+    PhoneView: GasSensorPhone,
+  },
+  {
+    slug: "photoelectric_alarm",
+    title: "Smoke Alarm",
+    rootClass: "photoelectric_alarm",
+    tabs: [{ id: "overview", label: "Overview" }],
+    View: PhotoelectricAlarmOverview,
+    PhoneView: PhotoelectricAlarmPhone,
   },
 ];
 

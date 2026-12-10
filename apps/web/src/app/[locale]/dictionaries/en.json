@@ -827,6 +827,20 @@
         "overview": "Overview"
       },
       "sections": {}
+    },
+    "gas_sensor": {
+      "title": "Combustible Gas Sensor",
+      "tabs": {
+        "overview": "Overview"
+      },
+      "sections": {}
+    },
+    "photoelectric_alarm": {
+      "title": "Smoke Alarm",
+      "tabs": {
+        "overview": "Overview"
+      },
+      "sections": {}
     }
   }
 }

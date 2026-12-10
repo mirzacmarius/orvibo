@@ -827,6 +827,20 @@
         "overview": "Prezentare"
       },
       "sections": {}
+    },
+    "gas_sensor": {
+      "title": "Detector de gaz combustibil",
+      "tabs": {
+        "overview": "Prezentare"
+      },
+      "sections": {}
+    },
+    "photoelectric_alarm": {
+      "title": "Detector de fum",
+      "tabs": {
+        "overview": "Prezentare"
+      },
+      "sections": {}
     }
   }
 }

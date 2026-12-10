@@ -76,6 +76,8 @@ export const PRODUCT_SLUGS = [
   "w260",
   "w300",
   "co_alarm",
+  "gas_sensor",
+  "photoelectric_alarm",
 ] as const;
 
 export type ProductSlug = (typeof PRODUCT_SLUGS)[number];
@@ -420,5 +422,15 @@ export const I18N_SOURCE_ROUTES: I18nSourceRoute[] = [
     scope: "product",
     key: "co_alarm",
     cn: "https://www.orvibo.com/cn/product/co_alarm.html",
+  },
+  {
+    scope: "product",
+    key: "gas_sensor",
+    cn: "https://www.orvibo.com/cn/product/gas_sensor.html",
+  },
+  {
+    scope: "product",
+    key: "photoelectric_alarm",
+    cn: "https://www.orvibo.com/cn/product/photoelectric_alarm.html",
   },
 ];
