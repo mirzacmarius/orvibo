@@ -1,0 +1,56 @@
+amends "package://github.com/jdx/hk/releases/download/v2.16.0/hk@2.16.0#/Config.pkl"
+
+// Git hooks, run by hk (https://hk.jdx.dev): `brew install hk`, then `hk install`
+// in this checkout (`bun install` runs it too when hk is on PATH).
+// pre-commit formats and lints the files a commit stages; pre-push runs CI's
+// `checks` job. The build runs only in CI: it takes longer than a hook should.
+
+local code = List("**/*.ts", "**/*.tsx", "**/*.js", "**/*.mjs", "**/*.cjs")
+local served = List("apps/web/public/**")
+
+local format = new Step {
+  glob = code + List("**/*.json", "**/*.jsonc", "**/*.css", "**/*.md", "**/*.yml", "**/*.yaml")
+  exclude = served
+  check = "bun fmt --check {{files}}"
+  fix = "bun fmt {{files}}"
+}
+
+local lint = new Step {
+  glob = code
+  exclude = served
+  depends = List("format")
+  check = "bun run lint:code {{files}} && bun run lint:biome {{files}}"
+  fix = "bun run lint:code --fix {{files}} && bun run lint:biome {{files}}"
+}
+
+hooks {
+  ["pre-commit"] {
+    fix = true
+    stage = true
+    stash = "git"
+    steps {
+      ["format"] = format
+      ["lint"] = lint
+    }
+  }
+  ["pre-push"] {
+    steps {
+      ["ci-checks"] {
+        check = "bun run ci:checks"
+      }
+    }
+  }
+  ["check"] {
+    steps {
+      ["format"] = format
+      ["lint"] = lint
+    }
+  }
+  ["fix"] {
+    fix = true
+    steps {
+      ["format"] = format
+      ["lint"] = lint
+    }
+  }
+}

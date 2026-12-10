@@ -17,7 +17,8 @@ deploys. This file adds what an agent needs on top of that.
 
 ## Before you push
 
-Run the same checks as CI (`.ci/factory.json`):
+Run the same checks as CI (`.ci/factory.json`). With hk installed, the Git hooks in `hk.pkl` format
+and lint the staged files on commit and run `ci:checks` on push; run the build yourself:
 
 ```bash
 bun install --frozen-lockfile

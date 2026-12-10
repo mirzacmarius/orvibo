@@ -9,6 +9,7 @@
   "scripts": {
     "build": "turbo build",
     "clean": "git clean -xdf node_modules",
+    "postinstall": "if command -v hk >/dev/null 2>&1 && [ -d .git ]; then hk install; fi",
     "clean:workspaces": "turbo clean",
     "dev": "turbo dev --parallel",
     "dev:web": "turbo dev --filter=@v1/web",
@@ -17,7 +18,7 @@
     "format:check": "bun fmt --check",
     "lint": "bun run --parallel --no-exit-on-error lint:code lint:biome lint:repo",
     "lint:code": "bunx bun@1.4.5-canary.20261210.1 lint --no-script --type-aware --report-unused-disable-directives --max-warnings=0",
-    "lint:biome": "biome lint .",
+    "lint:biome": "biome lint --no-errors-on-unmatched",
     "lint:repo": "sherif",
     "lint:repo:fix": "sherif --fix",
     "typecheck": "turbo typecheck && bun check -p .ci",
