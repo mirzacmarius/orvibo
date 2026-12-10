@@ -34,16 +34,10 @@ export function T1CSpec({ locale, text, common }: ProductViewProps) {
         </p>
       </div>
       {/* install_sec2 */}
-      <div className="h-[550px] bg-[#f8fafc] text-center">
+      <div className="h-[445px] bg-[#f8fafc] text-center">
         <h2 className="pt-[124px] text-[42px] text-[#2f2f2f] font-normal px-[0.2rem] text-balance">
           {t("install_sec2.install_sec2")}
         </h2>
-        <h3 className="mt-[18px] text-[30px] text-[#2f2f2f] font-normal">
-          {t("install_sec2.install_sec22")}
-        </h3>
-        <p className="mt-[10px] text-[18px] text-[#b2b2b2]">
-          {t("install_sec2.install_sec23")}
-        </p>
         {/* content clear */}
         <div className="mx-auto mt-[86px] w-[1200px] after:invisible after:clear-both after:content-[''] after:h-0">
           <div className="float-left flex w-[33.3333%] text-left">

@@ -4,11 +4,6 @@
     "description": "ORVIBO smart home — integrated HVAC, smart lighting, switches, and whole-home automation."
   },
   "common": {
-    "watchVideo": "Watch video",
-    "learnMore": "Learn more",
-    "visitStore": "Visit a store",
-    "playVideo": "Play video",
-    "language": "Language",
     "productDisclaimer": "Product images, videos and screen content on this page are for illustration only. The actual product (including but not limited to its appearance, color and size) and what its screen shows (including but not limited to backgrounds, interface, pictures and videos) may differ slightly; the actual product prevails.\nFigures on this page are theoretical values from ORVIBO's internal laboratory, measured in specific test environments (see the notes for each item). Actual results may vary slightly with the individual unit, software version, conditions of use and environment.\nBecause production batches and supply change over time, ORVIBO may update the text, images and other content on this page at any time so that it matches the actual product's performance, specifications, ratings and components.",
     "productDisclaimerNoNotice": "Where such changes are necessary, they may be made without separate notice.",
     "productSpecTitle": "Specifications",
@@ -27,32 +22,6 @@
     "notFound": {
       "title": "Page not found",
       "description": "The page you're looking for doesn't exist or has moved."
-    }
-  },
-  "nav": {
-    "home": "Home",
-    "wholeHome": "Smarthome",
-    "products": "Products",
-    "business": "Business",
-    "explore": "Explore+",
-    "about": "About us",
-    "dealer": "Dealer program",
-    "estate": "Real estate projects",
-    "company": "Company profile",
-    "culture": "Culture",
-    "careers": "Careers",
-    "contact": "Contact us",
-    "categories": {
-      "0": "Integrated HVAC",
-      "1": "Smart panels",
-      "2": "Smart switches",
-      "3": "Smart locks",
-      "4": "Smart lighting",
-      "5": "Smart curtains",
-      "6": "Security sensors",
-      "7": "Smart community",
-      "8": "Ecosystem & appliances",
-      "9": "Appliance control"
     }
   },
   "navProducts": {
@@ -109,84 +78,6 @@
     "roundmirror": "Smart Round Mirror",
     "xiaofang": "Xiaofang Smart Remote",
     "s30c": "S30c Smart Plug"
-  },
-  "hero": {
-    "headline": "ORVIBO Smart Home",
-    "subheadline": "Integrated HVAC | Smart lighting | Smart switches",
-    "tagline": "AI defines the life you aspire to"
-  },
-  "highlights": {
-    "switch": "Gauss Smart Switch",
-    "switchTagline": "Five-way interaction, flagship control",
-    "mixPad": "MixPad 10 Smart Panel",
-    "mixPadTagline": "Intelligence and design in balance",
-    "lighting": "Cangqiong Pro Natural Light",
-    "lightingTagline": "Redefining living-room aesthetics"
-  },
-  "productGrid": {
-    "title": "Products",
-    "curtain3d": "3D Light & Shadow Smart Curtain",
-    "spotlightS5": "Smart Spotlight S5",
-    "daofeng": "Blade Ultra-thin Magnetic Track Light",
-    "lockV5": "Smart Lock V5",
-    "bauhausLight": "Bauhaus Smart Ambient Lights"
-  },
-  "store": {
-    "title": "ORVIBO Smart Home Experience Store",
-    "body": "Book a visit to our experience center and discover quality living shaped by technology and design."
-  },
-  "cards": {
-    "partnership": {
-      "title": "Partnership",
-      "desc": "Share the trillion-yuan IoT era with us"
-    },
-    "custom": {
-      "title": "Custom solutions",
-      "desc": "Get a tailored smart-home plan quickly"
-    },
-    "cases": {
-      "title": "Featured projects",
-      "desc": "Trusted by more than 3.5 million homes worldwide"
-    }
-  },
-  "videos": {
-    "sectionTitle": "Video center",
-    "items": {
-      "mixstation": "ORVIBO Integrated HVAC",
-      "tvc": "ORVIBO brand film",
-      "sopro": "SOPRO lighting film",
-      "s5": "Smart Spotlight S5",
-      "wholeHome": "ORVIBO whole-home smart film"
-    }
-  },
-  "footer": {
-    "applyRealEstate": "Apply for real estate partnership",
-    "applyDealer": "Apply for dealer partnership",
-    "recommendedProducts": "Featured products",
-    "aboutUs": "About us",
-    "business": "Business",
-    "support": "Support",
-    "channels": "Where to buy",
-    "news": "News",
-    "contactUs": "Contact us",
-    "phone": "400-060-6050 ( 09:00 ~ 20:00 )",
-    "onlineService": "Online support",
-    "mixpadX": "MixPad 12 Smart Panel",
-    "mixpadElf": "MixPad Elf Switch (Gateway)",
-    "soproS": "SOPRO Smart Lighting S Series",
-    "soproQ": "SOPRO Smart Lighting Q Series",
-    "customization": "Custom solutions",
-    "cases": "Featured projects",
-    "zhijiayi": "Zhijiayi",
-    "orviboHome": "ORVIBO Home app",
-    "tmall": "Tmall flagship store",
-    "jd": "JD flagship store",
-    "offlineStore": "Offline stores",
-    "press": "News",
-    "conference": "Product launches",
-    "copyright": "Copyright © 2014–2023 Shenzhen ORVIBO Technology Co., Ltd. All rights reserved.",
-    "privacy": "Privacy policy",
-    "investmentNotice": "Investment involves risk; partnership requires due diligence."
   },
   "pages": {
     "product": {

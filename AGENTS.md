@@ -7,15 +7,17 @@ deploys. This file adds what an agent needs on top of that.
 
 - `apps/web` is the only deployed app: the ORVIBO site at https://www.orvibo.ro
   (port 3001 in development, start it with `bun dev:web`).
-- `apps/app` (port 3000), `packages/backend` (Convex) and `packages/email` are
-  leftovers from the Create v1 starter. They are not deployed and the site does
-  not import them. Do not wire the site to Convex.
-- Bun 1.3.14 is the package manager (`packageManager` in `package.json`). Do not use
-  npm, yarn or pnpm, and keep `bun.lock` in sync (`bun install`).
+- The other workspaces serve the site: `packages/ui` (shadcn/ui components and
+  the Tailwind preset), `packages/analytics` with `packages/logger` (OpenPanel)
+  and `tooling/typescript` (shared TypeScript configs).
+- Bun 1.4.5 is the package manager (`packageManager` in `package.json`; the
+  `installCommand` in `apps/web/vercel.json` and `.github/workflows/check.yml` pin the
+  same version, and heavy's hosts need it installed). Do not use npm, yarn or pnpm,
+  and keep `bun.lock` in sync (`bun install`).
 
 ## Before you push
 
-Run the same checks as CI (`.github/workflows/check.yml`):
+Run the same checks as CI (`.ci/factory.json`):
 
 ```bash
 bun install --frozen-lockfile
@@ -23,6 +25,11 @@ bun run lint
 bun run typecheck
 bunx turbo run build --filter=@v1/web
 ```
+
+CI is heavy on Marius's Mac (see README, "Checks"): it runs the checks of `.ci/factory.json` on each
+open PR into `main` and posts the commit status `ci-cd/gate`. Read it with
+`gh api repos/mirzacmarius/orvibo/commits/<sha>/status`. A new check goes in `.ci/factory.json`. A
+`pending` that lasts means the Mac is asleep or off: say so instead of waiting.
 
 The web build needs no environment variables. If `tsc` reports missing modules
 under `apps/web/.next/types` after you delete a route, remove `apps/web/.next`
@@ -32,17 +39,13 @@ under `apps/web/.next/types` after you delete a route, remove `apps/web/.next`
 
 - `apps/web` reads only optional variables: `NEXT_PUBLIC_ORVIBO_ASSETS_URL`,
   `ORVIBO_ASSETS_ORIGIN` and `NEXT_PUBLIC_OPENPANEL_CLIENT_ID`. See the README.
-- `apps/app` validates its env with `@t3-oss/env-nextjs` and needs
-  `NEXT_PUBLIC_CONVEX_URL`. Turborepo runs in strict env mode, so
-  `SKIP_ENV_VALIDATION` does not reach `next build` when you run it through turbo.
-- The Convex backend dev script (`packages/backend/scripts/convex-dev.mjs`) needs an
-  interactive login or `CONVEX_DEPLOY_KEY`; without either it skips and exits 0.
+- Turborepo runs in strict env mode: a build sees only the variables listed in
+  `turbo.json`, `NEXT_PUBLIC_*` variables and a few system ones.
 
 ## Gotchas in `apps/web`
 
-- **Copy** belongs in `src/app/[locale]/dictionaries/en.json`, read through the
-  helpers in `dictionaries.ts`. Run `bun run orvibo:extract-i18n` to refresh the
-  CN/global source report in `dictionaries/i18n-extract-report.json`. The site
+- **Copy** belongs in `src/app/[locale]/dictionaries/ro.json` and `en.json`
+  (same keys in both), read through the helpers in `dictionaries.ts`. The site
   chrome and the new-look pages (header, footer, home, Produse, coming soon, 404)
   read `dictionaries/site.<locale>.json` through `getSiteCopy()` in
   `src/lib/orvibo/siteCopy.ts`; both files keep the same keys.

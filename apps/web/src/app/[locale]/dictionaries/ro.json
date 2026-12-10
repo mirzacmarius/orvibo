@@ -4,11 +4,6 @@
     "description": "Casa inteligentă ORVIBO: climatizare integrată, iluminat inteligent, întrerupătoare și automatizarea întregii locuințe."
   },
   "common": {
-    "watchVideo": "Vezi videoclipul",
-    "learnMore": "Află mai multe",
-    "visitStore": "Vizitează un magazin",
-    "playVideo": "Redă videoclipul",
-    "language": "Limba",
     "productDisclaimer": "Imaginile, videoclipurile și conținutul ecranelor de pe această pagină au doar rol ilustrativ. Produsul real (inclusiv, dar fără a se limita la aspect, culoare și dimensiuni) și ce afișează ecranul său (inclusiv, dar fără a se limita la fundaluri, interfață, imagini și videoclipuri) pot diferi ușor; produsul real este cel de referință.\nDatele de pe această pagină sunt valori teoretice din laboratorul intern ORVIBO, măsurate în condiții de testare specifice (vezi notele fiecărui punct). În utilizarea reală pot apărea mici diferențe, în funcție de exemplar, versiunea software, condițiile de utilizare și mediu.\nDeoarece loturile de producție și aprovizionarea se schimbă în timp, ORVIBO poate actualiza oricând textele, imaginile și celelalte conținuturi de pe această pagină, pentru a corespunde performanțelor, specificațiilor, parametrilor și componentelor reale ale produsului.",
     "productDisclaimerNoNotice": "Când astfel de modificări sunt necesare, ele pot fi făcute fără o notificare separată.",
     "productSpecTitle": "Specificații",
@@ -27,32 +22,6 @@
     "notFound": {
       "title": "Pagina nu a fost găsită",
       "description": "Pagina pe care o cauți nu există sau a fost mutată."
-    }
-  },
-  "nav": {
-    "home": "Acasă",
-    "wholeHome": "Casa inteligentă",
-    "products": "Produse",
-    "business": "Parteneriate",
-    "explore": "Explorează+",
-    "about": "Despre noi",
-    "dealer": "Program pentru distribuitori",
-    "estate": "Proiecte imobiliare",
-    "company": "Despre companie",
-    "culture": "Cultura noastră",
-    "careers": "Cariere",
-    "contact": "Contact",
-    "categories": {
-      "0": "Climatizare integrată",
-      "1": "Panouri inteligente",
-      "2": "Întrerupătoare inteligente",
-      "3": "Încuietori inteligente",
-      "4": "Iluminat inteligent",
-      "5": "Draperii inteligente",
-      "6": "Securitate și senzori",
-      "7": "Comunitate inteligentă",
-      "8": "Ecosistem și electrocasnice",
-      "9": "Controlul electrocasnicelor"
     }
   },
   "navProducts": {
@@ -109,84 +78,6 @@
     "roundmirror": "Oglindă inteligentă rotundă",
     "xiaofang": "Telecomandă inteligentă Xiaofang",
     "s30c": "Priză inteligentă S30c"
-  },
-  "hero": {
-    "headline": "Casa inteligentă ORVIBO",
-    "subheadline": "Climatizare integrată | Iluminat inteligent | Întrerupătoare inteligente",
-    "tagline": "Inteligența artificială dă formă vieții la care aspiri"
-  },
-  "highlights": {
-    "switch": "Întrerupător inteligent Gauss",
-    "switchTagline": "Cinci moduri de interacțiune, control de top",
-    "mixPad": "Panou inteligent MixPad 10",
-    "mixPadTagline": "Inteligență și design în echilibru",
-    "lighting": "Lumină naturală Cangqiong Pro",
-    "lightingTagline": "O nouă estetică pentru living"
-  },
-  "productGrid": {
-    "title": "Produse",
-    "curtain3d": "Draperie inteligentă 3D Lumină și Umbră",
-    "spotlightS5": "Spot inteligent S5",
-    "daofeng": "Lampă pe șină magnetică ultrasubțire Blade",
-    "lockV5": "Încuietoare inteligentă V5",
-    "bauhausLight": "Lumini ambientale inteligente Bauhaus"
-  },
-  "store": {
-    "title": "Magazinul de experiență ORVIBO Smart Home",
-    "body": "Programează o vizită în centrul nostru de experiență și descoperă un stil de viață modelat de tehnologie și design."
-  },
-  "cards": {
-    "partnership": {
-      "title": "Parteneriate",
-      "desc": "Construiește alături de noi viitorul IoT"
-    },
-    "custom": {
-      "title": "Soluții personalizate",
-      "desc": "Primește rapid un proiect de casă inteligentă făcut pentru tine"
-    },
-    "cases": {
-      "title": "Proiecte reprezentative",
-      "desc": "Aleasă de peste 3,5 milioane de locuințe din întreaga lume"
-    }
-  },
-  "videos": {
-    "sectionTitle": "Centrul video",
-    "items": {
-      "mixstation": "Climatizare integrată ORVIBO",
-      "tvc": "Filmul de brand ORVIBO",
-      "sopro": "Filmul iluminatului SOPRO",
-      "s5": "Spot inteligent S5",
-      "wholeHome": "Casa inteligentă completă ORVIBO"
-    }
-  },
-  "footer": {
-    "applyRealEstate": "Solicită un parteneriat imobiliar",
-    "applyDealer": "Solicită un parteneriat de distribuție",
-    "recommendedProducts": "Produse recomandate",
-    "aboutUs": "Despre noi",
-    "business": "Parteneriate",
-    "support": "Asistență",
-    "channels": "De unde cumperi",
-    "news": "Noutăți",
-    "contactUs": "Contact",
-    "phone": "400-060-6050 ( 09:00 ~ 20:00 )",
-    "onlineService": "Asistență online",
-    "mixpadX": "Panou inteligent MixPad 12",
-    "mixpadElf": "Întrerupător MixPad Elf (gateway)",
-    "soproS": "Iluminat inteligent SOPRO, seria S",
-    "soproQ": "Iluminat inteligent SOPRO, seria Q",
-    "customization": "Soluții personalizate",
-    "cases": "Proiecte reprezentative",
-    "zhijiayi": "Zhijiayi",
-    "orviboHome": "Aplicația ORVIBO Home",
-    "tmall": "Magazinul oficial Tmall",
-    "jd": "Magazinul oficial JD",
-    "offlineStore": "Magazine fizice",
-    "press": "Noutăți",
-    "conference": "Lansări de produse",
-    "copyright": "Copyright © 2014–2023 Shenzhen ORVIBO Technology Co., Ltd. Toate drepturile rezervate.",
-    "privacy": "Politica de confidențialitate",
-    "investmentNotice": "Investițiile implică riscuri; un parteneriat cere o analiză atentă."
   },
   "pages": {
     "product": {
