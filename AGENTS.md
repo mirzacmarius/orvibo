@@ -11,9 +11,9 @@ deploys. This file adds what an agent needs on top of that.
   leftovers from the Create v1 starter. They are not deployed and the site does
   not import them. Do not wire the site to Convex.
 - Bun 1.4.5 is the package manager (`packageManager` in `package.json`; the
-  `installCommand` in `apps/web/vercel.json` and `.github/workflows/check.yml` pin the
-  same version, and heavy's hosts need it installed). Do not use npm, yarn or pnpm,
-  and keep `bun.lock` in sync (`bun install`).
+  `installCommand` in `apps/web/vercel.json` pins the same version, and heavy's hosts
+  need it installed). Do not use npm, yarn or pnpm, and keep `bun.lock` in sync
+  (`bun install`).
 
 ## Before you push
 
