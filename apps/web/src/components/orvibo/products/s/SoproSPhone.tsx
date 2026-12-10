@@ -646,10 +646,8 @@ export function SoproSPhone({ locale, text, base, common }: ProductViewProps) {
           >
             {t("sec15.title")}
           </ProductReveal>
-          <div
-            className="bg-center mt-[0.84rem] bg-no-repeat bg-cover bg-black relative w-full h-[10.8rem]"
-            style={bg(`${PIC}/sec14_bg-89de5c4622.webp`)}
-          >
+          {/* orvibo.com's background picture (sec14_bg) was never saved, so plain black. */}
+          <div className="mt-[0.84rem] bg-black relative w-full h-[10.8rem]">
             <div className="absolute left-1/2 top-0 -translate-x-1/2 w-[6.9rem] h-full flex">
               <div className="mr-[0.2rem] w-[2.24rem]">
                 {(
