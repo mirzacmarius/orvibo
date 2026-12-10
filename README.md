@@ -43,7 +43,7 @@ locally. See "Media and the CDN" below.
 
 ```bash
 bun run lint                          # Biome + sherif
-bun run typecheck                     # tsc in every package that has a typecheck script
+bun run typecheck                     # bun check (TypeScript 7) in every package that has a typecheck script
 bunx turbo run build --filter=@v1/web # production build of the site
 ```
 
