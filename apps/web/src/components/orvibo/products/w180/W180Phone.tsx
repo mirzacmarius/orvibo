@@ -1110,7 +1110,7 @@ export function W180Phone({ locale, text }: ProductViewProps) {
             )}
             style={spot(2.16, 10.89)}
           >
-            {t("s17.hotline")}
+            {t("s17.support")}
           </p>
           <p
             className={cn(

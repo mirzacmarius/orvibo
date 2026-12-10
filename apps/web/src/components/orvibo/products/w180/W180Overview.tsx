@@ -1346,7 +1346,7 @@ export function W180Overview({ locale, text, common }: ProductViewProps) {
                 CENTRE,
               )}
             >
-              {t("s17.hotline")}
+              {t("s17.support")}
             </p>
             <p
               className={cn(
