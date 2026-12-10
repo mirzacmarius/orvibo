@@ -24,6 +24,28 @@ export const SERVICE_SLUGS = ["customization", "case"] as const;
 
 export type ServiceSlug = (typeof SERVICE_SLUGS)[number];
 
+/** Company pages, at the same paths as on global.orvibo.com. */
+export const COMPANY_SLUGS = [
+  "about",
+  "contact",
+  "partners",
+  "projects",
+  "news",
+  "support",
+  "privacy",
+  "solutions",
+  "homes",
+  "developers",
+  "hospitality",
+] as const;
+
+export type CompanySlug = (typeof COMPANY_SLUGS)[number];
+
+/** Pages under `/solutions/`. */
+export const SOLUTION_SLUGS = ["homes", "developers", "hospitality"] as const;
+
+export type SolutionSlug = (typeof SOLUTION_SLUGS)[number];
+
 export const PRODUCT_SLUGS = [
   "mixstation",
   "mixpad_7",
@@ -84,6 +106,10 @@ export type ProductSlug = (typeof PRODUCT_SLUGS)[number];
 
 export function isAboutSlug(value: string): value is AboutSlug {
   return (ABOUT_SLUGS as readonly string[]).includes(value);
+}
+
+export function isSolutionSlug(value: string): value is SolutionSlug {
+  return (SOLUTION_SLUGS as readonly string[]).includes(value);
 }
 
 export function isServiceSlug(value: string): value is ServiceSlug {

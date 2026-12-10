@@ -1,6 +1,9 @@
 import { DEFAULT_LOCALE, splitLocalePath } from "@/lib/orvibo/i18n";
-import { redirectLegacyOrviboPath } from "@/lib/orvibo/routes";
-import { NextResponse, type NextRequest } from "next/server";
+import {
+  redirectLegacyOrviboPath,
+  redirectMovedOrviboPath,
+} from "@/lib/orvibo/routes";
+import { type NextRequest, NextResponse } from "next/server";
 
 function isPublicFile(pathname: string) {
   if (pathname.startsWith("/favicon")) return true;
@@ -19,8 +22,11 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  const legacyPath = redirectLegacyOrviboPath(pathname);
-  if (legacyPath && legacyPath !== pathname) {
+  // `.html` paths and the orvibo.com/cn company pages that global.orvibo.com
+  // replaced, both in one redirect.
+  const canonicalPath = redirectLegacyOrviboPath(pathname) ?? pathname;
+  const legacyPath = redirectMovedOrviboPath(canonicalPath) ?? canonicalPath;
+  if (legacyPath !== pathname) {
     const url = request.nextUrl.clone();
     const hashIndex = legacyPath.indexOf("#");
     if (hashIndex >= 0) {

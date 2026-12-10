@@ -715,7 +715,7 @@ export function MixpadPlusOverview({
               />
             </OrviboWatchTrigger>
             <Link
-              href={orviboRoutes(base).estateCooperation}
+              href={orviboRoutes(base).contact}
               className="relative ml-[0.26rem] h-[0.4rem] min-w-[1.5rem] overflow-hidden rounded-[4px] bg-[#0d7fef] px-[0.24rem] text-center text-white before:absolute before:inset-y-0 before:left-0 before:w-0 before:bg-[#359ffc] before:transition-[width] before:duration-300 before:content-[''] hover:before:w-full"
             >
               <span className="relative z-[1]">{t("banner.applyNow")}</span>

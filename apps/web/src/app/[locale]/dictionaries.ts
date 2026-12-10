@@ -3,6 +3,7 @@ import "server-only";
 import { type Locale, isLocale } from "@/lib/orvibo/i18n";
 import type {
   AboutSlug,
+  CompanySlug,
   PageKey,
   ProductSlug,
   ServiceSlug,
@@ -156,6 +157,7 @@ export type Dictionary = {
     exploreConference: PageCopy;
     about: Record<AboutSlug, PageCopy>;
     services: Record<ServiceSlug, PageCopy>;
+    company: Record<CompanySlug, PageCopy>;
   };
   products: Record<ProductSlug, ProductCopy>;
 };
@@ -195,6 +197,13 @@ export function getServicePageCopy(
   return dict.pages.services[slug];
 }
 
+export function getCompanyPageCopy(
+  dict: Dictionary,
+  slug: CompanySlug,
+): PageCopy {
+  return dict.pages.company[slug];
+}
+
 export function getProductCopy(
   dict: Dictionary,
   slug: string,
@@ -209,4 +218,11 @@ export function formatPageTitle(pageTitle: string): string {
 }
 
 export { isLocale };
-export type { AboutSlug, Locale, PageKey, ProductSlug, ServiceSlug };
+export type {
+  AboutSlug,
+  CompanySlug,
+  Locale,
+  PageKey,
+  ProductSlug,
+  ServiceSlug,
+};
