@@ -1,8 +1,8 @@
+import type { ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import type { ReactNode } from "react";
 import { KeyGlyph, P20_PICS } from "./P20Overview";
 import { P20_WORDS } from "./pictureWords";
 
@@ -37,7 +37,7 @@ function TextCard({ title, desc }: { title: ReactNode; desc: ReactNode }) {
 export function P20Phone({ locale, text, common }: ProductViewProps) {
   const { t, ts, bg, pseudoBg, lines } = productPageHelpers(locale, text);
   // Desktop line breaks, dropped on a phone's narrow column.
-  const flat = (key: string) => ts(key).replace(/\n/g, " ");
+  const flat = (key: string) => ts(key).replaceAll("\n", " ");
   const gold =
     "font-bold bg-[image:linear-gradient(299deg,rgb(255,243,228)_0px,rgb(212,191,166)_46%,rgb(212,191,166)_56%,rgb(255,249,242)_86%,rgb(253,233,208)_100%)] bg-clip-text [-webkit-text-fill-color:transparent]";
 
@@ -227,7 +227,7 @@ export function P20Phone({ locale, text, common }: ProductViewProps) {
                   key={n}
                   className="rounded-full bg-[#31445b] px-[0.24rem] py-[0.08rem] text-[0.22rem] leading-[1.5]"
                 >
-                  {ts(`sec15.dialog_item${n}`).replace(/\n/g, " ")}
+                  {ts(`sec15.dialog_item${n}`).replaceAll("\n", " ")}
                 </li>
               ),
             )}

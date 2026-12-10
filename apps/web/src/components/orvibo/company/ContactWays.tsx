@@ -1,5 +1,5 @@
-import { ORVIBO_CONTACT, whatsappLink } from "@/lib/orvibo/company/contact";
 import { cn } from "@v1/ui/utils";
+import { ORVIBO_CONTACT, whatsappLink } from "@/lib/orvibo/company/contact";
 import { MailIcon, PinIcon, WhatsAppIcon } from "./icons";
 import { Eyebrow } from "./parts";
 

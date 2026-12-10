@@ -30,15 +30,15 @@ export function UploadInput({
     <input
       ref={fileInputRef}
       type="file"
-      onChange={async (event) => {
+      onChange={(event) => {
         if (!event.target.files) {
           return;
         }
-        const files = Array.from(event.target.files);
+        const files = [...event.target.files];
         if (files.length === 0) {
           return;
         }
-        startUpload(files);
+        void startUpload(files);
       }}
       {...props}
     />

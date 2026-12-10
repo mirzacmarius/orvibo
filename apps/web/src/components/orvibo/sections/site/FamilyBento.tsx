@@ -1,8 +1,8 @@
-import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { cn } from "@v1/ui/utils";
 import NextLink from "next/link";
-import { ArrowIcon } from "../../ui/icons";
+import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { SiteImg } from "./SiteImg";
+import { ArrowIcon } from "../../ui/icons";
 
 export interface BentoTile {
   href: string;

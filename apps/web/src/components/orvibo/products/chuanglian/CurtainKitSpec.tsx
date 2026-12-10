@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { ProductMoreToggle } from "@/components/orvibo/product/ProductMoreToggle";
 import {
   TextImage,
@@ -5,7 +6,6 @@ import {
 } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import type { ReactNode } from "react";
 
 /** One diagram of the install guide: its picture, height and title offset. */
 export interface CurtainKitGuidePart {
@@ -132,7 +132,7 @@ export function CurtainKitSpec({
                     {cells.map((cell, index) => (
                       <td
                         // The cells are fixed columns of a fixed row.
-                        // biome-ignore lint/suspicious/noArrayIndexKey: see above.
+                        // eslint-disable-next-line react/no-array-index-key -- see above.
                         key={index}
                         className="border border-[#cccccc]"
                       >

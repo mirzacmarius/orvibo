@@ -478,7 +478,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.stepless_brightness_and_color",
-        x: 50.0,
+        x: 50,
         y: 28.414,
         align: "center",
         size: 2.6667,
@@ -486,7 +486,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.all_in_one_design",
-        x: 50.0,
+        x: 50,
         y: 30.781,
         align: "center",
         size: 2.6667,
@@ -494,7 +494,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.control_from_the_app",
-        x: 50.0,
+        x: 50,
         y: 33.149,
         align: "center",
         size: 2.6667,
@@ -502,7 +502,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.group_control_smart_lighting",
-        x: 50.0,
+        x: 50,
         y: 35.517,
         align: "center",
         size: 2.6667,
@@ -623,7 +623,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.quiet_reading_time",
-        x: 4.0,
+        x: 4,
         y: 87.431,
         align: "left",
         size: 3.8667,
@@ -650,7 +650,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.bright_4500_k_white_2",
-        x: 4.0,
+        x: 4,
         y: 91.981,
         align: "left",
         size: 2.9333,
@@ -659,7 +659,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.if_infringing_contact_us",
-        x: 50.0,
+        x: 50,
         y: 97.493,
         align: "center",
         size: 2.8,
@@ -812,7 +812,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.if_infringing_contact_us",
-        x: 60.0,
+        x: 60,
         y: 43.258,
         align: "left",
         size: 1.9333,
@@ -885,7 +885,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.wire_and_fit_the_2",
-        x: 54.0,
+        x: 54,
         y: 90.315,
         align: "center",
         size: 2.1333,

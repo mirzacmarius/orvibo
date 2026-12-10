@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { QuoteBuilder } from "@/components/orvibo/company/QuoteBuilder";
 import {
   Band,
@@ -27,7 +28,6 @@ import {
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { SITE_URL } from "@/lib/orvibo/site";
 import { getSiteCopy } from "@/lib/orvibo/siteCopy";
-import { notFound } from "next/navigation";
 import { getDictionary, getProductCopy, isLocale } from "../dictionaries";
 
 export const generateMetadata = companyMetadata("store", "/store");

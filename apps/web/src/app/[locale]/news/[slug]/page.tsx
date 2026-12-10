@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { CompanyContactBand } from "@/components/orvibo/company/CompanyContactBand";
 import {
   ArticleAside,
@@ -17,8 +19,6 @@ import { copyImage } from "@/lib/orvibo/company/media";
 import { LOCALES, type Locale, isLocale } from "@/lib/orvibo/i18n";
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { localeAlternates } from "@/lib/orvibo/site";
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
 import { formatPageTitle } from "../../dictionaries";
 
 interface ArticlePageProps {

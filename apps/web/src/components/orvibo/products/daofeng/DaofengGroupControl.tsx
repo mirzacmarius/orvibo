@@ -1,7 +1,7 @@
 "use client";
 
-import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { useEffect, useRef, useState } from "react";
+import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 
 /** Height of the sticky product bar the film stops under. */
 const NAV_HEIGHT = 50;

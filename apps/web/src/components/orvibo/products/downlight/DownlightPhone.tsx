@@ -313,7 +313,7 @@ export function DownlightPhone({ locale, text, common }: ProductViewProps) {
         </div>
         {/* data_source_tips */}
         <section className="pt-[0.5rem] pr-[0.46rem] pb-[0.8rem] pl-[0.6rem] flex text-[0.192rem] leading-[1.6em] text-black/60 bg-white">
-          <div className="shrink-0">{"*"}</div>
+          <div className="shrink-0">*</div>
           <div className="flex-1">{t("m.labNote")}</div>
         </section>
       </div>

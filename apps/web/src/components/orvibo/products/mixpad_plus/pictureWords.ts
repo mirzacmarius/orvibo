@@ -70,7 +70,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.shading",
-        x: 35.0,
+        x: 35,
         y: 66.84,
         align: "center",
         size: 0.5573,

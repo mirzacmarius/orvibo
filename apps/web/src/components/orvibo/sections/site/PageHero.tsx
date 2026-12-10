@@ -1,7 +1,7 @@
-import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { cn } from "@v1/ui/utils";
 import NextLink from "next/link";
 import type { ReactNode } from "react";
+import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { SiteImg } from "./SiteImg";
 
 export interface Crumb {
@@ -22,6 +22,7 @@ export function Crumbs({
     <nav aria-label={label} className={className}>
       <ol className="flex flex-wrap gap-[8px] text-[14px] leading-[1.4]">
         {items.map((item, index) => (
+          // eslint-disable-next-line react/no-array-index-key -- a breadcrumb trail is fixed per page; labels may repeat
           <li className="flex gap-[8px]" key={`${item.label}-${index}`}>
             {index > 0 ? (
               <span aria-hidden="true" className="opacity-50">

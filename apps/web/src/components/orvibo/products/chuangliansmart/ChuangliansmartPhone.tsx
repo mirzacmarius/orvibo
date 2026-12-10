@@ -1,6 +1,6 @@
+import Image from "next/image";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 
 const PHONE = "/orvibo/products/chuangliansmart/phone";
 const DESK = "/guanwang_second/front/images/products/chuangliansmart";

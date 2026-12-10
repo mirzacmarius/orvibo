@@ -1,9 +1,9 @@
+import Image from "next/image";
 import { ProductFocusCarousel } from "@/components/orvibo/product/ProductFocusCarousel";
 import { ProductStickyScene } from "@/components/orvibo/product/ProductStickyScene";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 /**

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { ProductFocusCarousel } from "@/components/orvibo/product/ProductFocusCarousel";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
@@ -5,7 +6,6 @@ import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import { localizedAssetPath } from "@/lib/orvibo/localizedAsset";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function CurtainMotorOverview({
@@ -13,7 +13,7 @@ export function CurtainMotorOverview({
   text,
   common,
 }: ProductViewProps) {
-  const { t, img, bg, lines } = productPageHelpers(locale, text);
+  const { t, img, lines } = productPageHelpers(locale, text);
 
   return (
     <div className="font-orvibo text-[16px] leading-[1.6] text-[#666666]">

@@ -258,7 +258,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.u_shaped_and_trapezoid",
-        x: 50.0,
+        x: 50,
         y: 90.563,
         align: "center",
         size: 1.4167,
@@ -319,7 +319,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.it_can_also_go",
-        x: 87.0,
+        x: 87,
         y: 61.962,
         align: "left",
         size: 1.0417,
@@ -335,7 +335,7 @@ export const DESKTOP_WORDS = {
         color: "#2b2b2b",
         leading: 1.3,
         pill: {
-          height: 3.0,
+          height: 3,
           padX: 2.5,
           radius: 1.5,
           fill: "#efefef",
@@ -350,14 +350,14 @@ export const DESKTOP_WORDS = {
         color: "#2b2b2b",
         leading: 1.3,
         pill: {
-          height: 3.0,
+          height: 3,
           padX: 2.5,
           radius: 1.5,
           fill: "#efefef",
         },
         en: {
           pill: {
-            height: 3.0,
+            height: 3,
             padX: 2.8621,
             radius: 1.5,
             fill: "#efefef",
@@ -366,7 +366,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.note_shown_with_one",
-        x: 50.0,
+        x: 50,
         y: 91.047,
         align: "center",
         size: 1.5,
@@ -489,7 +489,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.measure_ab_h1_h2",
-        x: 50.0,
+        x: 50,
         y: 87.748,
         align: "center",
         size: 1.3333,
@@ -871,7 +871,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.motor_drive_back_end",
-        x: 25.0,
+        x: 25,
         y: 97.953,
         align: "center",
         size: 2.6562,
@@ -896,7 +896,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.orvibo_home",
-        x: 50.0,
+        x: 50,
         y: 25.8,
         align: "center",
         size: 2.1094,
@@ -906,7 +906,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.download_and_install_the",
-        x: 50.0,
+        x: 50,
         y: 36.569,
         align: "center",
         size: 2.9688,
@@ -915,7 +915,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.pair_it_with_the",
-        x: 50.0,
+        x: 50,
         y: 64.08,
         align: "center",
         size: 2.9688,
@@ -924,7 +924,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.add_the_smart_motor",
-        x: 50.0,
+        x: 50,
         y: 89.456,
         align: "center",
         size: 2.9688,
@@ -985,7 +985,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.trapezoid_window",
-        x: 50.0,
+        x: 50,
         y: 83.609,
         align: "center",
         size: 3.125,
@@ -1031,7 +1031,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.u_shaped_and_trapezoid_2",
-        x: 50.0,
+        x: 50,
         y: 91.836,
         align: "center",
         size: 2.6562,
@@ -1047,7 +1047,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.one_way",
-        x: 50.0,
+        x: 50,
         y: 45.028,
         align: "center",
         size: 3.125,
@@ -1070,7 +1070,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.split",
-        x: 50.0,
+        x: 50,
         y: 86.969,
         align: "center",
         size: 3.125,
@@ -1163,7 +1163,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.straight_track",
-        x: 50.0,
+        x: 50,
         y: 41.259,
         align: "center",
         size: 3.125,
@@ -1355,7 +1355,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.dimensions_in_mm",
-        x: 50.0,
+        x: 50,
         y: 86.686,
         align: "center",
         size: 2.6562,
@@ -1364,7 +1364,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.note_a_minimum_size_2",
-        x: 50.0,
+        x: 50,
         y: 92.628,
         align: "center",
         size: 2.6562,
@@ -1459,7 +1459,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.note_the_power_cable",
-        x: 50.0,
+        x: 50,
         y: 81.714,
         align: "center",
         size: 2.9688,

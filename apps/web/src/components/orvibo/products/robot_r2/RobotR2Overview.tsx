@@ -1,9 +1,9 @@
+import { cn } from "@v1/ui/utils";
+import Image from "next/image";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 const ICONS = "/orvibo/products/robot_r2";
@@ -93,7 +93,7 @@ export function RobotR2Overview({ locale, text, common }: ProductViewProps) {
                 {t("r2_banner.desc_text")}
               </span>
               <span className="mt-[0.1rem] h-[0.2rem] w-[0.4rem] rounded-[0.1rem] border border-black text-center text-[0.13rem] leading-[0.18rem] font-bold">
-                {"R2"}
+                R2
               </span>
             </p>
           </div>

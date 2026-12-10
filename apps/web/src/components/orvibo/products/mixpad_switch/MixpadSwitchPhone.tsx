@@ -1,7 +1,7 @@
+import Image from "next/image";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { PHONE_WORDS } from "./pictureWords";
 
 const PHONE = "/orvibo/products/mixpad_switch/phone";
@@ -13,7 +13,7 @@ const ZIGBEE = [
   { n: 4, w: 28, h: 28 },
   { n: 5, w: 37, h: 23 },
 ];
-const flat = (line: string) => line.replace(/\s*\n\s*/g, " ");
+const flat = (line: string) => line.replaceAll(/\s*\n\s*/g, " ");
 
 /** The MixSwitch page on phones: orvibo.com's phone page (/mobile/cn/product/mixpad_switch.html), its words in
  * Romanian and English, the words in its scene, panel and app pictures redrawn, and its badges and Zigbee claims

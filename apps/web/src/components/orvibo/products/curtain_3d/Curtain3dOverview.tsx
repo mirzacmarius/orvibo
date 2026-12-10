@@ -1,10 +1,10 @@
+import Image from "next/image";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function Curtain3dOverview({ locale, text, common }: ProductViewProps) {
@@ -71,11 +71,7 @@ export function Curtain3dOverview({ locale, text, common }: ProductViewProps) {
                   <span className="text-[0.9rem] font-bold leading-none bg-[linear-gradient(183deg,rgb(248,121,74)_0px,rgb(240,169,56)_100%)] bg-clip-text [-webkit-text-fill-color:transparent]">
                     170°
                   </span>
-                  <span
-                    className={
-                      "text-[0.2rem] leading-[0.3rem] font-medium text-[#333333]"
-                    }
-                  >
+                  <span className="text-[0.2rem] leading-[0.3rem] font-medium text-[#333333]">
                     {t("tiles.rotate")}
                   </span>
                 </ProductReveal>
@@ -113,11 +109,7 @@ export function Curtain3dOverview({ locale, text, common }: ProductViewProps) {
                 <span className="text-[0.9rem] font-bold leading-none bg-[linear-gradient(183deg,rgb(248,121,74)_0px,rgb(240,169,56)_100%)] bg-clip-text [-webkit-text-fill-color:transparent]">
                   5°
                 </span>
-                <span
-                  className={
-                    "text-[0.2rem] leading-[0.3rem] font-medium text-[#333333]"
-                  }
-                >
+                <span className="text-[0.2rem] leading-[0.3rem] font-medium text-[#333333]">
                   {t("tiles.step")}
                 </span>
               </ProductReveal>

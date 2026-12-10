@@ -1,0 +1,202 @@
+{
+  // `bun lint` reads this file (oxlint's format). Every category is on, so a
+  // new rule in a Bun update is on too; each rule turned off below says why.
+  // Rules that need types run as well (`--type-aware` in the lint script).
+  "$schema": "https://raw.githubusercontent.com/oxc-project/oxc/main/npm/oxlint/configuration_schema.json",
+  "plugins": [
+    "eslint",
+    "typescript",
+    "unicorn",
+    "react",
+    "react-perf",
+    "nextjs",
+    "jsx-a11y",
+    "import",
+    "oxc",
+    "promise",
+    "node"
+  ],
+  "env": { "browser": true, "node": true, "es2024": true },
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "perf": "error",
+    "pedantic": "error",
+    "style": "error",
+    "restriction": "error",
+    "nursery": "error"
+  },
+  "rules": {
+    // Rules that need types, which no category turns on.
+    "typescript/await-thenable": "error",
+    "typescript/no-floating-promises": "error",
+    "typescript/no-misused-promises": "error",
+    "typescript/no-unnecessary-condition": "error",
+    "typescript/no-unnecessary-type-arguments": "error",
+    "typescript/no-unnecessary-type-assertion": "error",
+    "typescript/prefer-nullish-coalescing": [
+      "error",
+      { "ignorePrimitives": { "string": true, "boolean": true } }
+    ], // `title || fallback` skips empty strings, `hidden || undefined` drops false, on purpose
+    "typescript/switch-exhaustiveness-check": "error",
+
+    "eslint/strict": "error", // "use strict" is redundant in modules (Biome's noRedundantUseStrict)
+
+    // Settings that fit this code base.
+    "react/jsx-filename-extension": ["error", { "extensions": [".tsx"] }],
+    "eslint/no-void": ["error", { "allowAsStatement": true }], // `void promise` marks a promise left on purpose
+    "import/order": [
+      "error",
+      {
+        "groups": [
+          "builtin",
+          "external",
+          "internal",
+          ["parent", "sibling", "index"]
+        ],
+        "pathGroups": [{ "pattern": "@/**", "group": "internal" }],
+        "alphabetize": { "order": "asc", "caseInsensitive": false }
+      }
+    ],
+
+    // Off: outdated with React 17+ and Next.js.
+    "react/react-in-jsx-scope": "off", // the automatic JSX runtime needs no React import
+    "eslint/new-cap": "off", // next/font loaders are called as functions with capital names
+    "typescript/require-await": "off", // as eslint/require-await
+    "eslint/require-await": "off", // Next.js wants async redirects(), generateMetadata() and pages even without await
+    "react/only-export-components": "off", // Next.js route files export metadata and config next to the component
+    "react/preserve-manual-memoization": "off", // a React Compiler rule; the compiler is not in use
+    "typescript/promise-function-async": "off", // every function returning ReactNode counts, since @types/react puts Promise in ReactNode
+
+    // Off: rules that need types and ask for a rewrite with no bug behind it.
+    "typescript/prefer-readonly-parameter-types": "off", // would wrap every prop type in Readonly<>; props are never mutated, and library types it flags cannot be made readonly
+    "typescript/strict-boolean-expressions": "off", // the code tests strings and optional values for truthiness on purpose; bun check's strict null checks cover null and undefined
+    "typescript/no-confusing-void-expression": "off", // flags every `onClick={() => setOpen(true)}`
+
+    // Off: they forbid what this code base does on purpose.
+    "react/forbid-component-props": "off", // Tailwind classes are passed to components
+    "react/jsx-props-no-spreading": "off", // shadcn/ui components spread the rest of their props
+    "unicorn/no-null": "off", // React components and JSON use null
+    "eslint/no-undefined": "off",
+    "oxc/no-optional-chaining": "off", // these three forbid syntax older browsers lacked; Next.js compiles for the browsers it supports
+    "oxc/no-rest-spread-properties": "off",
+    "oxc/no-async-await": "off",
+    "typescript/no-non-null-assertion": "off", // off in Biome before, too
+    "unicorn/no-array-for-each": "off", // off in Biome before (noForEach), too
+    "jsx-a11y/prefer-tag-over-role": "off", // role="img" with aria-label marks pictures drawn by CSS backgrounds, which <img> cannot replace
+    "unicorn/prefer-query-selector": "off", // getElementById is the faster lookup for ids
+    "unicorn/prefer-global-this": "off", // `window` is used in browser-only code on purpose
+    "eslint/require-unicode-regexp": "off", // the u flag changes how escapes parse; the patterns are ASCII
+    "react/jsx-no-literals": "off", // page copy lives in the dictionaries; literals left are symbols and units
+    "node/no-process-env": "off", // env is read where it is used, as Next.js inlines NEXT_PUBLIC_*
+    "import/no-unassigned-import": "off", // CSS is imported for its side effects
+    "import/no-namespace": "off",
+    "import/no-relative-parent-imports": "off",
+    "import/no-nodejs-modules": "off", // server code and scripts use node: modules
+    "node/no-sync": "off", // build-time reads and scripts are synchronous on purpose
+    "react-perf/jsx-no-new-object-as-prop": "off", // the four react-perf rules matter for components that re-render; most of the site renders once on the server
+    "react-perf/jsx-no-new-array-as-prop": "off",
+    "react-perf/jsx-no-new-function-as-prop": "off",
+    "react-perf/jsx-no-jsx-as-prop": "off",
+    "unicorn/prefer-string-replace-all": "off", // these three ask for String#replaceAll and Array#toSorted/toReversed, which Next.js 14
+    "unicorn/no-array-sort": "off", // does not polyfill for the browsers it still builds for (Safari 12+); scripts may use them freely
+    "unicorn/no-array-reverse": "off",
+    "unicorn/explicit-length-check": "off", // reads any `.size` as a collection's size: its fix turned `tile.size` (a string) into `tile.size > 0`
+    "oxc/no-map-spread": "off", // copies in map() are intended; the arrays are small, build-time data
+    "nextjs/no-img-element": "off", // pictures are WebP files sized for their slot; next/image would re-encode them and bill each one on Vercel
+    "typescript/consistent-return": "off", // effects return a cleanup on one path and nothing on an early exit, as React documents
+    "typescript/strict-void-return": "off", // flags `ref={(el) => (refs[i] = el)}` and other callbacks whose value React ignores
+    "typescript/no-unsafe-type-assertion": "off", // JSON copy and route params are narrowed with `as` after a check; bun check still rejects incompatible casts
+    "unicorn/consistent-function-scoping": "off", // small render helpers stay next to the markup that uses them
+
+    // Off: layout and naming choices with no bug behind them; bun fmt owns layout.
+    "eslint/sort-imports": "off", // import/order sorts imports (as Biome's organizeImports did); sort-imports' member-syntax order conflicts with it
+    "eslint/sort-keys": "off", // key order carries meaning (menus, dictionaries)
+    "eslint/id-length": "off",
+    "eslint/no-magic-numbers": "off", // layout numbers
+    "eslint/capitalized-comments": "off",
+    "eslint/one-var": ["error", "never"], // one declaration per statement (Biome's useSingleVarDeclarator)
+    "eslint/func-style": "off",
+    "eslint/no-ternary": "off",
+    "eslint/no-nested-ternary": "off",
+    "unicorn/no-nested-ternary": "off",
+    "unicorn/number-literal-case": "off", // bun fmt writes hex digits in lower case
+    "eslint/curly": "off", // bun fmt keeps one-line ifs; braces add no check
+    "eslint/no-plusplus": "off",
+    "eslint/no-continue": "off",
+    "eslint/init-declarations": "off",
+    "eslint/no-inline-comments": "off",
+    "eslint/prefer-named-capture-group": "off",
+    "eslint/max-lines": "off", // page sections are long by nature
+    "eslint/max-lines-per-function": "off",
+    "eslint/max-statements": "off",
+    "eslint/max-params": "off",
+    "eslint/max-depth": ["error", 4],
+    "eslint/no-use-before-define": [
+      "error",
+      { "functions": false, "classes": true, "variables": false }
+    ], // components below the one that renders them are fine; a use before its declaration in the same scope still fails
+    "import/max-dependencies": "off",
+    "import/no-named-export": "off", // these five contradict each other or Next.js, which needs default exports for routes
+    "import/no-default-export": "off",
+    "import/prefer-default-export": "off",
+    "import/group-exports": "off",
+    "import/exports-last": "off",
+    "import/consistent-type-specifier-style": "off", // typescript/consistent-type-imports already requires `type` on type-only imports
+    "typescript/explicit-function-return-type": "off", // return types are inferred and checked by bun check
+    "typescript/explicit-module-boundary-types": "off",
+    "unicorn/filename-case": "off", // component files are camelCase or PascalCase by folder
+    "react/jsx-max-depth": "off",
+    "react/no-multi-comp": "off",
+    "react/function-component-definition": "off",
+    "promise/prefer-await-to-then": "off",
+    "promise/prefer-await-to-callbacks": "off"
+  },
+  "overrides": [
+    {
+      // Scripts and config files run in Node.js or Bun, once, from a terminal or CI.
+      "files": ["**/scripts/**", ".ci/**", "**/*.config.{js,cjs,mjs,ts}"],
+      "rules": {
+        "eslint/no-console": "off",
+        "eslint/no-await-in-loop": "off", // uploads and checks run one at a time on purpose
+        "unicorn/no-process-exit": "off",
+        "unicorn/prefer-top-level-await": "off",
+        "import/unambiguous": "off", // Bun runs every .ts file as a module
+        "eslint/no-implicit-globals": "off"
+      }
+    },
+    {
+      // Outside any tsconfig, this file is checked without strictNullChecks, so the typed rules
+      // see `string` where an environment variable may be undefined.
+      "files": ["apps/web/next.config.mjs"],
+      "rules": {
+        "typescript/no-unnecessary-condition": "off",
+        "typescript/no-base-to-string": "off",
+        "typescript/restrict-template-expressions": "off"
+      }
+    },
+    {
+      // Declaration files describe globals and module shapes; they have no imports.
+      "files": ["**/*.d.ts"],
+      "rules": { "import/unambiguous": "off" }
+    },
+    {
+      // CommonJS config files that tools load with require().
+      "files": ["**/*.cjs", "**/postcss.config.js", "**/tailwind.config.js"],
+      "rules": {
+        "import/no-commonjs": "off",
+        "import/unambiguous": "off",
+        "unicorn/prefer-module": "off",
+        "typescript/no-require-imports": "off",
+        "typescript/no-var-requires": "off",
+        "node/global-require": "off"
+      }
+    }
+  ],
+  "ignorePatterns": [
+    "apps/web/public/**",
+    "**/.next/**",
+    "**/node_modules/**",
+    "**/next-env.d.ts"
+  ]
+}

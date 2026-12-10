@@ -1,11 +1,11 @@
+import Image from "next/image";
+import type { ReactNode } from "react";
 import { BalancedLines } from "@/components/orvibo/product/BalancedLines";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { Locale } from "@/lib/orvibo/i18n";
 import type { ProductPageText } from "@/lib/orvibo/products/page-text";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
-import type { ReactNode } from "react";
 import { RoundmirrorModes } from "./RoundmirrorModes";
 import { ROUNDMIRROR_WORDS } from "./pictureWords";
 

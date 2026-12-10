@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { ProductFocusCarousel } from "@/components/orvibo/product/ProductFocusCarousel";
@@ -7,7 +8,6 @@ import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import { orviboRoutes } from "@/lib/orvibo/routes";
-import Link from "next/link";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 /** The sec11 chip looks: CN's light pills, and coloured ones with a face. */
@@ -23,7 +23,11 @@ const CHIP = {
     "pl-[0.13rem] pr-[0.5rem] font-semibold text-white bg-[image:linear-gradient(90deg,#8860e8_0%,#7b61ff_100%)] shadow-[0_0.14rem_0.4rem_rgba(40,20,110,0.8)]",
 };
 
-type Chip = { chip: string; look: keyof typeof CHIP; avatar?: string };
+interface Chip {
+  chip: string;
+  look: keyof typeof CHIP;
+  avatar?: string;
+}
 
 /** The voice commands in CN's rows (sec11.chip1-13; the spotlight one twice). */
 const CHIP_ROWS: Chip[][] = [
@@ -78,7 +82,7 @@ export function SoproSOverview({
   text,
   common,
 }: ProductViewProps) {
-  const { t, ts, img, bg, pseudoBg, lines } = productPageHelpers(locale, text);
+  const { t, ts, bg, pseudoBg, lines } = productPageHelpers(locale, text);
   /** CN's sales-lead buttons lead to the contact page (its inquiry form) here. */
   const plan = orviboRoutes(base).contact;
   /** One copy of the sec11 voice commands: three rows of chips, the rows spread to one width. */

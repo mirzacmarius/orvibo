@@ -1,3 +1,5 @@
+import { cn } from "@v1/ui/utils";
+import type { ComponentType } from "react";
 import { WhatsAppButton } from "@/components/orvibo/company/parts";
 import { SectionHead } from "@/components/orvibo/sections/site/SectionHead";
 import { SiteImg } from "@/components/orvibo/sections/site/SiteImg";
@@ -13,8 +15,6 @@ import { companyImage } from "@/lib/orvibo/company/media";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { getSiteCopy } from "@/lib/orvibo/siteCopy";
-import { cn } from "@v1/ui/utils";
-import type { ComponentType } from "react";
 import {
   GLOBAL_PRODUCTS,
   type GlobalProduct,
@@ -146,7 +146,7 @@ export function GlobalProductView({
             layout="center"
             title={labels.specs}
           />
-          {specs.length ? (
+          {specs.length > 0 ? (
             <ul className="mx-auto grid max-w-[1080px] grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-[12px]">
               {specs.map((spec) => (
                 <li

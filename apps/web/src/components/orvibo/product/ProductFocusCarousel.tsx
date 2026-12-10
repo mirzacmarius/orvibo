@@ -1,8 +1,8 @@
 "use client";
 
-import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { cn } from "@v1/ui/utils";
 import { type ReactNode, useEffect, useRef, useState } from "react";
+import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 
 export interface ProductFocusSlide {
   key: string;
@@ -231,7 +231,7 @@ export function ProductFocusCarousel({
   labels?: { prev: string; next: string };
 }) {
   const style = LOOKS[look];
-  const dots = style.dots;
+  const { dots } = style;
   const count = slides.length;
   const clones = style.loop && count > 1 ? CLONES : 0;
   const track = clones

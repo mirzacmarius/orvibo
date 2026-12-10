@@ -33,8 +33,8 @@ async function main() {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       console.log(`OK ${assetPath} (${res.headers.get("content-type")})`);
       ok += 1;
-    } catch (err) {
-      console.error(`FAIL ${assetPath}:`, err);
+    } catch (error) {
+      console.error(`FAIL ${assetPath}:`, error);
       failed += 1;
     }
   }
@@ -45,7 +45,7 @@ async function main() {
   if (failed > 0) process.exit(1);
 }
 
-main().catch((err) => {
-  console.error(err);
+main().catch((error: unknown) => {
+  console.error(error);
   process.exit(1);
 });

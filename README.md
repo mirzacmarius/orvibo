@@ -42,7 +42,7 @@ locally. See "Media and the CDN" below.
 ## Checks
 
 ```bash
-bun run lint                          # Biome + sherif
+bun run lint                          # bun lint (.oxlintrc.json), the few Biome rules bun lint lacks (biome.jsonc), sherif
 bun fmt                               # format every file (bun fmt --check only reports)
 bun run typecheck                     # bun check (TypeScript 7) in every package that has a typecheck script
 bunx turbo run build --filter=@v1/web # production build of the site
@@ -55,6 +55,11 @@ tests each open pull request into `main` (merged into `main`) with the checks of
 (`checks`: lint, typecheck and format; `build`), and posts the commit status `ci-cd/gate` on the PR's head. It runs only the
 PRs that Marius's login opened and pushed, never forks. Running it costs nothing, but it runs only while
 the Mac is awake: a `pending` that lasts means the Mac sleeps or is off.
+
+`bun lint` exists only in Bun's canary builds so far, so `lint:code` runs one pinned canary with
+`bunx bun@1.4.5-canary.20261210.1 lint`; everything else uses the Bun in `packageManager`. Every rule
+category is on in `.oxlintrc.json`, plus the rules that need types; a rule turned off there says why,
+and a line that breaks a rule on purpose carries an `eslint-disable-next-line <rule> -- <reason>` comment.
 
 The `build` check runs `.ci/build.ts`, which builds in a kept folder per host
 (`~/.cache/orvibo-ci/slot-0` and `slot-1`, about 1.5 GB each) so that Next's webpack cache from the

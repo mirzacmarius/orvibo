@@ -1,24 +1,24 @@
+import Image from "next/image";
+import { Fragment } from "react";
 import { ProductSpecScroller } from "@/components/orvibo/product/ProductSpecScroller";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
-import { Fragment } from "react";
 
 /** A cell: a figure (the same in every language) or a `spec.*` text key. */
 type Cell = ({ value: string } | { key: string }) & { span?: number };
 
 /** One grid: a column per product, then a row per spec. */
-type Part = {
+interface Part {
   products: { image: string; name: string }[];
   rows: { label: string; cells: Cell[] }[];
-};
+}
 
-type Table = {
+interface Table {
   title: string;
   /** Too many products to show at once: the columns scroll sideways. */
   scroll?: boolean;
   parts: Part[];
-};
+}
 
 const NONE: Cell = { value: "—" };
 const SPAN: Record<number, string> = {
@@ -1211,7 +1211,7 @@ export function SoproSSpec({ locale, text, common }: ProductViewProps) {
   const { t, ts, img, lines } = productPageHelpers(locale, text);
   /** Romanian writes decimals with a comma. */
   const figure = (value: string) =>
-    locale === "ro" ? value.replace(/(\d)\.(\d)/g, "$1,$2") : value;
+    locale === "ro" ? value.replaceAll(/(\d)\.(\d)/g, "$1,$2") : value;
 
   const grid = (table: Table, part: Part) => {
     const scroll = table.scroll === true;
@@ -1278,7 +1278,7 @@ export function SoproSSpec({ locale, text, common }: ProductViewProps) {
               <ProductSpecScroller
                 labels={{ prev: common.previous, next: common.next }}
               >
-                {grid(table, table.parts[0] as Part)}
+                {grid(table, table.parts[0]!)}
               </ProductSpecScroller>
             ) : (
               table.parts.map((part, index) => (

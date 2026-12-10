@@ -1,7 +1,7 @@
+import Image from "next/image";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { PHONE_WORDS } from "./pictureWords";
 
 const LINE =
@@ -271,7 +271,7 @@ export function DoorsensorPhone({ locale, text, common }: ProductViewProps) {
       {/* data_source_tips */}
       <div className="px-[0.46rem] pt-[0.2rem] pb-[0.8rem] flex w-full text-[0.192rem] leading-[1.6em] text-black/60 bg-white">
         {/* star */}
-        <div className="shrink-0">{"*"}</div>
+        <div className="shrink-0">*</div>
         {/* content */}
         <div className="flex-1">{t("m.labNote")}</div>
       </div>

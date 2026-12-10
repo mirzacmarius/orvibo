@@ -103,7 +103,7 @@ export const CHUANGLIAN_WORDS = {
       },
       {
         k: "pic.u_shaped_and_trapezoid",
-        x: 50.0,
+        x: 50,
         y: 90.563,
         align: "center",
         size: 1.4167,
@@ -164,7 +164,7 @@ export const CHUANGLIAN_WORDS = {
       },
       {
         k: "pic.it_can_also_go",
-        x: 87.0,
+        x: 87,
         y: 61.962,
         align: "left",
         size: 1.0417,
@@ -180,7 +180,7 @@ export const CHUANGLIAN_WORDS = {
         color: "#2b2b2b",
         leading: 1.3,
         pill: {
-          height: 3.0,
+          height: 3,
           padX: 2.5,
           radius: 1.5,
           fill: "#efefef",
@@ -195,14 +195,14 @@ export const CHUANGLIAN_WORDS = {
         color: "#2b2b2b",
         leading: 1.3,
         pill: {
-          height: 3.0,
+          height: 3,
           padX: 2.5,
           radius: 1.5,
           fill: "#efefef",
         },
         en: {
           pill: {
-            height: 3.0,
+            height: 3,
             padX: 2.8621,
             radius: 1.5,
             fill: "#efefef",
@@ -211,7 +211,7 @@ export const CHUANGLIAN_WORDS = {
       },
       {
         k: "pic.note_shown_with_one",
-        x: 50.0,
+        x: 50,
         y: 91.047,
         align: "center",
         size: 1.5,
@@ -334,7 +334,7 @@ export const CHUANGLIAN_WORDS = {
       },
       {
         k: "pic.measure_ab_h1_h2",
-        x: 50.0,
+        x: 50,
         y: 87.748,
         align: "center",
         size: 1.3333,

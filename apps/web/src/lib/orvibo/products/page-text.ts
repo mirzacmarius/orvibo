@@ -13,8 +13,10 @@ export async function loadProductPageText(
   locale: Locale,
 ): Promise<ProductPageText> {
   try {
-    const loaded = await import(`./text/${slug}.${locale}.json`);
-    return loaded.default as ProductPageText;
+    const loaded = (await import(`./text/${slug}.${locale}.json`)) as {
+      default: ProductPageText;
+    };
+    return loaded.default;
   } catch {
     return {};
   }

@@ -1,3 +1,5 @@
+import { cn } from "@v1/ui/utils";
+import Link from "next/link";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { PhoneSwiper } from "@/components/orvibo/product/PhoneSwiper";
@@ -6,8 +8,6 @@ import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import { orviboRoutes } from "@/lib/orvibo/routes";
-import { cn } from "@v1/ui/utils";
-import Link from "next/link";
 import { DESKTOP_WORDS, PHONE_WORDS } from "./pictureWords";
 
 /** orvibo.com's phone pictures for this page. */

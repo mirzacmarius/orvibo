@@ -25,12 +25,12 @@ interface PhonePictureProps {
 export function PhonePicture({
   src,
   size: [width, height],
-  part = [0, 0, width, height],
+  part: shownPart,
   alt = "",
   className,
   children,
 }: PhonePictureProps) {
-  const [left, top, right, bottom] = part;
+  const [left, top, right, bottom] = shownPart ?? [0, 0, width, height];
   const partWidth = right - left;
   const partHeight = bottom - top;
   return (

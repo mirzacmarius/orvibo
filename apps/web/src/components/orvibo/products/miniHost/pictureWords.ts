@@ -195,7 +195,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.orvibo_home",
-        x: 20.0,
+        x: 20,
         y: 66.196,
         align: "center",
         size: 0.599,
@@ -454,7 +454,7 @@ export const BODYSENSOR_PHONE_WORDS = {
     labels: [
       {
         k: "pic.orvibo_home",
-        x: 0.0,
+        x: 0,
         y: 90.234,
         align: "left",
         size: 5.9925,
@@ -462,7 +462,7 @@ export const BODYSENSOR_PHONE_WORDS = {
       },
       {
         k: "pic.mini_gateway",
-        x: 100.0,
+        x: 100,
         y: 90.234,
         align: "right",
         size: 5.9925,
@@ -481,7 +481,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.window",
-        x: 0.0,
+        x: 0,
         y: 89.316,
         align: "left",
         size: 4.1485,
@@ -500,7 +500,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.ac",
-        x: 100.0,
+        x: 100,
         y: 89.316,
         align: "right",
         size: 4.1485,
@@ -515,7 +515,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.door",
-        x: 0.0,
+        x: 0,
         y: 89.837,
         align: "left",
         size: 4.2601,
@@ -539,7 +539,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.ac",
-        x: 100.0,
+        x: 100,
         y: 89.837,
         align: "right",
         size: 4.2601,

@@ -122,7 +122,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.warm_cozy_light",
-        x: 50.0,
+        x: 50,
         y: 83.09,
         align: "center",
         size: 6.3241,
@@ -132,7 +132,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.remove_makeup_at_night",
-        x: 50.0,
+        x: 50,
         y: 89.661,
         align: "center",
         size: 3.7549,
@@ -148,7 +148,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.natural_clear_light",
-        x: 50.0,
+        x: 50,
         y: 83.09,
         align: "center",
         size: 6.3241,
@@ -158,7 +158,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.helps_you_get_ready",
-        x: 50.0,
+        x: 50,
         y: 89.661,
         align: "center",
         size: 3.7549,
@@ -174,7 +174,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.bright_cool_white_light",
-        x: 50.0,
+        x: 50,
         y: 83.09,
         align: "center",
         size: 6.3241,
@@ -184,7 +184,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.like_daylight_it_wakes",
-        x: 50.0,
+        x: 50,
         y: 89.661,
         align: "center",
         size: 3.7549,

@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { CompanyContactBand } from "@/components/orvibo/company/CompanyContactBand";
 import { SiteShell } from "@/components/orvibo/layout";
 import { ImageCards } from "@/components/orvibo/sections/site/ImageCards";
@@ -11,7 +12,6 @@ import {
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { getSiteCopy } from "@/lib/orvibo/siteCopy";
 import { scene } from "@/lib/orvibo/siteMedia";
-import { notFound } from "next/navigation";
 import { isLocale } from "../dictionaries";
 
 export const generateMetadata = companyMetadata("solutions", "/solutions");

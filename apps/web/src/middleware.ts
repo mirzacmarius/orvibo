@@ -1,9 +1,9 @@
+import { type NextRequest, NextResponse } from "next/server";
 import { DEFAULT_LOCALE, splitLocalePath } from "@/lib/orvibo/i18n";
 import {
   redirectLegacyOrviboPath,
   redirectMovedOrviboPath,
 } from "@/lib/orvibo/routes";
-import { type NextRequest, NextResponse } from "next/server";
 
 function isPublicFile(pathname: string) {
   if (pathname.startsWith("/favicon")) return true;
@@ -29,11 +29,11 @@ export function middleware(request: NextRequest) {
   if (legacyPath !== pathname) {
     const url = request.nextUrl.clone();
     const hashIndex = legacyPath.indexOf("#");
-    if (hashIndex >= 0) {
+    if (hashIndex === -1) {
+      url.pathname = legacyPath;
+    } else {
       url.pathname = legacyPath.slice(0, hashIndex);
       url.hash = legacyPath.slice(hashIndex + 1);
-    } else {
-      url.pathname = legacyPath;
     }
     return NextResponse.redirect(url, 308);
   }

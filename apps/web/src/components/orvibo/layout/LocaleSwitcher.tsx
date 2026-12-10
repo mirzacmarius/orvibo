@@ -1,5 +1,7 @@
 "use client";
 
+import NextLink from "next/link";
+import { usePathname } from "next/navigation";
 import {
   LOCALES,
   LOCALE_LANG,
@@ -7,12 +9,10 @@ import {
   splitLocalePath,
   switchLocalePath,
 } from "@/lib/orvibo/i18n";
-import NextLink from "next/link";
-import { usePathname } from "next/navigation";
 
 /** Footer language links that keep the visitor on the same page. */
 export function LocaleSwitcher({ label }: { label: string }) {
-  const pathname = usePathname() ?? "/";
+  const pathname = usePathname();
   const current = splitLocalePath(pathname).locale;
 
   return (

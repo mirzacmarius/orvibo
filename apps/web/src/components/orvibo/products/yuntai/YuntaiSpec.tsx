@@ -1,7 +1,7 @@
-import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
-import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import { cn } from "@v1/ui/utils";
 import Image from "next/image";
+import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
+import type { ProductViewProps } from "@/lib/orvibo/products/types";
 
 /**
  * The groups after the picture: the title key and the row numbers (label

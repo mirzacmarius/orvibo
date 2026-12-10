@@ -1,12 +1,12 @@
-import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
-import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import Image from "next/image";
 import { Fragment } from "react";
+import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
+import type { ProductViewProps } from "@/lib/orvibo/products/types";
 
 /** A cell: a figure (the same in every language) or a `spec.*` text key. */
 type Cell = ({ value: string } | { key: string }) & { span?: number };
 
-type Table = {
+interface Table {
   title: string;
   /** The label column, then one equal column per product. */
   grid: string;
@@ -14,7 +14,7 @@ type Table = {
   photo: string;
   products: { image: string; name: string }[];
   rows: { label: string; cells: Cell[] }[];
-};
+}
 
 const DIR = "/guanwang_second/front/images/new/products/q";
 const NONE: Cell = { value: "—" };

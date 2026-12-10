@@ -1,11 +1,11 @@
+import { cn } from "@v1/ui/utils";
+import Image from "next/image";
+import type { ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import Image from "next/image";
-import type { ReactNode } from "react";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 /** Pills under the sec2 headline (text keys `sec2.<key>`). */
@@ -311,7 +311,7 @@ export function MixpadM2Overview({ locale, text, common }: ProductViewProps) {
             <div className="mt-[0.42rem] w-full flex justify-center">
               <ProductReveal className="mr-[1.62rem] [transition-delay:0.15s] flex flex-col items-center">
                 <div className="bg-clip-text [-webkit-text-fill-color:transparent] text-[0.24rem] font-extrabold leading-[0.32rem] bg-[image:linear-gradient(332deg,rgb(255,236,105)_0px,rgb(254,117,48)_100%)]">
-                  {"9600+"}
+                  9600+
                 </div>
                 <div className="mt-[0.08rem] text-[0.22rem] font-light text-[#e9f2ff]">
                   {t("sec4.item_desc")}

@@ -28,7 +28,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.shallow_dip_design",
-        x: 50.0,
+        x: 50,
         y: 14.065,
         align: "center",
         size: 9.2166,

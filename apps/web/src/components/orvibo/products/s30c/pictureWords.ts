@@ -38,7 +38,7 @@ export const DESKTOP_WORDS = {
       {
         k: "pic.heats_water_on_off",
         x: 11.392,
-        y: 64.0,
+        y: 64,
         align: "left",
         size: 2.0816,
         weight: 500,
@@ -104,7 +104,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.front_cover_v_0",
-        x: 30.0,
+        x: 30,
         y: 86.752,
         align: "center",
         size: 0.7708,

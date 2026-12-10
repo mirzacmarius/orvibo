@@ -45,7 +45,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.late_night_scrollers",
-        x: 50.0,
+        x: 50,
         y: 68.665,
         align: "center",
         size: 6.2295,
@@ -61,7 +61,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.too_much_blue_light",
-        x: 50.0,
+        x: 50,
         y: 85.253,
         align: "center",
         size: 6.2295,
@@ -77,7 +77,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.students",
-        x: 50.0,
+        x: 50,
         y: 68.478,
         align: "center",
         size: 6.2295,
@@ -101,7 +101,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.study_lights_lacking_red",
-        x: 50.0,
+        x: 50,
         y: 85.022,
         align: "center",
         size: 6.2295,
@@ -117,7 +117,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.seniors",
-        x: 50.0,
+        x: 50,
         y: 68.478,
         align: "center",
         size: 6.2295,
@@ -141,7 +141,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.glaring_lights_can_speed",
-        x: 50.0,
+        x: 50,
         y: 85.022,
         align: "center",
         size: 6.2295,

@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import {
   SOLUTION_SLUGS,
   isSolutionSlug,
@@ -8,8 +10,6 @@ import { HospitalitySolution } from "@/components/orvibo/company/solutions/Hospi
 import { SiteShell } from "@/components/orvibo/layout";
 import { companyMetadata } from "@/lib/orvibo/company/page";
 import { LOCALES, isLocale } from "@/lib/orvibo/i18n";
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
 
 interface SolutionPageProps {
   params: Promise<{ locale: string; slug: string }>;

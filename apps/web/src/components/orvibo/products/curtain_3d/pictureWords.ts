@@ -47,7 +47,7 @@ export const DESKTOP_WORDS = {
       {
         k: "pic.smart_living",
         x: 12.956,
-        y: 50.0,
+        y: 50,
         align: "left",
         size: 4.1971,
         weight: 500,

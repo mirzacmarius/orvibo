@@ -1,7 +1,7 @@
+import Image from "next/image";
 import { BalancedLines } from "@/components/orvibo/product/BalancedLines";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 
 /**
  * The smart smoke alarm on phones. orvibo.com's own phone page for it can no

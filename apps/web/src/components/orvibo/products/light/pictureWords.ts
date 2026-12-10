@@ -136,7 +136,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.butterfly",
-        x: 50.0,
+        x: 50,
         y: 92.555,
         align: "center",
         size: 6.0268,
@@ -152,7 +152,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.rolling_hills",
-        x: 50.0,
+        x: 50,
         y: 92.555,
         align: "center",
         size: 6.0268,
@@ -168,7 +168,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.sunrise",
-        x: 50.0,
+        x: 50,
         y: 92.555,
         align: "center",
         size: 6.0403,

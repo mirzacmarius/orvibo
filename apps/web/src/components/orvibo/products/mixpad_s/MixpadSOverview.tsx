@@ -1,3 +1,5 @@
+import { cn } from "@v1/ui/utils";
+import type { ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import {
@@ -8,8 +10,6 @@ import { productPageHelpers } from "@/components/orvibo/product/productPageHelpe
 import type { Locale } from "@/lib/orvibo/i18n";
 import type { ProductPageText } from "@/lib/orvibo/products/page-text";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import type { ReactNode } from "react";
 import { MIXPAD_S_WORDS } from "./pictureWords";
 
 const CN = "/guanwang_second/front/images/2019/products/mixpad_s";

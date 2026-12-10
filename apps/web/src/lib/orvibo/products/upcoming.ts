@@ -7,10 +7,9 @@
  * indexing. Any other unregistered slug returns a 404. When a product gets a
  * real page, register it in `registry.ts` and remove it from this list.
  */
-const UPCOMING_PRODUCTS = new Map<string, string>([
-  // Footer "Featured products"
-  // Home page product grid
-]);
+// [slug, label key] pairs for the footer's "Featured products" and the home
+// page's product grid; empty while every product they link to has a page.
+const UPCOMING_PRODUCTS = new Map<string, string>();
 
 /** Returns the `dict.navProducts` key for an upcoming product slug. */
 export function getUpcomingProductLabelKey(slug: string): string | undefined {

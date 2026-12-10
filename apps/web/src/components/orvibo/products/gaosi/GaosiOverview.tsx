@@ -163,14 +163,14 @@ export function GaosiOverview({ locale, text, common }: ProductViewProps) {
           <ProductReveal className="text-[0.6rem] font-bold leading-[0.9rem] text-center text-white relative">
             {t("sec6.title")}
             <span className="relative top-[0.1rem] ml-[0.04rem] mr-[0.14rem] align-top text-[0.24rem] leading-[0.28rem] text-white bg-[image:linear-gradient(-62deg,rgb(255,255,255)_0px,rgb(238,238,238)_51.5137%,rgb(255,255,255)_100%)] opacity-[0.8] bg-clip-text [-webkit-text-fill-color:transparent]">
-              {"[1]"}
+              [1]
             </span>
             {t("sec6.title2")}
           </ProductReveal>
           <ProductReveal className="text-[0.6rem] font-bold leading-[0.9rem] text-center text-white relative">
             {t("sec6.title3")}
             <span className="relative top-[0.1rem] ml-[0.04rem] mr-[0.14rem] align-top text-[0.24rem] leading-[0.28rem] text-white bg-[image:linear-gradient(-62deg,rgb(255,255,255)_0px,rgb(238,238,238)_51.5137%,rgb(255,255,255)_100%)] opacity-[0.8] bg-clip-text [-webkit-text-fill-color:transparent]">
-              {"[4]"}
+              [4]
             </span>
             <br />
             {t("sec6.title4")}
@@ -211,7 +211,7 @@ export function GaosiOverview({ locale, text, common }: ProductViewProps) {
             <br />
             {t("sec7.title2")}
             <span className="text-white text-[0.24rem] leading-[0.28rem] bg-[image:linear-gradient(-62deg,rgb(255,255,255)_0px,rgb(238,238,238)_51.5137%,rgb(255,255,255)_100%)] opacity-[0.8] bg-clip-text [-webkit-text-fill-color:transparent] absolute top-[1rem]">
-              {"[5]"}
+              [5]
             </span>
           </ProductReveal>
           <div
@@ -265,7 +265,7 @@ export function GaosiOverview({ locale, text, common }: ProductViewProps) {
           <ProductReveal className="mb-[0.54rem] text-[0.6rem] font-bold leading-[0.9rem] text-center text-white relative">
             {t("sec9.title")}
             <span className="text-white text-[0.24rem] leading-[0.28rem] bg-[image:linear-gradient(-62deg,rgb(255,255,255)_0px,rgb(238,238,238)_51.5137%,rgb(255,255,255)_100%)] opacity-[0.8] bg-clip-text [-webkit-text-fill-color:transparent] absolute top-[0.1rem]">
-              {"[6]"}
+              [6]
             </span>
             <br />
             {t("sec9.title2")}

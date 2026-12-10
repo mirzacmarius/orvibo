@@ -1,9 +1,9 @@
+import { cn } from "@v1/ui/utils";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { ProductSlideshow } from "@/components/orvibo/product/ProductSlideshow";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
 import {
   ARTISBOX1_FEATURES,
   ARTISBOX1_FIGURES,

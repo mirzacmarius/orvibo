@@ -1,9 +1,9 @@
 "use client";
 
-import { assetUrl } from "@/lib/orvibo/assetUrl";
 import { cn } from "@v1/ui/utils";
 import Image from "next/image";
 import { type ReactNode, useState } from "react";
+import { assetUrl } from "@/lib/orvibo/assetUrl";
 
 const W = "/orvibo/products/roundmirror/words";
 
@@ -45,20 +45,20 @@ export function RoundmirrorModes({
   awake: Omit<Mode, "on" | "off">;
   className?: string;
 }) {
-  const [isAwake, setAwake] = useState(false);
+  const [isAwake, setIsAwake] = useState(false);
   const desktop = variant === "desktop";
   const modes = [
     {
       ...rest,
       ...ROUNDMIRROR_MODE_DRAWINGS.rest,
       chosen: !isAwake,
-      pick: () => setAwake(false),
+      handlePick: () => setIsAwake(false),
     },
     {
       ...awake,
       ...ROUNDMIRROR_MODE_DRAWINGS.awake,
       chosen: isAwake,
-      pick: () => setAwake(true),
+      handlePick: () => setIsAwake(true),
     },
   ];
 
@@ -96,7 +96,7 @@ export function RoundmirrorModes({
             key={mode.on}
             type="button"
             aria-pressed={mode.chosen}
-            onClick={mode.pick}
+            onClick={mode.handlePick}
             className={cn(
               "flex flex-col items-start text-left transition-colors duration-300",
               mode.chosen

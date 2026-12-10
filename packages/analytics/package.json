@@ -6,7 +6,6 @@
   "sideEffects": false,
   "scripts": {
     "clean": "rm -rf .turbo node_modules",
-    "lint": "biome check .",
     "typecheck": "bun check"
   },
   "dependencies": {

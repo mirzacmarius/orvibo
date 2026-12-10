@@ -1,0 +1,35 @@
+{
+  // bun lint (.oxlintrc.json) is the linter. Biome stays only for the rules of
+  // its old recommended set that bun lint has no rule for, so no check was lost
+  // in the switch. Drop a rule here once bun lint gains it.
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "organizeImports": { "enabled": false },
+  "formatter": { "enabled": false },
+  "linter": {
+    "enabled": true,
+    "ignore": ["node_modules", ".next", "apps/web/public", "**/*.json"],
+    "rules": {
+      "recommended": false,
+      "correctness": {
+        "noUnnecessaryContinue": "error",
+        "noStringCaseMismatch": "error",
+      },
+      "complexity": {
+        "useSimpleNumberKeys": "error",
+        "noThisInStatic": "error",
+        "noExcessiveNestedTestSuites": "error",
+      },
+      "style": {
+        "useWhile": "error",
+        "noUnusedTemplateLiteral": "error",
+      },
+      "suspicious": {
+        "noSuspiciousSemicolonInJsx": "error",
+        "noImplicitAnyLet": "error",
+        "noDuplicateTestHooks": "error",
+        "noFocusedTests": "error",
+        "noExportsInTest": "error",
+      },
+    },
+  },
+}

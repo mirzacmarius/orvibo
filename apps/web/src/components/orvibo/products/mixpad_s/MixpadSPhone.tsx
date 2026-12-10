@@ -1,3 +1,5 @@
+import { cn } from "@v1/ui/utils";
+import type { ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import {
   TextImage,
@@ -7,8 +9,6 @@ import { productPageHelpers } from "@/components/orvibo/product/productPageHelpe
 import type { Locale } from "@/lib/orvibo/i18n";
 import type { ProductPageText } from "@/lib/orvibo/products/page-text";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import type { ReactNode } from "react";
 import {
   MIXPAD_S_COLUMNS,
   MIXPAD_S_PICS,
@@ -120,7 +120,7 @@ const NOTES = [
 export function MixpadSPhone({ locale, text, common }: ProductViewProps) {
   const { t, ts, lines } = productPageHelpers(locale, text);
   // Desktop line breaks, dropped on a phone's narrow column.
-  const flat = (key: string) => ts(key).replace(/\n/g, " ");
+  const flat = (key: string) => ts(key).replaceAll("\n", " ");
   const head = (key: string, tone: "black" | "white" = "black") => (
     <div className="px-[0.4rem] text-center">
       <h2
@@ -188,7 +188,7 @@ export function MixpadSPhone({ locale, text, common }: ProductViewProps) {
               <div key={n} className="w-[5.6rem] shrink-0 snap-center">
                 {crop(
                   MIXPAD_S_WORDS.sec3,
-                  SEC3_PHOTOS[i] as Box,
+                  SEC3_PHOTOS[i]!,
                   "rounded-[0.12rem]",
                 )}
                 <div className="mt-[0.24rem] text-[0.22rem] text-[#999]">
@@ -209,7 +209,7 @@ export function MixpadSPhone({ locale, text, common }: ProductViewProps) {
           {head("sec4")}
           <div className="mt-[0.4rem] grid grid-cols-2 gap-[0.12rem] px-[0.4rem]">
             {SEC4_TILES.map((box) => (
-              <div key={box.join()}>{crop(MIXPAD_S_WORDS.sec4, box)}</div>
+              <div key={box.join(",")}>{crop(MIXPAD_S_WORDS.sec4, box)}</div>
             ))}
           </div>
         </section>
@@ -223,7 +223,7 @@ export function MixpadSPhone({ locale, text, common }: ProductViewProps) {
               <div key={n} className="w-[5.6rem] shrink-0 snap-center">
                 {crop(
                   MIXPAD_S_WORDS.sec6,
-                  SEC6_PHOTOS[i] as Box,
+                  SEC6_PHOTOS[i]!,
                   "rounded-[0.12rem]",
                 )}
                 <h3 className="mt-[0.24rem] text-[0.3rem] leading-[1.4] font-bold">

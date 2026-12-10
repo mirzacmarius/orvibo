@@ -1,9 +1,9 @@
-import type { Locale } from "@/lib/orvibo/i18n";
-import { localizedAssetUrl } from "@/lib/orvibo/localizedAsset";
-import type { ProductPageText } from "@/lib/orvibo/products/page-text";
 import { cn } from "@v1/ui/utils";
 import Image from "next/image";
 import { type CSSProperties, Fragment, type ReactNode } from "react";
+import type { Locale } from "@/lib/orvibo/i18n";
+import { localizedAssetUrl } from "@/lib/orvibo/localizedAsset";
+import type { ProductPageText } from "@/lib/orvibo/products/page-text";
 
 /**
  * How one run of words sits on a picture. Everything is in the picture's own proportions, so the words scale with
@@ -74,7 +74,13 @@ export interface TextImagePicture {
  */
 export interface TextImageFit {
   /** Or a CSS width, with the height by the picture's ratio (`background-size: 7.5rem auto`). */
-  size: "cover" | "contain" | "fill" | "width" | "natural" | (string & {});
+  size:
+    | "cover"
+    | "contain"
+    | "fill"
+    | "width"
+    | "natural"
+    | (string & Record<never, never>);
   /** A % (as background-position's %), or a CSS length from the left or top edge. */
   x?: number | string;
   y?: number | string;
@@ -111,12 +117,12 @@ function accented(words: string, accent: string | undefined): ReactNode {
   if (!words.includes("{")) return words;
   return words.split(/\{([^}]*)\}/).map((part, i) =>
     i % 2 === 1 ? (
-      // biome-ignore lint/suspicious/noArrayIndexKey: the parts of a fixed string
+      // eslint-disable-next-line react/no-array-index-key -- the parts of a fixed string
       <span key={i} style={{ color: accent }}>
         {part}
       </span>
     ) : (
-      // biome-ignore lint/suspicious/noArrayIndexKey: the parts of a fixed string
+      // eslint-disable-next-line react/no-array-index-key -- the parts of a fixed string
       <Fragment key={i}>{part}</Fragment>
     ),
   );
@@ -161,7 +167,7 @@ function Run({
     <span
       className={cn(
         "absolute whitespace-pre",
-        (pill || icon) && "flex items-center justify-center",
+        (pill ?? icon) && "flex items-center justify-center",
         className,
       )}
       style={style}

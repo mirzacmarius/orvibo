@@ -61,12 +61,15 @@ export function orviboRoutes(base: string): OrviboRoutes {
     store: `${base}/store`,
     quote: (slug) =>
       `${base}/store?add=${encodeURIComponent(normalizeProductSlug(slug))}#lista`,
+    // These implement the deprecated members, which old links still call.
+    /* eslint-disable typescript/no-deprecated */
     about: (slug) => moved(`/about/${slug}`),
     cooperation: moved("/cooperation"),
     estateCooperation: moved("/cooperation/estate"),
     service: (slug) => moved(`/services/${slug}`),
     app: moved("/app"),
     exploreConference: moved("/explore/conference-2023"),
+    /* eslint-enable typescript/no-deprecated */
   };
 }
 
@@ -100,6 +103,7 @@ export function redirectMovedOrviboPath(pathname: string): string | null {
 
 export function normalizeProductSlug(slug: string): string {
   const trimmed = slug.replace(/\.html$/i, "").replace(/\/index$/i, "");
+  // eslint-disable-next-line unicorn/prefer-array-find -- findLast is ES2023, which Next.js 14 does not polyfill for older browsers
   const segment = trimmed.split("/").filter(Boolean).pop();
   return segment ?? trimmed;
 }
@@ -128,7 +132,7 @@ export function redirectLegacyOrviboPath(pathname: string): string | null {
     return path.replace(/\/orviboStore$/, "/store");
   }
 
-  const installMatch = path.match(/^(.*\/product\/[^/]+)_install$/);
+  const installMatch = /^(.*\/product\/[^/]+)_install$/.exec(path);
   if (installMatch) {
     return `${installMatch[1]}/spec`;
   }

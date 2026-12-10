@@ -1,7 +1,7 @@
+import type { Metadata } from "next";
 import { NotFoundView } from "@/components/orvibo/layout/NotFoundView";
 import { DEFAULT_LOCALE } from "@/lib/orvibo/i18n";
 import { getRequestLocale } from "@/lib/orvibo/requestLocale";
-import type { Metadata } from "next";
 import { formatPageTitle, getDictionary, isLocale } from "./dictionaries";
 
 /**

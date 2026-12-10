@@ -132,13 +132,14 @@ export function companyImage(
     width,
     height,
     position,
-    srcSet: sizes.length
-      ? [
-          ...sizes.map(
-            (size) => `/site/c/${dir}/r/${file}-${size}.webp ${size}w`,
-          ),
-          `${src} ${width}w`,
-        ].join(", ")
-      : undefined,
+    srcSet:
+      sizes.length > 0
+        ? [
+            ...sizes.map(
+              (size) => `/site/c/${dir}/r/${file}-${size}.webp ${size}w`,
+            ),
+            `${src} ${width}w`,
+          ].join(", ")
+        : undefined,
   };
 }

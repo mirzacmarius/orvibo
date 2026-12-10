@@ -1,8 +1,8 @@
 import "../styles/orvibo.css";
 
+import type { Metadata } from "next";
 import { NotFoundView } from "@/components/orvibo/layout/NotFoundView";
 import { DEFAULT_LOCALE } from "@/lib/orvibo/i18n";
-import type { Metadata } from "next";
 import { getDictionary } from "./[locale]/dictionaries";
 
 /**

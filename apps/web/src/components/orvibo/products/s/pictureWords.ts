@@ -178,7 +178,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.strong_interference_resistance",
-        x: 50.0,
+        x: 50,
         y: 64.833,
         align: "center",
         size: 4.5098,
@@ -193,7 +193,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.works_without_internet",
-        x: 50.0,
+        x: 50,
         y: 64.833,
         align: "center",
         size: 4.5098,
@@ -208,7 +208,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.industrial_grade_stability",
-        x: 50.0,
+        x: 50,
         y: 65.333,
         align: "center",
         size: 4.1176,
@@ -231,7 +231,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.ultra_high_precision",
-        x: 50.0,
+        x: 50,
         y: 62.5,
         align: "center",
         size: 4.5098,
@@ -254,7 +254,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.large_scale_multi_group",
-        x: 50.0,
+        x: 50,
         y: 62.833,
         align: "center",
         size: 5.1176,
@@ -262,7 +262,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.up_to_1_000",
-        x: 50.0,
+        x: 50,
         y: 74.5,
         align: "center",
         size: 4.7059,
@@ -286,7 +286,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.100_lights_zero_delay",
-        x: 50.0,
+        x: 50,
         y: 74.667,
         align: "center",
         size: 4.3137,
@@ -327,7 +327,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.no_wake_word_just",
-        x: 50.0,
+        x: 50,
         y: 36.499,
         align: "center",
         size: 5.1524,
@@ -343,7 +343,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.human_centric_smart_lighting",
-        x: 50.0,
+        x: 50,
         y: 43.192,
         align: "center",
         size: 7.622,
@@ -360,7 +360,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.saves_energy_on_its",
-        x: 50.0,
+        x: 50,
         y: 78.536,
         align: "center",
         size: 5.9451,
@@ -377,7 +377,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.scc_100_lights_at",
-        x: 50.0,
+        x: 50,
         y: 73.785,
         align: "center",
         size: 6.5854,
@@ -386,7 +386,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.rock_solid_in_big",
-        x: 50.0,
+        x: 50,
         y: 82.992,
         align: "center",
         size: 6.5854,
@@ -642,7 +642,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.the_all_new_butler",
-        x: 50.0,
+        x: 50,
         y: 60.573,
         align: "center",
         size: 8.7138,
@@ -651,7 +651,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.no_wake_word_just",
-        x: 50.0,
+        x: 50,
         y: 77.778,
         align: "center",
         size: 7.3955,
@@ -666,7 +666,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.human_centric_smart_lighting",
-        x: 50.0,
+        x: 50,
         y: 40.821,
         align: "center",
         size: 7.717,
@@ -871,7 +871,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.wake_up_mode",
-        x: 42.0,
+        x: 42,
         y: 97.653,
         align: "left",
         size: 3.88,

@@ -1,3 +1,6 @@
+import { cn } from "@v1/ui/utils";
+import Image from "next/image";
+import type { ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
@@ -7,9 +10,6 @@ import {
   withLineBreaks,
 } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import Image from "next/image";
-import type { ReactNode } from "react";
 import { ElfBannerIntro } from "./ElfBannerIntro";
 import { DESKTOP_WORDS } from "./pictureWords";
 

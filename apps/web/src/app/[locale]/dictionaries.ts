@@ -1,8 +1,11 @@
 import "server-only";
 
-import { type Locale, isLocale } from "@/lib/orvibo/i18n";
-import type { PageKey, ProductSlug } from "./dictionaries/routes";
-import { isProductSlug } from "./dictionaries/routes";
+import type { Locale } from "@/lib/orvibo/i18n";
+import {
+  isProductSlug,
+  type PageKey,
+  type ProductSlug,
+} from "./dictionaries/routes";
 
 export interface PageMetaCopy {
   title: string;
@@ -33,7 +36,7 @@ export interface ProductCopy {
   };
 }
 
-export type Dictionary = {
+export interface Dictionary {
   meta: { title: string; description: string };
   common: {
     /** Disclaimer at the bottom of product pages; `\n` separates paragraphs. */
@@ -59,14 +62,14 @@ export type Dictionary = {
     product: PageCopy;
   };
   products: Record<ProductSlug, ProductCopy>;
-};
+}
 
 const dictionaries = {
-  ro: () =>
+  ro: async () =>
     import("./dictionaries/ro.json").then(
       (module) => module.default satisfies Dictionary,
     ),
-  en: () =>
+  en: async () =>
     import("./dictionaries/en.json").then(
       (module) => module.default satisfies Dictionary,
     ),
@@ -93,5 +96,5 @@ export function formatPageTitle(pageTitle: string): string {
   return `${pageTitle} | ORVIBO`;
 }
 
-export { isLocale };
-export type { Locale, PageKey, ProductSlug };
+export { isLocale, type Locale } from "@/lib/orvibo/i18n";
+export type { PageKey, ProductSlug } from "./dictionaries/routes";

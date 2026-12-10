@@ -3,7 +3,7 @@
  * Implementation based on github.com/epicweb-dev/epic-stack
  */
 import { useState } from "react";
-import { callAll } from "../utils";
+import { callAll } from "./call-all";
 
 export function useDoubleCheck() {
   const [doubleCheck, setDoubleCheck] = useState(false);

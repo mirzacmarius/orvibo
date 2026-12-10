@@ -1,6 +1,6 @@
+import Image from "next/image";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 
 /**
  * The two products on the page and their spec lines, in orvibo.com's two

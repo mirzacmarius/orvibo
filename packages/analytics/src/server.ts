@@ -2,10 +2,10 @@ import { OpenPanel, type TrackProperties } from "@openpanel/nextjs";
 import { logger } from "@v1/logger";
 import { waitUntil } from "@vercel/functions";
 
-type Props = {
+interface Props {
   userId?: string;
   fullName?: string | null;
-};
+}
 
 export const setupAnalytics = async (options?: Props) => {
   const { userId, fullName } = options ?? {};
@@ -24,18 +24,18 @@ export const setupAnalytics = async (options?: Props) => {
       lastName,
     });
 
-    if (identifyPromise) waitUntil(identifyPromise);
+    waitUntil(identifyPromise);
   }
 
   return {
-    track: (options: { event: string } & TrackProperties) => {
+    track: (trackOptions: { event: string } & TrackProperties) => {
       if (process.env.NODE_ENV !== "production") {
-        logger.info({ track: options }, "Track");
+        logger.info({ track: trackOptions }, "Track");
 
         return;
       }
 
-      const { event, ...rest } = options;
+      const { event, ...rest } = trackOptions;
 
       waitUntil(client.track(event, rest));
     },

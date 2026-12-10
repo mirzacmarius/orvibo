@@ -29,7 +29,7 @@ export function FamilyChips({
       .split(" ")
       .map((id) => document.getElementById(id))
       .filter((section): section is HTMLElement => section !== null);
-    if (!sections.length) return;
+    if (sections.length === 0) return;
     let frame = 0;
     const update = () => {
       frame = 0;

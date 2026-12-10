@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { ProductFocusCarousel } from "@/components/orvibo/product/ProductFocusCarousel";
@@ -5,7 +6,6 @@ import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function S5Overview({ locale, text, common }: ProductViewProps) {
@@ -50,7 +50,7 @@ export function S5Overview({ locale, text, common }: ProductViewProps) {
             <div className="text-[0.94rem] leading-[0.76rem] font-bold text-center text-[#9d8766] flex items-center justify-center">
               {t("sec1.title")}
               <span className="ml-[0.26rem] pl-[0.03rem] rounded-[0.2rem] inline-block w-[1.44rem] h-[0.82rem] bg-[image:linear-gradient(87deg,rgba(193,148,96,0.57),rgba(255,217,170,0.57))] text-[0.82rem] leading-[0.82rem] font-semibold text-black">
-                {"S5"}
+                S5
               </span>
             </div>
             <div className="mt-[0.44rem] text-[0.4rem] leading-[0.48rem] font-bold text-center text-white bg-[image:linear-gradient(246deg,rgb(255,235,210)_0px,rgb(108,81,46)_100%)] bg-clip-text [-webkit-text-fill-color:transparent] tracking-[0.03rem]">
@@ -229,7 +229,7 @@ export function S5Overview({ locale, text, common }: ProductViewProps) {
           />
           <ProductReveal className="mt-[-0.4rem] text-[0.3rem] leading-[0.55rem] text-white text-center font-normal">
             <p className="mb-[0.08rem] font-bold">{t("sec8.info")}</p>
-            <span>{"0° 5° 10° 15° 20° 25°"}</span>
+            <span>0° 5° 10° 15° 20° 25°</span>
           </ProductReveal>
         </div>
         {/* sec9 */}

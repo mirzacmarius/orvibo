@@ -623,7 +623,7 @@ export function ChuanglianPhone({ locale, text, common }: ProductViewProps) {
       {/* data_source_tips */}
       <div className="px-[0.46rem] pt-[0.2rem] pb-[0.8rem] flex text-[0.192rem] leading-[1.6em] text-black/60 bg-white">
         {/* star */}
-        <div className="shrink-0">{"*"}</div>
+        <div className="shrink-0">*</div>
         {/* content */}
         <div className="flex-1">
           {common.productSpecNote.replace(/^\*\s*/, "")}

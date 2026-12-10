@@ -1,7 +1,7 @@
-import { siteButton } from "@/components/orvibo/ui/siteButton";
-import type { CompanyCopy } from "@/lib/orvibo/company/copy";
 import { cn } from "@v1/ui/utils";
 import type { ReactNode } from "react";
+import { siteButton } from "@/components/orvibo/ui/siteButton";
+import type { CompanyCopy } from "@/lib/orvibo/company/copy";
 import { PartnerApplyLink } from "./PartnerApplyLink";
 import { ChatIcon, CheckIcon, KeypadIcon, PlayGlyph, SceneIcon } from "./icons";
 
@@ -114,6 +114,7 @@ export function CompareTable({ copy }: { copy: PartnersCopy["compare"] }) {
         <table className="w-full min-w-[760px] border-collapse text-[14.5px] leading-[1.45]">
           <thead>
             <tr>
+              {/* eslint-disable-next-line jsx-a11y/control-has-associated-label -- the empty corner cell of the table */}
               <td className="sticky start-0 z-[1] w-[24%] min-w-[150px] border-b border-ov-line bg-ov-paper px-[14px] py-[12px] shadow-[1px_0_0_var(--tw-shadow-color)] shadow-ov-line" />
               {copy.head.map((name) => (
                 <th

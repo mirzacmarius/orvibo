@@ -65,7 +65,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.warm_white_light_like",
-        x: 50.0,
+        x: 50,
         y: 77.46,
         align: "center",
         size: 1.3125,
@@ -74,7 +74,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.suggested_rooms_living_room",
-        x: 50.0,
+        x: 50,
         y: 87.477,
         align: "center",
         size: 1.0625,

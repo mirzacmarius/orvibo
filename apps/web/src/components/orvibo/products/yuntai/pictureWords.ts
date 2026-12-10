@@ -87,7 +87,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.sd_card_storage",
-        x: 44.0,
+        x: 44,
         y: 39.808,
         align: "center",
         size: 0.7812,

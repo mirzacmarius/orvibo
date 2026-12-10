@@ -1,8 +1,8 @@
+import { cn } from "@v1/ui/utils";
+import { type CSSProperties, Fragment, type ReactNode } from "react";
 import { PhonePicture } from "@/components/orvibo/product/PhonePicture";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import { type CSSProperties, Fragment, type ReactNode } from "react";
 
 /** orvibo.com's phone pictures for this page (750 px wide) without their words, and each one's height in hundreds
  * of its pixels: the phone view's rem is a hundredth of the picture's width, so a word drawn at (x, y) px goes at
@@ -38,7 +38,7 @@ const HEIGHT = {
 type Slice = keyof typeof HEIGHT;
 /** Where p04's unit ends and its note begins, and where p24's service cards end and its notes begin (set below
  * them in HTML: they are long). */
-const P04_CUT = 15.0;
+const P04_CUT = 15;
 const P24_CUT = 11.36;
 
 const CENTRE = "-translate-x-1/2 -translate-y-1/2";
@@ -526,7 +526,7 @@ export function W180Phone({ locale, text }: ProductViewProps) {
         {/* smart zero cold water: the call, the reply, the rooms */}
         <PhonePicture {...pic("p07")}>
           {block(
-            1.0,
+            1,
             <>
               {heading("s5.title", "text-[0.36rem] leading-[0.52rem]")}
               <p className="mt-[0.2rem] text-[0.18rem] leading-[0.29rem] font-normal text-balance text-[#a3a7ad]">
@@ -558,7 +558,7 @@ export function W180Phone({ locale, text }: ProductViewProps) {
             6.68,
             "left",
             "text-[0.13rem] leading-[0.16rem]",
-            1.0,
+            1,
           )}
           <div className="absolute inset-x-[0.54rem] top-[9.18rem] text-[0.1rem] leading-[0.15rem] font-normal text-[#6d6c6c]">
             <p>{t("note.zeroCold")}</p>

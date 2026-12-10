@@ -1,3 +1,6 @@
+import { cn } from "@v1/ui/utils";
+import Image from "next/image";
+import type { ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { PhoneSwiper } from "@/components/orvibo/product/PhoneSwiper";
@@ -9,16 +12,13 @@ import {
 } from "@/components/orvibo/product/productPageHelpers";
 import { localizedAssetPath } from "@/lib/orvibo/localizedAsset";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import Image from "next/image";
-import type { ReactNode } from "react";
 import { PHONE_WORDS } from "./pictureWords";
 
 const FILMS = "/orvibo/products/mixpad_elf/phone";
 const AVATARS = "/orvibo/products/mixpad_7";
 
 /** A desktop line on one line: its breaks are the desktop layout's. */
-const flat = (line: string) => line.replace(/\s*\n\s*/g, " ");
+const flat = (line: string) => line.replaceAll(/\s*\n\s*/g, " ");
 
 const bubble =
   "flex h-[0.76rem] shrink-0 items-center whitespace-nowrap rounded-full";

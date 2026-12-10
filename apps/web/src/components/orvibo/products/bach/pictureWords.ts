@@ -71,7 +71,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.mixctrl_2_0_multi",
-        x: 50.0,
+        x: 50,
         y: 14.912,
         align: "center",
         size: 5.6701,
@@ -113,7 +113,7 @@ export const DESKTOP_WORDS = {
       {
         k: "pic.breathing_light",
         x: 51.701,
-        y: 20.0,
+        y: 20,
         align: "center",
         size: 5.034,
         weight: 500,

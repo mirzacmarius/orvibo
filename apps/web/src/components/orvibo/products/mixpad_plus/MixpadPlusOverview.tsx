@@ -1,13 +1,13 @@
+import { cn } from "@v1/ui/utils";
+import Image from "next/image";
+import Link from "next/link";
+import { Fragment } from "react";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { ProductSlideshow } from "@/components/orvibo/product/ProductSlideshow";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import { orviboRoutes } from "@/lib/orvibo/routes";
-import { cn } from "@v1/ui/utils";
-import Image from "next/image";
-import Link from "next/link";
-import { Fragment } from "react";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 /** The pictures clean.py cuts out of orvibo.com's diagrams: the wheel without its words, the "Open" logos, the project photos. */
@@ -663,7 +663,7 @@ export function MixpadPlusOverview({
       >
         {group.pills.map((pill, i) => (
           <li
-            // biome-ignore lint/suspicious/noArrayIndexKey: a group can list a pill twice, as orvibo.com's does.
+            // eslint-disable-next-line react/no-array-index-key -- a group can list a pill twice, as orvibo.com's does.
             key={`${pill}-${i}`}
             className={cn(
               "flex items-center justify-center rounded-[0.04rem] px-[0.06rem] py-[0.03rem] text-center",

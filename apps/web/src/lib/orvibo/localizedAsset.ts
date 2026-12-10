@@ -1,5 +1,5 @@
-import type { Locale } from "./i18n";
 import { assetUrl } from "./assetUrl";
+import type { Locale } from "./i18n";
 import { LOCALIZED_ASSETS } from "./localized-assets.generated";
 
 /**

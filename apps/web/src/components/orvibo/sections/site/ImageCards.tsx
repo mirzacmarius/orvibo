@@ -1,7 +1,7 @@
-import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import NextLink from "next/link";
-import { ArrowIcon } from "../../ui/icons";
+import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { SiteImg } from "./SiteImg";
+import { ArrowIcon } from "../../ui/icons";
 
 export interface ImageCard {
   href: string;

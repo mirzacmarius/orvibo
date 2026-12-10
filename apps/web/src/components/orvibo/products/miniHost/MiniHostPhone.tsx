@@ -1,7 +1,7 @@
+import Image from "next/image";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { BODYSENSOR_PHONE_WORDS, PHONE_WORDS } from "./pictureWords";
 
 export function MiniHostPhone({ locale, text, common }: ProductViewProps) {

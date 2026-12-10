@@ -7,6 +7,7 @@ import plugin from "tailwindcss/plugin";
  * (global.orvibo.com). Sizes are in px and vw, never rem: the root font size
  * follows orvibo.com's rem layout (75–133px, see orvibo.css).
  */
+// eslint-disable-next-line typescript/unbound-method -- Tailwind hands plugins these functions to destructure
 const orviboSite = plugin(({ addComponents }) => {
   const heading = {
     fontWeight: "450",
@@ -96,6 +97,7 @@ export default {
         orvibo: {
           bg: "#f0f2f5",
           fg: "#111111",
+          // eslint-disable-next-line typescript/no-deprecated -- a colour named link, not the deprecated String#link the checker confuses it with
           link: "#0d7fef",
           "link-hover": "#359ffc",
           "link-active": "#005ec9",

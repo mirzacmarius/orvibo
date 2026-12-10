@@ -6,7 +6,6 @@
     "dev": "next dev -p 3001",
     "build": "next build",
     "clean": "git clean -xdf .next .turbo node_modules",
-    "lint": "biome lint",
     "start": "next start",
     "typecheck": "bun check",
     "orvibo:upload-r2": "bun scripts/orvibo-upload-r2.ts",

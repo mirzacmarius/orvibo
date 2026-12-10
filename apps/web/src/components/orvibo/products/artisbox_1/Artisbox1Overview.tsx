@@ -1,3 +1,4 @@
+import { cn } from "@v1/ui/utils";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { BalancedLines } from "@/components/orvibo/product/BalancedLines";
@@ -5,7 +6,6 @@ import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { ProductSlideshow } from "@/components/orvibo/product/ProductSlideshow";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
 
 const DIR = "/guanwang_second/front/images/artisbox";
 

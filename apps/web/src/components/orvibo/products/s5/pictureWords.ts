@@ -13,7 +13,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.each_light_instant_response",
-        x: 50.0,
+        x: 50,
         y: 87.003,
         align: "center",
         size: 4.6326,
@@ -74,7 +74,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.motion_sensor",
-        x: 50.0,
+        x: 50,
         y: 15.138,
         align: "center",
         size: 10.3704,
@@ -83,7 +83,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.fully_automatic",
-        x: 50.0,
+        x: 50,
         y: 22.924,
         align: "center",
         size: 10.3704,
@@ -142,7 +142,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.light_output",
-        x: 0.0,
+        x: 0,
         y: 84.283,
         align: "left",
         size: 2.5181,
@@ -189,7 +189,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.if_infringing_contact_us",
-        x: 50.0,
+        x: 50,
         y: 95.087,
         align: "center",
         size: 4.2718,
@@ -208,7 +208,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.if_infringing_contact_us",
-        x: 50.0,
+        x: 50,
         y: 95.087,
         align: "center",
         size: 4.2718,

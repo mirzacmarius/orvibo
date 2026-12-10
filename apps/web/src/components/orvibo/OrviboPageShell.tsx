@@ -1,3 +1,5 @@
+import { notFound } from "next/navigation";
+import type { ReactNode } from "react";
 import { type PageCopy, isLocale } from "@/app/[locale]/dictionaries";
 import { SiteShell } from "@/components/orvibo/layout";
 import { ContactBand } from "@/components/orvibo/sections/site/ContactBand";
@@ -14,8 +16,6 @@ import {
 import type { Locale } from "@/lib/orvibo/i18n";
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { getSiteCopy } from "@/lib/orvibo/siteCopy";
-import { notFound } from "next/navigation";
-import type { ReactNode } from "react";
 
 interface OrviboPageShellProps {
   locale: string;

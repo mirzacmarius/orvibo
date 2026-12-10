@@ -4,7 +4,7 @@ interface LogoProps {
   width?: number;
   height?: number;
   className?: string;
-  [key: string]: unknown | undefined;
+  [key: string]: unknown;
 }
 
 export function Logo({ width, height, className, ...args }: LogoProps) {

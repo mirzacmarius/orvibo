@@ -1,9 +1,9 @@
+import Image from "next/image";
+import type { ReactNode } from "react";
 import { ProductScrollFrames } from "@/components/orvibo/product/ProductScrollFrames";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
-import type { ReactNode } from "react";
 import { PHONE_WORDS } from "./pictureWords";
 
 /** The desktop page's laurels and award wall background. */
@@ -29,7 +29,7 @@ const COLORS: [string, string][] = [
 ];
 
 /** The desktop's titles and lines carry its line breaks: on the phone they flow. */
-const flat = (line: string) => line.replace(/\s*\n\s*/g, " ");
+const flat = (line: string) => line.replaceAll(/\s*\n\s*/g, " ");
 
 /** A badge's last line, e.g. "{96} patents": the number in braces set large, as on the desktop page. */
 function Stat({ text }: { text: string }): ReactNode {
