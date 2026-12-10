@@ -72,6 +72,13 @@ previous build is warm. It copies only files whose content changed, and reinstal
 whenever `bun.lock` or a `package.json` changed. Deleting that folder is always safe: the next build
 is just cold.
 
+Every CI step has a time budget, and a step over its budget fails even when it passed, so CI cannot
+get slower without anyone noticing (`.ci/run.ts`; the log prints each step's time against its
+budget). The checks job runs its install (15 s) and `ci:checks` (5 s) through `.ci/budget.ts`. The
+build job has 15 s for its setup (slot, copy, install) and 35 s for the build on a cache hit; a cache
+miss (a dependency change, a slot's first build, or no free slot) gets 60 s and 180 s. When a budget
+fails, find what got slower and fix that. Raise a budget only on purpose, in a change of its own.
+
 To make a Mac the CI machine, turn on Remote Login (System Settings → General → Sharing), then run
 `sh .ci/setup-mac.sh` from an up-to-date checkout of `main`. Run it again after `packageManager` in
 `package.json` moves to another Bun, since heavy runs only that exact Bun. Heavy can send a check to any

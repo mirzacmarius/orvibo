@@ -16,16 +16,16 @@
         "run": [
           "sh",
           "-c",
-          "bun install --frozen-lockfile && bun run ci:checks"
+          "bun .ci/budget.ts 15 sh -c 'bun install --frozen-lockfile && bun run lint:code --print-config >/dev/null' && bun .ci/budget.ts 5 bun run ci:checks"
         ],
         "when": "always",
-        "seconds": 30
+        "seconds": 20
       },
       {
         "id": "build",
         "run": ["bun", ".ci/build.ts"],
         "when": "always",
-        "seconds": 120
+        "seconds": 50
       }
     ]
   },
