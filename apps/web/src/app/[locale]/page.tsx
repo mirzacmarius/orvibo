@@ -1,16 +1,21 @@
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { getDictionary, isLocale } from "./dictionaries";
-import { OrviboVideoCenter } from "@/components/orvibo/OrviboVideoCenter";
 import { SiteShell } from "@/components/orvibo/layout";
-import { ActionCardsSection } from "@/components/orvibo/sections/ActionCardsSection";
-import { FeatureImageSection } from "@/components/orvibo/sections/FeatureImageSection";
-import { FeatureSwiperSection } from "@/components/orvibo/sections/FeatureSwiperSection";
-import { HeroVideoBanner } from "@/components/orvibo/sections/HeroVideoBanner";
-import { ProductGridSection } from "@/components/orvibo/sections/ProductGridSection";
-import { StoreVideoSection } from "@/components/orvibo/sections/StoreVideoSection";
+import { CineSection } from "@/components/orvibo/sections/site/CineSection";
+import { ContactBand } from "@/components/orvibo/sections/site/ContactBand";
+import { FamilyBento } from "@/components/orvibo/sections/site/FamilyBento";
+import { HomeHero } from "@/components/orvibo/sections/site/HomeHero";
+import { ImageCards } from "@/components/orvibo/sections/site/ImageCards";
+import { SectionHead } from "@/components/orvibo/sections/site/SectionHead";
+import { ShowSection } from "@/components/orvibo/sections/site/ShowSection";
+import { StatsBand } from "@/components/orvibo/sections/site/StatsBand";
+import { ArrowLink, ButtonLink } from "@/components/orvibo/ui/siteButton";
+import { allProducts } from "@/lib/orvibo/catalog";
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { localeAlternates } from "@/lib/orvibo/site";
+import { countBeforeNoun, fill, getSiteCopy } from "@/lib/orvibo/siteCopy";
+import { BRAND_FILM, film, scene } from "@/lib/orvibo/siteMedia";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { isLocale } from "./dictionaries";
 
 export async function generateMetadata({
   params,
@@ -19,7 +24,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
-  return { alternates: localeAlternates(locale, "") };
+  const copy = getSiteCopy(locale).home.meta;
+  return {
+    title: { absolute: copy.title },
+    description: copy.description,
+    alternates: localeAlternates(locale, ""),
+  };
 }
 
 export default async function Page({
@@ -30,223 +40,274 @@ export default async function Page({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
 
-  const dict = await getDictionary(locale);
+  const copy = getSiteCopy(locale);
+  const home = copy.home;
   const base = `/${locale}`;
   const routes = orviboRoutes(base);
+  const family = (id: string) => `${routes.productList}#${id}`;
+  const slides = home.hero.slides;
+  const productCount = allProducts().length;
 
   return (
-    <div className="orvibo-home min-h-screen min-w-0 bg-[#f0f2f5] text-[#111]">
-      <SiteShell base={base} dict={dict}>
-        <div className="w-full">
-          <HeroVideoBanner
-            learnMoreHref={routes.product("mixstation")}
-            learnMoreLabel={dict.common.learnMore}
-            learnMoreTopMargin={0.45}
-            logo={{
-              alt: "MixStation",
-              height: 2.23,
-              src: "/guanwang_second/front/images/new/products/mixstation/logo_home-1a3457a96c.png",
-              width: 5.95,
-            }}
-            maskTopPadding={3.67}
-            videoSrc="/orvibo/videos/mixstation_1.mp4"
-            watchLabel={dict.common.watchVideo}
-            watchVideoSrc="/orvibo/videos/mixStation.mp4"
-          />
+    <SiteShell base={base} header="overlay">
+      <div className="ov-page">
+        <HomeHero
+          label={home.hero.label}
+          pauseLabel={home.hero.pause}
+          playLabel={home.hero.play}
+          slides={[
+            {
+              id: "home",
+              ...slides.home,
+              cta: { href: routes.productList, label: slides.home.cta },
+              film: { src: BRAND_FILM, label: slides.home.film },
+              media: { film: film("home") },
+              duration: 7800,
+            },
+            {
+              id: "mixpad",
+              ...slides.mixpad,
+              cta: { href: family("panels"), label: slides.mixpad.cta },
+              media: { film: film("mixpad") },
+              duration: 5800,
+            },
+            {
+              id: "lighting",
+              ...slides.lighting,
+              cta: { href: family("lighting"), label: slides.lighting.cta },
+              media: { film: film("sopro") },
+              duration: 9400,
+            },
+            {
+              id: "hotels",
+              ...slides.hotels,
+              cta: {
+                href: routes.solution("hospitality"),
+                label: slides.hotels.cta,
+              },
+              media: { film: film("hotel") },
+              duration: 6600,
+            },
+            {
+              id: "climate",
+              ...slides.climate,
+              cta: {
+                href: routes.product("mixstation"),
+                label: slides.climate.cta,
+              },
+              media: { film: film("mixstation") },
+              duration: 5400,
+            },
+            {
+              id: "partners",
+              ...slides.partners,
+              cta: { href: routes.partners, label: slides.partners.cta },
+              media: { image: scene("panels-wall", "72% 55%") },
+              duration: 7000,
+            },
+          ]}
+        />
 
-          <HeroVideoBanner
-            description={dict.hero.headline}
-            learnMoreHref={routes.productList}
-            learnMoreLabel={dict.common.learnMore}
-            marginTop={0.2}
-            title={dict.hero.subheadline}
-            videoSrc="/orvibo/videos/orvibo_quanzhai_bg.mp4"
-          />
+        <StatsBand label={slides.home.eyebrow} stats={home.stats} />
 
-          <HeroVideoBanner
-            learnMoreHref={routes.app}
-            learnMoreLabel={dict.common.learnMore}
-            logo={{
-              alt: "HomeAI",
-              height: 0.67,
-              marginTop: 0.3,
-              src: "/guanwang_second/front/images/homeai4/icon_home_logo-7a0f0510b9.svg",
-              width: 4.69,
-            }}
-            marginTop={0.2}
-            title={dict.hero.tagline}
-            titleTopMargin={0}
-            videoSrc="/orvibo/videos/orvibo_homeai4_all_banner2.mp4"
-            watchLabel={dict.common.watchVideo}
-            watchVideoSrc="/orvibo/videos/orvibo_homeai4_all.mp4"
-          />
+        <ShowSection
+          actions={
+            <ButtonLink href={family("panels")}>{home.panels.cta}</ButtonLink>
+          }
+          image={scene("panels-wall")}
+          imageAlt={home.panels.title}
+          lead={home.panels.lead}
+          title={home.panels.title}
+        />
 
-          <FeatureImageSection
-            ctaHref={routes.product("gaosi")}
-            ctaLabel={dict.common.learnMore}
-            imageSrc="/guanwang_second/front/images/products/gaosi/1600--808-dd596dd4a5.jpg"
-            subtitle={dict.highlights.switchTagline}
-            title={dict.highlights.switch}
-          />
+        <CineSection
+          actions={
+            <ButtonLink href={routes.solutions} variant="light">
+              {home.solutions.cta}
+            </ButtonLink>
+          }
+          image={scene("b-lakehouse", "50% 60%")}
+          lead={home.solutions.lead}
+          title={home.solutions.title}
+        />
 
-          <FeatureSwiperSection
-            ctaHref={routes.product("mixpad_7_ultra")}
-            ctaLabel={dict.common.learnMore}
-            slides={[
-              {
-                src: "/guanwang_second/front/images/2020/index/sec02_1-34b9929249.jpg",
-                alt: dict.highlights.mixPad,
-              },
-              {
-                src: "/guanwang_second/front/images/2020/index/sec02_2-ca97560daa.jpg",
-                alt: dict.highlights.mixPad,
-              },
-            ]}
-            subtitle={dict.highlights.mixPadTagline}
-            title={dict.highlights.mixPad}
-          />
+        <ImageCards
+          cards={[
+            {
+              href: routes.solution("homes"),
+              tag: copy.solutions.homes.tag,
+              title: copy.solutions.homes.card,
+              more: copy.solutions.seeSolution,
+              image: scene("living-panel", "38% 50%"),
+            },
+            {
+              href: routes.solution("developers"),
+              tag: copy.solutions.developments.tag,
+              title: copy.solutions.developments.card,
+              more: copy.solutions.seeSolution,
+              image: scene("dev-tower", "62% 50%"),
+            },
+            {
+              href: routes.solution("hospitality"),
+              tag: copy.solutions.hotels.tag,
+              title: copy.solutions.hotels.card,
+              more: copy.solutions.seeSolution,
+              image: scene("hotel-room", "60% 50%"),
+            },
+          ]}
+          label={home.solutions.title}
+        />
 
-          <FeatureImageSection
-            ctaHref={routes.product("cangqiong")}
-            ctaLabel={dict.common.learnMore}
-            imageSrc="/guanwang_second/front/images/2020/index/sec3-e67092a725.png"
-            subtitle={dict.highlights.lightingTagline}
-            title={dict.highlights.lighting}
-          />
+        <ShowSection
+          actions={
+            <ButtonLink href={family("switches")}>
+              {home.switches.cta}
+            </ButtonLink>
+          }
+          image={scene("b-bach")}
+          imageAlt={home.switches.title}
+          lead={home.switches.lead}
+          title={home.switches.title}
+        />
 
-          <ProductGridSection
-            items={[
-              {
-                href: routes.product("curtain_3d"),
-                imageSrc:
-                  "/guanwang_second/front/images/2020/index/pic-8c18754e44.png",
-                title: dict.productGrid.curtain3d,
-                wrapperHeight: 5.26,
-                wrapperWidth: 10.55,
-              },
-              {
-                backgroundSize: "contain",
-                href: routes.product("s5"),
-                imageSrc:
-                  "/guanwang_second/front/images/products/s5/pro-7d582e11c3.png",
-                title: dict.productGrid.spotlightS5,
-                wrapperHeight: 5.26,
-                wrapperWidth: 5.07,
-              },
-              {
-                href: routes.product("daofeng"),
-                imageSrc:
-                  "/guanwang_second/front/images/2020/index/daofeng-2ef460b3b8.png",
-                title: dict.productGrid.daofeng,
-              },
-              {
-                backgroundSize: "contain",
-                href: routes.product("v5"),
-                imageSrc:
-                  "/guanwang_second/front/images/2020/nav/product_2_4-0080946f53.png",
-                title: dict.productGrid.lockV5,
-              },
-              {
-                backgroundSize: "contain",
-                href: routes.product("light"),
-                imageSrc:
-                  "/guanwang_second/front/mobile/images/new/product/light/product-f57bbf70ce.png",
-                title: dict.productGrid.bauhausLight,
-              },
-            ]}
-            title={dict.productGrid.title}
-            titleHref={routes.productList}
-          />
+        <ShowSection
+          actions={
+            <ButtonLink href={family("lighting")}>
+              {home.lighting.cta}
+            </ButtonLink>
+          }
+          image={scene("b-skydome", "50% 30%")}
+          imageAlt={home.lighting.title}
+          lead={home.lighting.lead}
+          title={home.lighting.title}
+          tone="white"
+        />
 
-          <StoreVideoSection
-            body={dict.store.body}
-            playLabel={dict.common.playVideo}
-            storeHref={routes.store}
-            storeLabel={dict.common.visitStore}
-            title={dict.store.title}
-            videoSrc="/orvibo/videos/orvibo_store_pc.mp4"
-            watchVideoSrc="/orvibo/videos/orvibo_store_all.mp4"
-          />
+        <CineSection
+          actions={
+            <ButtonLink href={family("climate")} variant="light">
+              {home.climate.cta}
+            </ButtonLink>
+          }
+          align="side"
+          image={{ ...film("mixstation").poster, position: "62% 50%" }}
+          lead={home.climate.lead}
+          title={home.climate.title}
+        />
 
-          <ActionCardsSection
-            items={[
-              {
-                body: dict.cards.partnership.desc,
-                href: routes.cooperation,
-                imageSrc:
-                  "/guanwang_second/front/images/2020/index/sec6_1-89269b671e.jpg",
-                label: dict.common.learnMore,
-                title: dict.cards.partnership.title,
-              },
-              {
-                body: dict.cards.custom.desc,
-                href: routes.service("customization"),
-                imageSrc:
-                  "/guanwang_second/front/images/2020/index/sec6_2-574c2a4402.jpg",
-                label: dict.common.learnMore,
-                title: dict.cards.custom.title,
-              },
-              {
-                body: dict.cards.cases.desc,
-                href: routes.service("case"),
-                imageSrc:
-                  "/guanwang_second/front/images/2020/index/sec6_3-f265c5b27d.jpg",
-                label: dict.common.learnMore,
-                title: dict.cards.cases.title,
-              },
-            ]}
-          />
+        <ShowSection
+          actions={
+            <ButtonLink href={family("locks")}>{home.locks.cta}</ButtonLink>
+          }
+          image={scene("lock-wall")}
+          imageAlt={home.locks.title}
+          lead={home.locks.lead}
+          title={home.locks.title}
+        />
 
-          <OrviboVideoCenter
-            heading={dict.videos.sectionTitle}
-            headingHref={routes.exploreConference}
-            items={[
-              {
-                id: "video05",
-                layout: "wide",
-                thumbSrc:
-                  "/guanwang_second/front/images/2020/index/video_mixstation-507ffdc772.png",
-                title: dict.videos.items.mixstation,
-                mp4Src: "/orvibo/videos/mixStation.mp4",
-              },
-              {
-                id: "video04",
-                layout: "standard",
-                thumbSrc:
-                  "/guanwang_second/front/images/2020/index/video_product-4de220e270.png",
-                title: dict.videos.items.tvc,
-                mp4Src: "/orvibo/videos/orvibo_tvc_matter.mp4",
-              },
-              {
-                id: "video02",
-                layout: "standard",
-                thumbSrc:
-                  "/guanwang_second/front/mobile/images/home/sopro-b8d4b6986b.png",
-                title: dict.videos.items.sopro,
-                mp4Src:
-                  "/8f4239b1vodgzp1251222210/3a80b318387702293679134921/0lwcQ5V5mQEA.mp4",
-              },
-              {
-                id: "video01",
-                layout: "standard",
-                thumbSrc:
-                  "/guanwang_second/front/images/2020/index/video_s5-9f7375ca96.png",
-                title: dict.videos.items.s5,
-                mp4Src:
-                  "/8f4239b1vodgzp1251222210/e0a1ec6a5285890810435126378/jSP056nNeWMA.mp4",
-              },
-              {
-                id: "video03",
-                layout: "standard",
-                thumbSrc:
-                  "/guanwang_second/front/images/2020/index/video_quanwu-eafb6b7634.png",
-                title: dict.videos.items.wholeHome,
-                mp4Src: "/orvibo/videos/orvibo_2022_quanwu.mp4",
-              },
-            ]}
-          />
-        </div>
-      </SiteShell>
-    </div>
+        <section
+          aria-labelledby="ov-home-system"
+          className="py-[clamp(64px,9vw,120px)]"
+        >
+          <div className="ov-wrap">
+            <SectionHead
+              action={
+                <ArrowLink href={routes.productList}>
+                  {home.system.all}
+                </ArrowLink>
+              }
+              id="ov-home-system"
+              layout="center"
+              lead={home.system.lead}
+              title={home.system.title}
+            />
+            <FamilyBento
+              tiles={[
+                {
+                  href: family("panels"),
+                  title: copy.families.panels.name,
+                  text: copy.families.panels.text,
+                  image: scene("b-mixpad4", "16% 50%"),
+                  size: "big",
+                },
+                {
+                  href: family("switches"),
+                  title: copy.families.switches.name,
+                  text: copy.families.switches.text,
+                  image: scene("b-euler", "70% 50%"),
+                },
+                {
+                  href: family("lighting"),
+                  title: copy.families.lighting.name,
+                  text: copy.families.lighting.text,
+                  image: scene("living-light"),
+                },
+                {
+                  href: family("shading"),
+                  title: copy.families.shading.name,
+                  text: copy.families.shading.text,
+                  image: scene("b-curtain", "50% 35%"),
+                },
+                {
+                  href: family("locks"),
+                  title: copy.families.locks.name,
+                  text: copy.families.locks.text,
+                  image: scene("b-v5", "62% 40%"),
+                },
+                {
+                  href: family("security"),
+                  title: copy.families.security.name,
+                  text: copy.families.security.text,
+                  image: scene("b-s3", "50% 30%"),
+                },
+                {
+                  href: family("climate"),
+                  title: copy.families.climate.name,
+                  text: copy.families.climate.text,
+                  image: { ...film("mixstation").poster, position: "66% 50%" },
+                },
+                {
+                  href: routes.productList,
+                  title: fill(home.system.allTile, {
+                    count: countBeforeNoun(locale, productCount),
+                  }),
+                  text: home.system.allTileText,
+                  image: scene("system-flat"),
+                  size: "wide",
+                },
+              ]}
+            />
+          </div>
+        </section>
+
+        <section
+          aria-labelledby="ov-home-partner"
+          className="bg-ov-soft py-[clamp(64px,9vw,120px)]"
+        >
+          <div className="ov-wrap">
+            <SectionHead
+              action={
+                <ButtonLink href={routes.partners}>
+                  {home.partner.cta}
+                </ButtonLink>
+              }
+              className="!mb-0"
+              eyebrow={home.partner.eyebrow}
+              id="ov-home-partner"
+              lead={home.partner.lead}
+              title={home.partner.title}
+            />
+          </div>
+        </section>
+
+        <ContactBand
+          cta={copy.contact.cta}
+          eyebrow={copy.contact.eyebrow}
+          href={routes.contact}
+          lead={copy.contact.lead}
+          title={copy.contact.title}
+        />
+      </div>
+    </SiteShell>
   );
 }

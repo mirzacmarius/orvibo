@@ -36,6 +36,7 @@
   /* The new look (global.orvibo.com): page gutter and header height. */
   --ov-pad: clamp(20px, 4.4vw, 56px);
   --ov-hdr: 76px;
+  --ov-ease: cubic-bezier(0.2, 0.65, 0.2, 1);
   font-family: var(--font-inter), "PingFang SC", Helvetica, "Microsoft YaHei",
     sans-serif;
   font-weight: 500;
@@ -90,5 +91,351 @@ body:has(.orvibo-site) {
   33.34%,
   100% {
     opacity: 0;
+  }
+}
+
+/* ---------------------------------------------------------------------------------------------------------------
+   The new look (global.orvibo.com): site header, its menus and the phone drawer. Sizes in px, never rem (see
+   AGENTS.md, "Root font size"). */
+
+html.ov-lock {
+  overflow: hidden;
+}
+
+#main:focus {
+  outline: none;
+}
+
+.ov-hdr {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  height: var(--ov-hdr);
+  color: #fff;
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  background: rgba(13, 14, 16, 0.88);
+  -webkit-backdrop-filter: saturate(1.6) blur(20px);
+  backdrop-filter: saturate(1.6) blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  transition:
+    background-color 0.35s var(--ov-ease),
+    border-color 0.35s var(--ov-ease);
+}
+
+.ov-hdr[data-mode="static"] {
+  position: relative;
+}
+
+.ov-hdr[data-over] {
+  background: transparent;
+  border-color: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.ov-nav-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: inherit;
+  font-size: 14.5px;
+  font-weight: 450;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  opacity: 0.88;
+  transition:
+    opacity 0.2s,
+    background-color 0.2s;
+}
+
+.ov-nav-item:hover,
+.ov-nav-item[data-open] {
+  background: rgba(255, 255, 255, 0.1);
+  opacity: 1;
+}
+
+.ov-nav-item[aria-current="page"] {
+  opacity: 1;
+  color: #d9c39b;
+}
+
+.ov-nav-accent {
+  color: #d9c39b;
+  opacity: 1;
+}
+
+@media (max-width: 1180px) {
+  .ov-nav-item {
+    padding: 0 7px;
+    font-size: 14px;
+  }
+}
+
+/* display comes from Tailwind classes (inline-flex, min-[1024px]:hidden): this file loads after Tailwind's
+   utilities, so a display set here would beat the responsive ones. */
+.ov-hdr-pill,
+.ov-hdr-burger {
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.ov-hdr-pill {
+  height: 40px;
+  padding: 0 12px;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.ov-hdr-burger {
+  width: 44px;
+  height: 44px;
+}
+
+.ov-hdr[data-over] .ov-hdr-pill,
+.ov-hdr[data-over] .ov-hdr-burger {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.ov-dd {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: -12px;
+  z-index: 70;
+}
+
+.ov-dd[data-align="end"] {
+  left: auto;
+  right: 0;
+}
+
+/* bridges the gap under the button, so the pointer can reach the panel */
+.ov-dd::before {
+  content: "";
+  position: absolute;
+  inset: -16px 0 auto;
+  height: 16px;
+}
+
+.ov-dd[hidden],
+.ov-drawer[hidden] {
+  display: none;
+}
+
+.ov-dd-panel {
+  padding: 14px;
+  border: 1px solid rgba(16, 18, 20, 0.08);
+  border-radius: 18px;
+  background: #fbfaf7;
+  color: #101214;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.28);
+}
+
+.ov-dd-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  transition: background-color 0.2s;
+}
+
+.ov-dd-item:hover {
+  background: #f4f2ed;
+}
+
+.ov-dd-item.ov-dd-foot {
+  justify-content: space-between;
+  margin-top: 4px;
+  border-top: 1px solid #e2ded5;
+  border-radius: 0 0 12px 12px;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.ov-dd-item b {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.ov-dd-item b + span {
+  display: block;
+  font-size: 13.5px;
+  line-height: 1.35;
+  color: #5f646a;
+}
+
+.ov-dd-thumb {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ebe8e1;
+}
+
+.ov-dd-thumb img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.ov-dd-thumb img[data-cover] {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ov-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  background: #f4f2ed;
+  color: #101214;
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* the close button sits on paper, not on the dark bar */
+.ov-drawer .ov-hdr-burger {
+  border-color: #cfc9bd;
+}
+
+.ov-drawer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 2px;
+  border-bottom: 1px solid #e2ded5;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+/* Pages in the new look: Instrument Sans on warm paper (product pages keep Inter for their CN bodies). */
+.ov-page {
+  background: #f4f2ed;
+  color: #101214;
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Home hero: films and photographs under a dark gradient, tabs with a progress bar. */
+.ov-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(0deg, rgba(6, 7, 9, 0.82) 0%, rgba(6, 7, 9, 0.42) 34%, rgba(6, 7, 9, 0) 62%),
+    linear-gradient(90deg, rgba(6, 7, 9, 0.5) 0%, rgba(6, 7, 9, 0) 55%);
+}
+
+@media (max-width: 760px) {
+  .ov-hero-media::after {
+    background: linear-gradient(0deg, rgba(6, 7, 9, 0.88) 0%, rgba(6, 7, 9, 0.5) 42%, rgba(6, 7, 9, 0.05) 72%);
+  }
+}
+
+.ov-hero-video {
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+
+.ov-hero-video.is-ready {
+  opacity: 1;
+}
+
+.ov-hero-copy > * {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.8s var(--ov-ease),
+    transform 0.8s var(--ov-ease);
+}
+
+[aria-hidden="false"] > .ov-hero-copy > * {
+  opacity: 1;
+  transform: none;
+}
+
+[aria-hidden="false"] > .ov-hero-copy > :nth-child(2) {
+  transition-delay: 0.08s;
+}
+
+[aria-hidden="false"] > .ov-hero-copy > :nth-child(3) {
+  transition-delay: 0.16s;
+}
+
+[aria-hidden="false"] > .ov-hero-copy > :nth-child(4) {
+  transition-delay: 0.24s;
+}
+
+.ov-hero-tab::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.ov-hero-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #fff;
+}
+
+.ov-hero-bar[data-state="on"] {
+  animation-name: ov-hero-bar;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+.ov-hero-bar[data-state="seen"] {
+  width: 100%;
+}
+
+@keyframes ov-hero-bar {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ov-hero-copy > * {
+    transition: none;
   }
 }

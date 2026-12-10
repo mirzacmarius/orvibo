@@ -1,7 +1,8 @@
 "use client";
 
-import { Tabs, TabsList, TabsTrigger } from "@v1/ui/tabs";
 import type { ProductTab } from "@/lib/orvibo/products/types";
+import { Tabs, TabsList, TabsTrigger } from "@v1/ui/tabs";
+import { cn } from "@v1/ui/utils";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
@@ -24,7 +25,13 @@ interface ProductDetailNavProps {
   base: string;
   tabs: ProductTab[];
   stickyClassName?: string;
+  /** "Products /" before the title, linking to the product's family on Produse. */
+  crumbs?: { label: string; products: string; productsHref: string };
 }
+
+/** Tab look of the product menu: grey, white when active (global.orvibo.com's dark bar). */
+const TAB_CLASS =
+  "h-auto rounded-none bg-transparent p-0 font-ov text-[13.5px] font-medium leading-[50px] text-ov-on-2 shadow-none transition-colors hover:text-white data-[state=active]:bg-transparent data-[state=active]:text-white data-[state=active]:shadow-none max-[767px]:leading-[1.4]";
 
 export function ProductDetailNav({
   title,
@@ -32,6 +39,7 @@ export function ProductDetailNav({
   base,
   tabs,
   stickyClassName = "",
+  crumbs,
 }: ProductDetailNavProps) {
   const pathname = usePathname();
   const sectionTabs = tabs.filter((tab) => tab.sectionId);
@@ -98,14 +106,41 @@ export function ProductDetailNav({
 
   return (
     <div
-      className={`sticky top-0 z-40 h-[50px] min-h-[50px] w-full bg-[#1a1a1a] shadow-[0_1px_4px_rgba(0,0,0,0.1)] ${stickyClassName === "pZindex" ? "z-50" : ""}`}
+      className={cn(
+        "sticky top-0 z-40 h-[50px] min-h-[50px] w-full border-b border-[rgba(255,255,255,0.07)] bg-[rgba(13,14,16,0.92)] font-ov backdrop-blur-[20px] backdrop-saturate-[1.6] max-[767px]:h-auto",
+        stickyClassName === "pZindex" && "z-50",
+      )}
     >
-      <div className="mx-auto flex h-full w-full max-w-[min(16rem,1760px)] items-center justify-between gap-[0.24rem] bg-[#1a1a1a] max-lg:gap-[18px] px-[clamp(16px,8vw,144px)] max-[1360px]:px-[24px] max-[767px]:h-auto max-[767px]:min-h-[50px] max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[9px] max-[767px]:px-[16px] max-[767px]:py-[9px]">
-        <div className="min-w-0 flex-1 overflow-hidden text-ellipsis whitespace-nowrap text-[0.18rem] font-bold leading-[50px] text-[#777] max-lg:text-[13.5px] max-[767px]:whitespace-normal max-[767px]:leading-[1.4]">
-          {title}
-        </div>
+      <div className="ov-wrap flex h-full items-center justify-between gap-[24px] max-[767px]:flex-col max-[767px]:items-start max-[767px]:gap-[9px] max-[767px]:py-[9px]">
+        <nav
+          aria-label={crumbs?.label}
+          className="flex min-w-0 flex-1 items-center gap-[8px] overflow-hidden whitespace-nowrap text-[14px] leading-[50px] max-[767px]:whitespace-normal max-[767px]:leading-[1.4]"
+        >
+          {crumbs ? (
+            <>
+              <Link
+                className="flex-none text-ov-on-2 transition-colors hover:text-white"
+                href={crumbs.productsHref}
+              >
+                {crumbs.products}
+              </Link>
+              <span
+                aria-hidden="true"
+                className="flex-none text-ov-on-2 opacity-50"
+              >
+                /
+              </span>
+            </>
+          ) : null}
+          <span
+            aria-current="page"
+            className="min-w-0 overflow-hidden text-ellipsis font-medium text-white"
+          >
+            {title}
+          </span>
+        </nav>
         <Tabs value={activeValue} className="flex shrink-0">
-          <TabsList className="flex h-auto justify-end gap-[0.32rem] overflow-x-auto max-lg:gap-[24px] rounded-none bg-transparent p-0 text-[#777] max-[767px]:w-full max-[767px]:justify-start">
+          <TabsList className="flex h-auto justify-end gap-[28px] overflow-x-auto rounded-none bg-transparent p-0 text-ov-on-2 max-lg:gap-[22px] max-[767px]:w-full max-[767px]:justify-start">
             {tabs.map((tab) => {
               if (tab.segment) {
                 const href = `${base}/product/${slug}/${tab.segment}`;
@@ -114,7 +149,7 @@ export function ProductDetailNav({
                     asChild
                     key={tab.id}
                     value={tab.segment}
-                    className="h-auto rounded-none bg-transparent p-0 text-[0.16rem] font-medium leading-[50px] max-lg:text-[12px] text-[#777] shadow-none transition-colors hover:text-[#ccc] data-[state=active]:bg-transparent data-[state=active]:font-semibold data-[state=active]:text-[#ccc] data-[state=active]:shadow-none max-[767px]:leading-[1.4]"
+                    className={TAB_CLASS}
                   >
                     <Link href={href}>{tab.label}</Link>
                   </TabsTrigger>
@@ -127,7 +162,7 @@ export function ProductDetailNav({
                     asChild
                     key={tab.id}
                     value={tab.sectionId}
-                    className="h-auto rounded-none bg-transparent p-0 text-[0.16rem] font-medium leading-[50px] max-lg:text-[12px] text-[#777] shadow-none transition-colors hover:text-[#ccc] data-[state=active]:bg-transparent data-[state=active]:font-semibold data-[state=active]:text-[#ccc] data-[state=active]:shadow-none max-[767px]:leading-[1.4]"
+                    className={TAB_CLASS}
                   >
                     <a
                       href={`#${tab.sectionId}`}
@@ -147,7 +182,7 @@ export function ProductDetailNav({
                   asChild
                   key={tab.id}
                   value={tab.id}
-                  className="h-auto rounded-none bg-transparent p-0 text-[0.16rem] font-medium leading-[50px] max-lg:text-[12px] text-[#777] shadow-none transition-colors hover:text-[#ccc] data-[state=active]:bg-transparent data-[state=active]:font-semibold data-[state=active]:text-[#ccc] data-[state=active]:shadow-none max-[767px]:leading-[1.4]"
+                  className={TAB_CLASS}
                 >
                   <Link href={`${base}/product/${slug}`}>{tab.label}</Link>
                 </TabsTrigger>

@@ -1,15 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { OrviboArrowUp } from "@/components/orvibo/icons";
-import { assetUrl } from "@/lib/orvibo/assetUrl";
+import { ChevronDownIcon } from "../ui/icons";
 
-export function SiteScrollTop() {
+/** A round "back to top" button once the page has scrolled a screen. */
+export function SiteScrollTop({ label }: { label: string }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
     function onScroll() {
-      setVisible(window.scrollY > 400);
+      setVisible(window.scrollY > 600);
     }
 
     onScroll();
@@ -22,17 +22,12 @@ export function SiteScrollTop() {
 
   return (
     <button
-      type="button"
-      aria-label="Scroll to top"
-      className="fixed right-[10px] bottom-[50px] z-[900] flex h-[68px] w-[68px] cursor-pointer items-center justify-center bg-contain bg-center bg-no-repeat text-white opacity-60 transition-opacity hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orvibo-link"
-      style={{
-        backgroundImage: `url(${assetUrl(
-          "/guanwang_second/front/images/2020/footer/getTop-39af3f63e1.png",
-        )})`,
-      }}
+      aria-label={label}
+      className="fixed bottom-[24px] right-[20px] z-[50] grid h-[44px] w-[44px] place-items-center rounded-full border border-[rgba(255,255,255,0.16)] bg-[rgba(16,18,20,0.72)] text-white shadow-ov-lift backdrop-blur-[12px] transition-colors hover:bg-ov-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ov-gold"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      type="button"
     >
-      <OrviboArrowUp aria-hidden="true" className="h-[20px] w-[17px]" />
+      <ChevronDownIcon className="h-[18px] w-[18px] rotate-180" />
     </button>
   );
 }

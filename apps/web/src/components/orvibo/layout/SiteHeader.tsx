@@ -1,600 +1,523 @@
 "use client";
 
-import { Menu } from "lucide-react";
-import type { ReactNode } from "react";
-import { useState } from "react";
-import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@v1/ui/sheet";
-import type { Dictionary } from "@/app/[locale]/dictionaries";
-import { assetUrl } from "@/lib/orvibo/assetUrl";
-import { orviboRoutes } from "@/lib/orvibo/routes";
-import { Button } from "../ui/button";
-import { Link } from "../ui/link";
+import {
+  LOCALES,
+  LOCALE_NAMES,
+  type Locale,
+  switchLocalePath,
+} from "@/lib/orvibo/i18n";
+import type { SiteCopy } from "@/lib/orvibo/siteCopy";
+import { cn } from "@v1/ui/utils";
+import NextLink from "next/link";
+import { usePathname } from "next/navigation";
+import {
+  type FocusEvent,
+  type ReactNode,
+  useEffect,
+  useRef,
+  useState,
+} from "react";
+import {
+  ArrowIcon,
+  ChevronDownIcon,
+  CloseIcon,
+  GlobeIcon,
+  MenuIcon,
+  OrviboLogo,
+} from "../ui/icons";
+import { ButtonLink } from "../ui/siteButton";
 
-type MenuKey = "products" | "business" | "about";
+/**
+ * `overlay`: transparent over the page's first (dark) section until the page
+ * scrolls; `sticky`: dark bar that stays on top; `static`: dark bar that
+ * scrolls away (product pages, whose own menu sticks instead).
+ */
+export type HeaderMode = "overlay" | "sticky" | "static";
 
-interface SiteHeaderProps {
-  base: string;
-  nav: Dictionary["nav"];
-  products: Dictionary["navProducts"];
-}
-
-interface ProductItem {
+export interface HeaderLink {
   href: string;
-  image: string;
-  label: ReactNode;
-  imageClassName?: string;
+  label: string;
 }
 
-interface ProductCategory {
-  id: keyof Dictionary["nav"]["categories"];
-  hash: string;
-  items: ProductItem[];
+export interface HeaderFamily {
+  id: string;
+  href: string;
+  name: string;
+  text: string;
+  thumb: string;
+  /** The thumb is a photograph: fill the tile instead of floating like a cut-out. */
+  thumbCover?: boolean;
 }
 
-export function SiteHeader({ base, nav, products }: SiteHeaderProps) {
-  const routes = orviboRoutes(base);
-  const [openMenu, setOpenMenu] = useState<MenuKey | null>(null);
-  const [activeCategory, setActiveCategory] =
-    useState<keyof Dictionary["nav"]["categories"]>("0");
+export interface HeaderSolution {
+  href: string;
+  title: string;
+  text: string;
+  /** A small copy of the solution's photograph. */
+  thumb: string;
+}
 
-  const productCategories: ProductCategory[] = [
-    {
-      id: "0",
-      hash: "10",
-      items: [
-        {
-          href: routes.product("mixstation"),
-          image:
-            "/guanwang_second/front/mobile/images/new/product/mixstation/pro-8787fbfaf5.png",
-          imageClassName: "w-[168px]",
-          label: products.mixstation,
-        },
-        {
-          href: routes.product("w180"),
-          image:
-            "/guanwang_second/front/images/new/products/w180/pro-8f6d853201.png",
-          imageClassName: "w-[168px]",
-          label: products.w180,
-        },
-        {
-          href: routes.product("w260"),
-          image:
-            "/guanwang_second/front/images/new/products/w260/pro-02596c12ac.png",
-          imageClassName: "w-[168px]",
-          label: products.w260,
-        },
-        {
-          href: routes.product("w300"),
-          image:
-            "/guanwang_second/front/images/new/products/w300/pro-a8e5fa5b65.png",
-          imageClassName: "w-[168px]",
-          label: products.w300,
-        },
-        {
-          href: routes.product("v180"),
-          image:
-            "/guanwang_second/front/images/new/products/v180/pro-7ed4be549a.png",
-          imageClassName: "w-[168px]",
-          label: products.v180,
-        },
-        {
-          href: routes.product("s350l"),
-          image:
-            "/guanwang_second/front/images/new/products/s350l/pro-be45d63ad1.png",
-          imageClassName: "w-[168px]",
-          label: products.s350l,
-        },
-        {
-          href: routes.product("jidacheng"),
-          image:
-            "/guanwang_second/front/images/new/products/jidacheng/pro-a0695953e4.png",
-          imageClassName: "w-[168px]",
-          label: products.jidacheng,
-        },
-      ],
-    },
-    {
-      id: "1",
-      hash: "1",
-      items: [
-        {
-          href: routes.product("mixpad_7_ultra"),
-          image:
-            "/guanwang_second/front/mobile/images/new/product/mixpad_7ultra/product-e0c57d88e5.png",
-          label: products.mixpad7Ultra,
-        },
-        {
-          href: routes.product("mixpad_7"),
-          image:
-            "/guanwang_second/front/images/products/mixpad_7/product-08ab3fcd26.png",
-          label: products.mixpad7,
-        },
-        {
-          href: routes.product("mixpad_x"),
-          image:
-            "/guanwang_second/front/common/images/product_index/sec1_8-eea36ad831.png",
-          imageClassName: "h-[68px] w-[143px]",
-          label: products.mixpadX,
-        },
-        {
-          href: routes.product("mixpad_m2"),
-          image:
-            "/guanwang_second/front/images/products/mixpad_m2/product-3b84ba6f48.png",
-          label: products.mixpadM2,
-        },
-        {
-          href: routes.product("mixpad_s_flagship"),
-          image:
-            "/guanwang_second/front/common/images/product_index/sec1_7-6dbd00544a.png",
-          imageClassName: "h-[146px] w-[74px]",
-          label: products.mixpadSFlagship,
-        },
-      ],
-    },
-    {
-      id: "2",
-      hash: "9",
-      items: [
-        {
-          href: routes.product("gaosi"),
-          image:
-            "/guanwang_second/front/mobile/images/products/gaosi/pro-70e28780f4.png",
-          label: products.gaosi,
-        },
-        {
-          href: routes.product("defy"),
-          image:
-            "/guanwang_second/front/mobile/images/new/product/defy/product-acd38b85b3.png",
-          label: products.defy,
-        },
-        {
-          href: routes.product("bach"),
-          image:
-            "/guanwang_second/front/mobile/images/new/product/bahe/product-df2604a0b2.png",
-          label: products.bach,
-        },
-        {
-          href: routes.product("mixpad_elf"),
-          image:
-            "/guanwang_second/front/common/images/product_index/sec1_elf-58a058f655.png",
-          imageClassName: "h-[108px] w-[106px]",
-          label: products.mixpadElf,
-        },
-        {
-          href: routes.product("mixpad_switch"),
-          image:
-            "/guanwang_second/front/common/images/product_index/sec1_6-2c22974275.png",
-          imageClassName: "h-[52px] w-[145px]",
-          label: products.mixSwitch,
-        },
-      ],
-    },
-    {
-      id: "4",
-      hash: "3",
-      items: [
-        {
-          href: routes.product("q3"),
-          image:
-            "/guanwang_second/front/mobile/images/new/product/q3/pro-eb613a2e26.png",
-          imageClassName: "h-[130px] w-[130px]",
-          label: products.lightQ3,
-        },
-        {
-          href: routes.product("s3"),
-          image: "/guanwang_second/front/images/products/s3/pro-14adbb42ea.png",
-          imageClassName: "h-[130px] w-[130px]",
-          label: products.lightS3,
-        },
-        {
-          href: routes.product("s5"),
-          image: "/guanwang_second/front/images/products/s5/pro-7d582e11c3.png",
-          imageClassName: "h-[130px] w-[130px]",
-          label: products.lightS5,
-        },
-        {
-          href: routes.product("cangqiong"),
-          image:
-            "/guanwang_second/front/images/products/cangqiong/pro-350f4a394c.png",
-          imageClassName: "h-[130px] w-[130px]",
-          label: products.cangqiong,
-        },
-        {
-          href: routes.product("daofeng"),
-          image:
-            "/guanwang_second/front/images/new/products/daofeng/product-d3bdd5f26b.png",
-          imageClassName: "h-[110px] w-[130px]",
-          label: products.daofeng,
-        },
-      ],
-    },
-    {
-      id: "3",
-      hash: "2",
-      items: [
-        {
-          href: routes.product("v5"),
-          image:
-            "/guanwang_second/front/images/2020/nav/product_2_4-0080946f53.png",
-          imageClassName: "h-[142px]",
-          label: products.lockV5,
-        },
-        {
-          href: routes.product("mixpad_s2"),
-          image:
-            "/guanwang_second/front/common/images/product_index/sec2_4_2x-81c7aaafd3.png",
-          imageClassName: "h-[123px] w-[146px]",
-          label: products.lockS2,
-        },
-        {
-          href: routes.product("t1c"),
-          image:
-            "/guanwang_second/front/images/2020/nav/product_2_3-deb19fb861.png",
-          imageClassName: "h-[123px] w-[144px]",
-          label: products.lockT1c,
-        },
-      ],
-    },
-    {
-      id: "5",
-      hash: "4",
-      items: [
-        {
-          href: routes.product("curtain_3d"),
-          image:
-            "/guanwang_second/front/images/new/products/curtain_3d/product-bb5952f1a2.png",
-          label: products.curtain3d,
-        },
-        {
-          href: routes.product("motor_db28"),
-          image:
-            "/guanwang_second/front/images/new/products/db28/product-888e543722.png",
-          label: products.motorDb28,
-        },
-        {
-          href: routes.product("curtain_motor"),
-          image:
-            "/guanwang_second/front/images/new/products/curtain_motor/product-6e9fd2c7f0.png",
-          label: products.curtainMotor,
-        },
-      ],
-    },
-    {
-      id: "6",
-      hash: "5",
-      items: [
-        {
-          href: routes.product("camera_4"),
-          image:
-            "/guanwang_second/front/images/products/camera/camera-6e53cb8e1f.png",
-          imageClassName: "h-[126px] w-[126px]",
-          label: products.cameraS1,
-        },
-        {
-          href: routes.product("yuntai"),
-          image:
-            "/guanwang_second/front/images/2020/nav/product_5_2-a123782e2e.png",
-          imageClassName: "h-[96px] w-[96px]",
-          label: products.cameraYuntai,
-        },
-        {
-          href: routes.product("doorsensor"),
-          image:
-            "/guanwang_second/front/images/2020/nav/product_5_3-2885f56684.png",
-          imageClassName: "h-[114px] w-[114px]",
-          label: products.doorSensor,
-        },
-        {
-          href: routes.product("bodysensor"),
-          image:
-            "/guanwang_second/front/images/2020/nav/product_5_4-7ac0661d60.png",
-          imageClassName: "h-[113px] w-[126px]",
-          label: products.bodySensor,
-        },
-      ],
-    },
-    {
-      id: "7",
-      hash: "6",
-      items: [
-        {
-          href: routes.product("mixpad_plus"),
-          image:
-            "/guanwang_second/front/images/2020/nav/product_6-94094f7d1c.png",
-          imageClassName: "h-[118px] w-[130px]",
-          label: products.mixpadPlus,
-        },
-      ],
-    },
-    {
-      id: "8",
-      hash: "7",
-      items: [
-        {
-          href: routes.product("mixpad_mirror"),
-          image:
-            "/guanwang_second/front/images/products/mixpad_mirror/product-39c79a515d.png",
-          imageClassName: "h-[132px] w-[132px]",
-          label: products.mixpadMirror,
-        },
-        {
-          href: routes.product("robot_r2"),
-          image:
-            "/guanwang_second/front/images/products/robot_r2/product-92305e1a8b.png",
-          imageClassName: "h-[132px] w-[132px]",
-          label: products.robotR2,
-        },
-        {
-          href: routes.product("artisbox_play"),
-          image:
-            "/guanwang_second/front/images/products/artisbox_play/product-0a99af25fd.png",
-          imageClassName: "h-[132px] w-[132px]",
-          label: products.artisbox,
-        },
-      ],
-    },
-    {
-      id: "9",
-      hash: "8",
-      items: [
-        {
-          href: routes.product("xiaofang"),
-          image:
-            "/guanwang_second/front/images/2020/nav/product_8_1-50825d0ada.png",
-          imageClassName: "h-[77px] w-[78px]",
-          label: products.xiaofang,
-        },
-        {
-          href: routes.product("s30c"),
-          image:
-            "/guanwang_second/front/images/2020/nav/product_8_2-87aae68057.png",
-          imageClassName: "h-[91px] w-[73px]",
-          label: products.s30c,
-        },
-      ],
-    },
-  ];
+export interface SiteHeaderProps {
+  locale: Locale;
+  mode: HeaderMode;
+  copy: SiteCopy["header"];
+  homeHref: string;
+  productsHref: string;
+  contactHref: string;
+  projectsHref: string;
+  families: HeaderFamily[];
+  solutions: HeaderSolution[];
+  featured: { href: string; image: string };
+  /** Plain links after the two menus: projects, news, partner, support, about. */
+  links: (HeaderLink & { accent?: boolean })[];
+}
 
-  const activeProducts =
-    productCategories.find((category) => category.id === activeCategory) ??
-    productCategories[0]!;
+type MenuId = "products" | "solutions" | "language";
 
-  const mobileLinks = [
-    { href: routes.home, label: nav.home },
-    { href: routes.home, label: nav.wholeHome },
-    { href: routes.productList, label: nav.products },
-    { href: routes.cooperation, label: nav.business },
-    { href: routes.exploreConference, label: nav.explore },
-    { href: routes.about("about_us"), label: nav.about },
-  ];
+export function SiteHeader({
+  locale,
+  mode,
+  copy,
+  homeHref,
+  productsHref,
+  contactHref,
+  projectsHref,
+  families,
+  solutions,
+  featured,
+  links,
+}: SiteHeaderProps) {
+  const pathname = usePathname() ?? "";
+  const [openMenu, setOpenMenu] = useState<MenuId | null>(null);
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const [over, setOver] = useState(mode === "overlay");
+  const closeTimer = useRef<number | undefined>(undefined);
+  const openedBy = useRef<"hover" | "click">("click");
+  const headerRef = useRef<HTMLElement>(null);
 
-  function closeMenu() {
+  // transparent over the first section, dark once the page scrolls
+  useEffect(() => {
+    if (mode !== "overlay") return;
+    const update = () => setOver(window.scrollY < 24);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [mode]);
+
+  // close everything on navigation
+  useEffect(() => {
     setOpenMenu(null);
-    setActiveCategory("0");
-  }
+    setDrawerOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!openMenu && !drawerOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setOpenMenu(null);
+        setDrawerOpen(false);
+      }
+    };
+    const onPointer = (event: PointerEvent) => {
+      if (!headerRef.current?.contains(event.target as Node)) setOpenMenu(null);
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onPointer);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onPointer);
+    };
+  }, [openMenu, drawerOpen]);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("ov-lock", drawerOpen);
+    return () => document.documentElement.classList.remove("ov-lock");
+  }, [drawerOpen]);
+
+  // On a mouse, hovering opens a menu and leaving closes it. A click on a menu the pointer opened pins it
+  // open (instead of closing it again); a pinned menu closes on a second click, Escape or a click outside.
+  const hoverOpen = (menu: MenuId) => {
+    window.clearTimeout(closeTimer.current);
+    if (!window.matchMedia("(hover: hover)").matches || openMenu === menu) {
+      return;
+    }
+    openedBy.current = "hover";
+    setOpenMenu(menu);
+  };
+  const hoverClose = () => {
+    window.clearTimeout(closeTimer.current);
+    if (
+      !window.matchMedia("(hover: hover)").matches ||
+      openedBy.current === "click"
+    ) {
+      return;
+    }
+    closeTimer.current = window.setTimeout(() => setOpenMenu(null), 140);
+  };
+  const toggle = (menu: MenuId) => {
+    window.clearTimeout(closeTimer.current);
+    const pin = openMenu === menu && openedBy.current === "hover";
+    openedBy.current = "click";
+    if (!pin) setOpenMenu(openMenu === menu ? null : menu);
+  };
+  const blurClose = (event: FocusEvent<HTMLDivElement>) => {
+    if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+      setOpenMenu(null);
+    }
+  };
+
+  const isCurrent = (href: string) =>
+    pathname === href || pathname.startsWith(`${href}/`);
+  const showOver = mode === "overlay" && over && !drawerOpen;
 
   return (
-    <header
-      className="relative z-50 w-full min-w-0 bg-black font-orvibo text-white"
-      onMouseLeave={closeMenu}
-    >
-      <div className="flex h-[80px] items-center justify-center">
-        <Link aria-label="ORVIBO" href={base}>
-          <img
-            alt="ORVIBO"
-            className="block h-[29px] w-auto"
-            src={assetUrl(
-              "/guanwang_second/front/images/2020/nav/logo-38c948b4cf.svg",
-            )}
-          />
-        </Link>
-      </div>
+    <>
+      <a
+        className="sr-only z-[90] rounded-full bg-white px-[18px] py-[10px] font-ov text-[15px] text-ov-ink focus:not-sr-only focus:fixed focus:left-[12px] focus:top-[12px]"
+        href="#main"
+      >
+        {copy.skip}
+      </a>
+      <header
+        className="ov-hdr"
+        data-mode={mode}
+        data-over={showOver ? "true" : undefined}
+        ref={headerRef}
+      >
+        <div className="ov-wrap flex h-full items-center gap-[16px]">
+          <NextLink
+            aria-label={copy.home}
+            className="flex flex-none items-center"
+            href={homeHref}
+          >
+            <OrviboLogo aria-hidden="true" className="h-[23px] w-[112px]" />
+          </NextLink>
 
-      <nav className="mx-auto hidden h-[50px] max-w-orvibo items-center justify-center overflow-x-auto px-[24px] lg:flex">
-        <ul className="flex h-full items-center justify-center">
-          <li className="h-[50px] px-[25px] pr-[65px] text-[16px] leading-[50px]">
-            <Link
-              className="text-[#a7a7a7] hover:text-white"
-              href={routes.home}
-            >
-              {nav.home}
-            </Link>
-          </li>
-          <li className="h-[50px] px-[25px] text-[16px] leading-[50px]">
-            <Link
-              className="text-[#a7a7a7] hover:text-white"
-              href={routes.home}
-            >
-              {nav.wholeHome}
-            </Link>
-          </li>
-          <li
-            className="h-[50px] px-[65px] text-[16px] leading-[50px]"
-            onMouseEnter={() => setOpenMenu("products")}
+          <nav
+            aria-label={copy.mainNav}
+            className="ml-[6px] hidden items-center min-[1024px]:flex"
           >
-            <Link
-              className={
-                openMenu === "products" ? "text-white" : "text-[#a7a7a7]"
-              }
-              href={routes.productList}
+            <Dropdown
+              id="products"
+              label={copy.products}
+              onBlur={blurClose}
+              onEnter={() => hoverOpen("products")}
+              onLeave={hoverClose}
+              onToggle={() => toggle("products")}
+              open={openMenu === "products"}
             >
-              {nav.products}
-            </Link>
-          </li>
-          <li
-            className="h-[50px] px-[65px] text-[16px] leading-[50px]"
-            onMouseEnter={() => setOpenMenu("business")}
-          >
-            <Link
-              className={
-                openMenu === "business" ? "text-white" : "text-[#a7a7a7]"
-              }
-              href={routes.cooperation}
-            >
-              {nav.business}
-            </Link>
-          </li>
-          <li className="h-[50px] px-[65px] text-[16px] leading-[50px]">
-            <Link
-              className="text-[#a7a7a7] hover:text-white"
-              href={routes.exploreConference}
-            >
-              {nav.explore}
-            </Link>
-          </li>
-          <li
-            className="h-[50px] px-[25px] pl-[65px] text-[16px] leading-[50px]"
-            onMouseEnter={() => setOpenMenu("about")}
-          >
-            <Link
-              className={openMenu === "about" ? "text-white" : "text-[#a7a7a7]"}
-              href={routes.about("about_us")}
-            >
-              {nav.about}
-            </Link>
-          </li>
-        </ul>
-      </nav>
-
-      <div className="absolute top-[24px] right-[16px] lg:hidden">
-        <Sheet>
-          <SheetTrigger asChild>
-            <Button
-              aria-label="Open navigation"
-              className="h-[40px] w-[40px] px-0"
-              variant="white"
-            >
-              <Menu aria-hidden="true" className="h-[20px] w-[20px]" />
-            </Button>
-          </SheetTrigger>
-          <SheetContent className="bg-black text-white" side="right">
-            <SheetTitle className="sr-only">Navigation</SheetTitle>
-            <nav className="mt-[40px] flex flex-col gap-[24px]">
-              {mobileLinks.map((link) => (
-                <Link
-                  className="text-[18px] text-white hover:text-orvibo-link-hover"
-                  href={link.href}
-                  key={`${link.href}-${link.label}`}
+              <div className="ov-dd-panel grid w-[min(860px,92vw)] grid-cols-[1fr_1fr_240px] gap-x-[6px] gap-y-[2px]">
+                {families.map((family, index) => (
+                  <NextLink
+                    className="ov-dd-item col-start-auto"
+                    href={family.href}
+                    key={family.id}
+                    style={{ gridColumn: index % 2 === 0 ? 1 : 2 }}
+                  >
+                    <span className="ov-dd-thumb">
+                      <img
+                        alt=""
+                        data-cover={family.thumbCover ? "" : undefined}
+                        decoding="async"
+                        loading="lazy"
+                        src={family.thumb}
+                      />
+                    </span>
+                    <span className="min-w-0">
+                      <b>{family.name}</b>
+                      <span>{family.text}</span>
+                    </span>
+                  </NextLink>
+                ))}
+                <NextLink
+                  className="relative col-start-3 row-span-5 row-start-1 flex min-h-[280px] flex-col items-start justify-end gap-[6px] overflow-hidden rounded-[16px] bg-ov-dark p-[20px] text-white"
+                  href={featured.href}
                 >
-                  {link.label}
-                </Link>
-              ))}
-            </nav>
-          </SheetContent>
-        </Sheet>
-      </div>
+                  <img
+                    alt=""
+                    className="absolute inset-0 h-full w-full object-cover object-[74%_50%]"
+                    decoding="async"
+                    loading="lazy"
+                    src={featured.image}
+                  />
+                  <span className="absolute inset-0 bg-[linear-gradient(0deg,rgba(8,9,11,0.85)_0%,rgba(8,9,11,0.15)_60%)]" />
+                  <b className="relative text-[18px] font-semibold">
+                    {copy.featured.title}
+                  </b>
+                  <span className="relative text-[13.5px] leading-[1.35] text-[#d9dade]">
+                    {copy.featured.text}
+                  </span>
+                </NextLink>
+                <NextLink
+                  className="ov-dd-item ov-dd-foot col-span-3"
+                  href={productsHref}
+                >
+                  {copy.allProducts}
+                  <ArrowIcon className="h-[16px] w-[16px]" />
+                </NextLink>
+              </div>
+            </Dropdown>
 
-      {openMenu === "products" ? (
-        <div className="absolute top-[130px] left-0 z-[999] hidden h-[385px] w-full overflow-hidden bg-white text-orvibo-fg shadow-sm lg:block">
-          <ul className="mx-auto flex h-[93px] max-w-[1200px] items-center overflow-x-auto px-[16px] text-[18px] leading-[93px]">
-            {productCategories.map((category) => (
-              <li
-                className="shrink-0 px-[23px]"
-                key={category.id}
-                onMouseEnter={() => setActiveCategory(category.id)}
+            <Dropdown
+              id="solutions"
+              label={copy.solutions}
+              onBlur={blurClose}
+              onEnter={() => hoverOpen("solutions")}
+              onLeave={hoverClose}
+              onToggle={() => toggle("solutions")}
+              open={openMenu === "solutions"}
+            >
+              <div className="ov-dd-panel w-[380px]">
+                {solutions.map((solution) => (
+                  <NextLink
+                    className="ov-dd-item"
+                    href={solution.href}
+                    key={solution.href}
+                  >
+                    <span className="ov-dd-thumb">
+                      <img
+                        alt=""
+                        data-cover=""
+                        decoding="async"
+                        loading="lazy"
+                        src={solution.thumb}
+                      />
+                    </span>
+                    <span className="min-w-0">
+                      <b>{solution.title}</b>
+                      <span className="line-clamp-1">{solution.text}</span>
+                    </span>
+                  </NextLink>
+                ))}
+                <NextLink className="ov-dd-item ov-dd-foot" href={projectsHref}>
+                  {copy.projectsWorldwide}
+                  <ArrowIcon className="h-[16px] w-[16px]" />
+                </NextLink>
+              </div>
+            </Dropdown>
+
+            {links.map((link) => (
+              <NextLink
+                aria-current={isCurrent(link.href) ? "page" : undefined}
+                className={cn("ov-nav-item", link.accent && "ov-nav-accent")}
+                href={link.href}
+                key={link.href}
               >
-                <Link
-                  className="relative block text-orvibo-fg hover:text-orvibo-fg"
-                  href={`${routes.productList}#${category.hash}`}
-                >
-                  <span>{nav.categories[category.id]}</span>
-                  {category.id === activeCategory ? (
-                    <span className="absolute right-0 bottom-[29px] left-0 h-px bg-current" />
-                  ) : null}
-                </Link>
-              </li>
+                {link.label}
+              </NextLink>
             ))}
-          </ul>
+          </nav>
 
-          <div className="absolute inset-x-0 top-[93px] flex h-[292px] justify-center bg-white">
-            <ul className="flex max-w-[1200px] justify-center overflow-x-auto">
-              {activeProducts.items.map((product) => (
-                <li
-                  className="mx-[7px] flex w-[210px] shrink-0 animate-in fade-in-0 slide-in-from-bottom-[16px] flex-col text-center duration-500"
-                  key={product.href}
-                >
-                  <Link
-                    className="mb-[19px] flex h-[180px] w-[210px] items-center justify-center bg-[#eee]"
-                    href={product.href}
-                  >
-                    <img
-                      alt=""
-                      className={
-                        product.imageClassName ??
-                        "h-[168px] w-[168px] object-contain"
-                      }
-                      src={assetUrl(product.image)}
-                    />
-                  </Link>
-                  <Link
-                    className="text-[14px] font-medium leading-[20px] text-orvibo-fg hover:text-orvibo-fg"
-                    href={product.href}
-                  >
-                    {product.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+          <div className="ml-auto flex items-center gap-[8px]">
+            <div
+              className="relative hidden min-[1024px]:flex"
+              onBlur={blurClose}
+              onMouseEnter={() => hoverOpen("language")}
+              onMouseLeave={hoverClose}
+            >
+              <button
+                aria-controls="ov-menu-language"
+                aria-expanded={openMenu === "language"}
+                aria-label={copy.language}
+                className="ov-hdr-pill inline-flex"
+                onClick={() => toggle("language")}
+                type="button"
+              >
+                <GlobeIcon className="h-[16px] w-[16px]" />
+                {locale.toUpperCase()}
+              </button>
+              <div
+                className="ov-dd"
+                data-align="end"
+                hidden={openMenu !== "language"}
+                id="ov-menu-language"
+              >
+                <div className="ov-dd-panel w-[200px]">
+                  {LOCALES.map((item) => (
+                    <NextLink
+                      aria-current={item === locale ? "true" : undefined}
+                      className="ov-dd-item text-[15px] aria-[current]:font-bold"
+                      href={switchLocalePath(pathname, item)}
+                      hrefLang={item}
+                      key={item}
+                      lang={item}
+                    >
+                      {LOCALE_NAMES[item]}
+                    </NextLink>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <ButtonLink
+              className="hidden min-[1024px]:inline-flex"
+              href={contactHref}
+              size="sm"
+              variant="light"
+            >
+              {copy.inquiry}
+            </ButtonLink>
+
+            <button
+              aria-controls="ov-drawer"
+              aria-expanded={drawerOpen}
+              aria-label={copy.openMenu}
+              className="ov-hdr-burger inline-flex min-[1024px]:hidden"
+              onClick={() => setDrawerOpen(true)}
+              type="button"
+            >
+              <MenuIcon className="h-[20px] w-[20px]" />
+            </button>
           </div>
         </div>
-      ) : null}
+      </header>
 
-      {openMenu === "business" ? (
-        <SimpleMenu top={130}>
-          <li>
-            <Link href={routes.cooperation}>{nav.dealer}</Link>
-          </li>
-          <li>
-            <Link href={routes.estateCooperation}>{nav.estate}</Link>
-          </li>
-        </SimpleMenu>
-      ) : null}
-
-      {openMenu === "about" ? (
-        <SimpleMenu top={130}>
-          <li>
-            <Link href={routes.about("about_us")}>{nav.company}</Link>
-          </li>
-          <li>
-            <Link href={routes.about("culture")}>{nav.culture}</Link>
-          </li>
-          <li>
-            <Link href={routes.about("join_us")}>{nav.careers}</Link>
-          </li>
-          <li>
-            <Link href={routes.about("contact")}>{nav.contact}</Link>
-          </li>
-        </SimpleMenu>
-      ) : null}
-
-      {openMenu ? (
-        <button
-          type="button"
-          aria-label="Close navigation menu"
-          className="fixed inset-x-0 top-[130px] bottom-0 z-[1] hidden cursor-default bg-black/20 lg:block"
-          onMouseEnter={closeMenu}
-          onClick={closeMenu}
-        />
-      ) : null}
-    </header>
+      <div
+        aria-label={copy.mainNav}
+        aria-modal="true"
+        className="ov-drawer"
+        hidden={!drawerOpen}
+        id="ov-drawer"
+        role="dialog"
+      >
+        <div className="flex h-[var(--ov-hdr)] flex-none items-center justify-between border-b border-ov-line px-[var(--ov-pad)]">
+          <NextLink aria-label={copy.home} href={homeHref}>
+            <OrviboLogo aria-hidden="true" className="h-[23px] w-[112px]" />
+          </NextLink>
+          <button
+            aria-label={copy.closeMenu}
+            className="ov-hdr-burger inline-flex"
+            onClick={() => setDrawerOpen(false)}
+            type="button"
+          >
+            <CloseIcon className="h-[20px] w-[20px]" />
+          </button>
+        </div>
+        <nav
+          aria-label={copy.mainNav}
+          className="px-[var(--ov-pad)] pb-[32px] pt-[12px]"
+        >
+          <DrawerGroup label={copy.products}>
+            {families.map((family) => (
+              <NextLink href={family.href} key={family.id}>
+                {family.name}
+              </NextLink>
+            ))}
+            <NextLink className="font-semibold" href={productsHref}>
+              {copy.allProducts}
+            </NextLink>
+          </DrawerGroup>
+          <DrawerGroup label={copy.solutions}>
+            {solutions.map((solution) => (
+              <NextLink href={solution.href} key={solution.href}>
+                {solution.title}
+              </NextLink>
+            ))}
+            <NextLink className="font-semibold" href={projectsHref}>
+              {copy.projectsWorldwide}
+            </NextLink>
+          </DrawerGroup>
+          {links.map((link) => (
+            <NextLink
+              className={cn("ov-drawer-row", link.accent && "text-ov-gold-ink")}
+              href={link.href}
+              key={link.href}
+            >
+              {link.label}
+            </NextLink>
+          ))}
+          <div
+            className="my-[22px] flex flex-wrap gap-[8px]"
+            aria-label={copy.language}
+            role="group"
+          >
+            {LOCALES.map((item) => (
+              <NextLink
+                aria-current={item === locale ? "true" : undefined}
+                className="rounded-full border border-ov-line-2 px-[16px] py-[8px] text-[15px] font-semibold aria-[current]:border-ov-ink aria-[current]:bg-ov-ink aria-[current]:text-white"
+                href={switchLocalePath(pathname, item)}
+                hrefLang={item}
+                key={item}
+                lang={item}
+              >
+                {LOCALE_NAMES[item]}
+              </NextLink>
+            ))}
+          </div>
+          <ButtonLink className="w-full" href={contactHref}>
+            {copy.inquiry}
+          </ButtonLink>
+        </nav>
+      </div>
+    </>
   );
 }
 
-function SimpleMenu({
+function Dropdown({
+  id,
+  label,
+  open,
+  onToggle,
+  onEnter,
+  onLeave,
+  onBlur,
   children,
-  top,
 }: {
+  id: MenuId;
+  label: string;
+  open: boolean;
+  onToggle: () => void;
+  onEnter: () => void;
+  onLeave: () => void;
+  onBlur: (event: FocusEvent<HTMLDivElement>) => void;
   children: ReactNode;
-  top: number;
 }) {
   return (
     <div
-      className="absolute left-0 z-[999] hidden h-[100px] w-full bg-white text-orvibo-fg lg:block"
-      style={{ top }}
+      className="relative flex"
+      onBlur={onBlur}
+      onMouseEnter={onEnter}
+      onMouseLeave={onLeave}
     >
-      <ul className="mx-auto flex h-[93px] max-w-[1200px] items-center justify-center gap-[46px] text-[18px] leading-[93px] [&_a]:text-orvibo-fg">
+      <button
+        aria-controls={`ov-menu-${id}`}
+        aria-expanded={open}
+        className="ov-nav-item"
+        data-open={open ? "true" : undefined}
+        onClick={onToggle}
+        type="button"
+      >
+        {label}
+        <ChevronDownIcon
+          className={cn(
+            "h-[14px] w-[14px] transition-transform duration-200",
+            open && "rotate-180",
+          )}
+        />
+      </button>
+      <div className="ov-dd" hidden={!open} id={`ov-menu-${id}`}>
         {children}
-      </ul>
+      </div>
     </div>
+  );
+}
+
+function DrawerGroup({
+  label,
+  children,
+}: {
+  label: string;
+  children: ReactNode;
+}) {
+  return (
+    <details className="group/details">
+      <summary className="ov-drawer-row cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+        {label}
+        <ChevronDownIcon className="h-[18px] w-[18px] transition-transform group-open/details:rotate-180" />
+      </summary>
+      <div className="flex flex-col pb-[12px] pt-[6px] [&>a]:px-[4px] [&>a]:py-[10px] [&>a]:text-[16px] [&>a]:text-ov-ink-2">
+        {children}
+      </div>
+    </details>
   );
 }
