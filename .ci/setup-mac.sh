@@ -130,7 +130,10 @@ if [ ! -x "$bun_dir/bin/bun" ]; then
   install -m 0755 "$tmp/$asset/bun" "$bun_dir/bin/bun"
   rm -rf "$tmp"
 fi
+# The checks call bunx (sherif in lint, turbo in build); Bun's zip ships no link.
+ln -sfn bun "$bun_dir/bin/bunx"
 say "Bun for heavy: $("$bun_dir/bin/bun" --version)"
+say "Heavy can send a check to any of its hosts: each one needs this Bun in ~/compute-router.noindex/bun/v$bun_version"
 
 # Enroll the repository: its ID, main, and the logins whose PRs the gate runs.
 heavy project add
@@ -177,7 +180,14 @@ cat >"$plist" <<EOF
 </plist>
 EOF
 launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
-launchctl bootstrap "gui/$(id -u)" "$plist"
+# bootout returns before the old gate has exited (it lets the gates in flight
+# finish), and bootstrap fails with error 5 until it has.
+tries=0
+until launchctl bootstrap "gui/$(id -u)" "$plist" 2>/dev/null; do
+  tries=$((tries + 1))
+  [ "$tries" -lt 120 ] || fail "the gate did not start: run launchctl bootstrap gui/$(id -u) $plist"
+  sleep 1
+done
 
 say ""
 say "The gate runs: open PRs into main get the ci-cd/gate status within a few minutes."

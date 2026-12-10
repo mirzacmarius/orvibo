@@ -58,7 +58,9 @@ the Mac is awake: a `pending` that lasts means the Mac sleeps or is off.
 
 To make a Mac the CI machine, turn on Remote Login (System Settings → General → Sharing), then run
 `sh .ci/setup-mac.sh` from an up-to-date checkout of `main`. Run it again after `packageManager` in
-`package.json` moves to another Bun, since heavy runs only that exact Bun.
+`package.json` moves to another Bun, since heavy runs only that exact Bun. Heavy can send a check to any
+of its hosts (Marius's Mac and iMac), so each one needs that Bun, with a `bunx` link next to it, in
+`~/compute-router.noindex/bun/v<version>/bin`; the script installs it only on the Mac it runs on.
 
 Until the gate has passed on the Mac, the GitHub Action in `.github/workflows/check.yml` still runs the
 same three checks on every push.
