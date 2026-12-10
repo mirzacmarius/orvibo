@@ -1,0 +1,214 @@
+{
+  "mixstation": {
+    "en": "Energy-saving central air: cooling, heating and hot water in one unit",
+    "ro": "Climatizare centrală eficientă: răcire, încălzire și apă caldă dintr-o singură unitate"
+  },
+  "w180": {
+    "en": "One integrated unit: air conditioning, floor heating and free hot water",
+    "ro": "O singură unitate: aer condiționat, încălzire în pardoseală și apă caldă gratuită"
+  },
+  "w260": {
+    "en": "An all-rounder, chosen for villas",
+    "ro": "Versatilă, aleasă pentru vile"
+  },
+  "w300": {
+    "en": "Power for every room, chosen for large villas",
+    "ro": "Putere în toată casa, aleasă pentru vilele mari"
+  },
+  "v180": {
+    "en": "The energy-saving champion: free hot water, floor heating at half the cost",
+    "ro": "Campionul economiei: apă caldă gratuită, încălzire în pardoseală la jumătate de cost"
+  },
+  "s350l": {
+    "en": "Top-tier specs, the first choice for villas",
+    "ro": "Dotări de top, prima alegere pentru vile"
+  },
+  "jidacheng": {
+    "en": "The ultimate answer for cooling, heating and hot water in one unit",
+    "ro": "Răspunsul suprem: răcire, încălzire și apă caldă dintr-o singură unitate"
+  },
+  "mixpad_7_ultra": {
+    "en": "Smart and beautiful in equal measure",
+    "ro": "Inteligent și frumos în egală măsură"
+  },
+  "mixpad_7": {
+    "en": "Big & Delicate",
+    "ro": "Mare și rafinat"
+  },
+  "mixpad_x": {
+    "en": "The flagship whole-home control panel, the king of AIoT homes in the 5G era",
+    "ro": "Panoul de control de top pentru toată casa, regele caselor AIoT în era 5G"
+  },
+  "mixpad_m2": {
+    "en": "Eight in one, truly smart, great value",
+    "ro": "Opt în unu, cu adevărat inteligent, la un preț excelent"
+  },
+  "mixpad_s_flagship": {
+    "en": "Flagship aesthetics meet powerful technology",
+    "ro": "Estetică de top și tehnologie puternică"
+  },
+  "gaosi": {
+    "en": "Five ways to interact, the king of smart control",
+    "ro": "Cinci moduri de interacțiune, regele controlului inteligent"
+  },
+  "defy": {
+    "en": "Too beautiful to be a smart switch",
+    "ro": "Prea frumos pentru un întrerupător inteligent"
+  },
+  "bach": {
+    "en": "Minimal design that bridges 300 years to honor Bach's lyrical beauty",
+    "ro": "Design minimalist peste 300 de ani, un omagiu adus esteticii muzicii"
+  },
+  "mixpad_elf": {
+    "en": "Smart & playful, for a fun-filled life",
+    "ro": "Isteț și jucăuș, pentru o viață plină de bucurie"
+  },
+  "mixpad_switch": {
+    "en": "Tech meets aesthetics, art for your walls",
+    "ro": "Tehnologie și estetică, artă pe peretele tău"
+  },
+  "q3": {
+    "en": "Smart natural light that is kinder to your eyes",
+    "ro": "Lumină naturală inteligentă, mai blândă cu ochii"
+  },
+  "s3": {
+    "en": "Operating-room-grade anti-glare light for 100 moods at home",
+    "ro": "Lumină antiorbire ca în sala de operație, pentru 100 de atmosfere acasă"
+  },
+  "s5": {
+    "en": "Uncompromising light, outstanding design",
+    "ro": "Lumină fără compromis, design remarcabil"
+  },
+  "light": {
+    "en": "Makes every corner feel five-star",
+    "ro": "Fiecare colț, ca la un hotel de cinci stele"
+  },
+  "cangqiong": {
+    "en": "Raises the bar for living-room design",
+    "ro": "Ridică ștacheta designului în sufragerie"
+  },
+  "daofeng": {
+    "en": "Smart lighting without a ceiling lamp, as slim as a seam",
+    "ro": "Iluminat inteligent fără lustră, subțire cât un rost"
+  },
+  "s": {
+    "en": "Professional-grade smart home lighting",
+    "ro": "Iluminat inteligent profesional pentru casă"
+  },
+  "q": {
+    "en": "Smart home lighting",
+    "ro": "Iluminat inteligent pentru casă"
+  },
+  "downlight": {
+    "en": "The first choice for whole-home lighting, with true-to-life color",
+    "ro": "Prima alegere pentru iluminatul întregii case, cu culori fidele"
+  },
+  "v5": {
+    "en": "Smart aesthetics with bespoke taste",
+    "ro": "Estetică inteligentă, gust rafinat ca la comandă"
+  },
+  "mixpad_s2": {
+    "en": "Elite guardian, noble among locks",
+    "ro": "Gardian de elită, nobil între încuietori"
+  },
+  "t1c": {
+    "en": "Total security, refined style",
+    "ro": "Siguranță totală, stil rafinat"
+  },
+  "curtain_3d": {
+    "en": "Drifting light, endless beauty",
+    "ro": "Lumină în mișcare, frumusețe fără sfârșit"
+  },
+  "motor_db28": {
+    "en": "No carbon dust. The king of quiet.",
+    "ro": "Fără praf de carbon. Regele liniștii."
+  },
+  "curtain_motor": {
+    "en": "Connects directly to 3 systems, truly quiet with its Quiet chip",
+    "ro": "Conectare directă la 3 sisteme, cip Quiet pentru liniște reală"
+  },
+  "chuangliansmart": {
+    "en": "Truly smart with AI, a whole new way to shade your home",
+    "ro": "Cu adevărat inteligentă prin AI, un nou mod de a umbri casa"
+  },
+  "chuanglian": {
+    "en": "Small body, big torque, fits new and existing homes",
+    "ro": "Mic, dar puternic: se montează în case noi și vechi"
+  },
+  "chuanglian2": {
+    "en": "Runs silently, as quiet as a whisper",
+    "ro": "Funcționează în liniște, ca o șoaptă"
+  },
+  "camera_4": {
+    "en": "Flagship smart eye, great to look at",
+    "ro": "Ochi inteligent de top, frumos de privit"
+  },
+  "temp_hum_sensor": {
+    "en": "Real-time temperature and humidity, so you can act first",
+    "ro": "Temperatură și umiditate în timp real, ca să reacționezi primul"
+  },
+  "doorsensor": {
+    "en": "Knows in real time whether doors and windows are open",
+    "ro": "Știe în timp real dacă ușile și ferestrele sunt deschise"
+  },
+  "bodysensor": {
+    "en": "Senses unusual movement quickly",
+    "ro": "Detectează rapid mișcările neobișnuite"
+  },
+  "sos": {
+    "en": "One press calls for help when the elderly or children are in danger",
+    "ro": "O apăsare cere ajutor când vârstnicii sau copiii sunt în pericol"
+  },
+  "water_alarm": {
+    "en": "Senses water in real time and alerts you at once",
+    "ro": "Detectează apa în timp real și te alertează imediat"
+  },
+  "yuntai": {
+    "en": "1080P Full HD and 355° patrol: see more, more clearly",
+    "ro": "Full HD 1080P și patrulare la 355°: vezi mai mult, mai clar"
+  },
+  "safepackage": {
+    "en": "Three devices that guard your home together",
+    "ro": "Trei dispozitive care îți păzesc casa împreună"
+  },
+  "miniHost": {
+    "en": "The control hub of your smart home",
+    "ro": "Centrul de comandă al casei inteligente"
+  },
+  "mixpad_plus": {
+    "en": "The video intercom, reinvented: a must for flagship developments",
+    "ro": "Interfonul video, reinventat: esențial pentru proiectele imobiliare de top"
+  },
+  "artisbox_play": {
+    "en": "Music has never looked this good",
+    "ro": "Muzica n-a arătat niciodată atât de bine"
+  },
+  "mixpad_mirror": {
+    "en": "AI for a five-star bathroom",
+    "ro": "AI pentru o baie de cinci stele"
+  },
+  "robot_r2": {
+    "en": "Take out the trash once a season",
+    "ro": "Arunci gunoiul o dată la trei luni"
+  },
+  "xiaofang": {
+    "en": "One remote to replace them all",
+    "ro": "O singură telecomandă în locul tuturor"
+  },
+  "s30c": {
+    "en": "Ordinary appliances, smart in seconds",
+    "ro": "Aparate obișnuite, inteligente pe loc"
+  },
+  "co_alarm": {
+    "en": "Smart CO alarm, the expert in home safety alarms",
+    "ro": "Detector inteligent de CO, expertul în alarme pentru siguranța casei"
+  },
+  "gas_sensor": {
+    "en": "The smart gas sensor stops a fire before it starts",
+    "ro": "Detectorul inteligent de gaz oprește focul înainte să înceapă"
+  },
+  "photoelectric_alarm": {
+    "en": "The smart smoke alarm catches danger at the first spark",
+    "ro": "Detectorul inteligent de fum prinde pericolul de la prima scânteie"
+  }
+}

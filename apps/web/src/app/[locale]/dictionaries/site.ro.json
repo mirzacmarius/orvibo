@@ -1,0 +1,279 @@
+{
+  "header": {
+    "home": "Pagina principală ORVIBO",
+    "products": "Produse",
+    "solutions": "Soluții",
+    "projects": "Proiecte",
+    "news": "Noutăți",
+    "partner": "Devino partener",
+    "support": "Suport",
+    "about": "Despre noi",
+    "inquiry": "Cere o ofertă",
+    "language": "Limbă",
+    "openMenu": "Deschide meniul",
+    "closeMenu": "Închide meniul",
+    "mainNav": "Principal",
+    "allProducts": "Toate produsele",
+    "projectsWorldwide": "Proiecte în toată lumea",
+    "skip": "Sari la conținut",
+    "featured": {
+      "title": "MixPad 7",
+      "text": "Panou de control de 7 inchi și hub Zigbee"
+    },
+    "scrollTop": "Înapoi sus"
+  },
+  "solutions": {
+    "homes": {
+      "tag": "Case și vile",
+      "title": "Case și vile",
+      "card": "Control pentru toată casa, în vile și apartamente",
+      "text": "Control pentru tot apartamentul sau toată vila: lumini, draperii, climatizare, încuietori și securitate."
+    },
+    "developments": {
+      "tag": "Apartamente și ansambluri",
+      "title": "Apartamente și ansambluri rezidențiale",
+      "card": "Apartamente inteligente la scară de proiect",
+      "text": "Apartamente inteligente la scară de proiect, cu un pachet pentru fiecare tip de apartament."
+    },
+    "hotels": {
+      "tag": "Hoteluri și apartamente hoteliere",
+      "title": "Hoteluri și apartamente în regim hotelier",
+      "card": "Camere de oaspeți ușor de folosit",
+      "text": "Controlul camerelor de oaspeți: lumini, draperii și aer condiționat, cu scene simple."
+    },
+    "seeSolution": "Vezi soluția"
+  },
+  "families": {
+    "panels": {
+      "name": "Panouri de control MixPad",
+      "chip": "Panouri MixPad",
+      "text": "Panouri tactile care înlocuiesc un întrerupător și controlează toată casa.",
+      "menu": "Panouri tactile care controlează toată casa."
+    },
+    "switches": {
+      "name": "Întrerupătoare inteligente",
+      "chip": "Întrerupătoare",
+      "text": "Întrerupătoare tactile și cu taste, în finisaje de sticlă și metal, cu una până la patru clape.",
+      "menu": "Tactile și cu taste, în sticlă și metal."
+    },
+    "lighting": {
+      "name": "Iluminat inteligent",
+      "chip": "Iluminat",
+      "text": "Spoturi antiorbire, spoturi încastrate și plafoniere cu reglaj fin al luminii.",
+      "menu": "Spoturi antiorbire, încastrate și plafoniere."
+    },
+    "shading": {
+      "name": "Draperii și umbrire",
+      "chip": "Draperii",
+      "text": "Motoare de draperii silențioase, care pornesc cu scene, programări și comenzi vocale.",
+      "menu": "Motoare silențioase, cu scene și comenzi vocale."
+    },
+    "locks": {
+      "name": "Încuietori inteligente",
+      "chip": "Încuietori",
+      "text": "Acces cu amprentă, recunoaștere facială, card, cod și aplicație, pentru apartamente și vile.",
+      "menu": "Amprentă, față, card, cod sau aplicație."
+    },
+    "security": {
+      "name": "Camere și senzori",
+      "chip": "Camere și senzori",
+      "text": "Camere și senzori de ușă, de mișcare și de inundație care declanșează alerte și scene.",
+      "menu": "Camere și senzori pentru alerte și scene."
+    },
+    "climate": {
+      "name": "Climatizare",
+      "chip": "Climatizare",
+      "text": "ORVIBO MixStation: aer condiționat, încălzire în pardoseală și apă caldă într-un singur sistem.",
+      "menu": "Aer condiționat, încălzire și apă caldă."
+    },
+    "intercom": {
+      "name": "Interfon video",
+      "chip": "Interfon",
+      "text": "Un interfon video cu AI pentru blocuri de apartamente și ansambluri rezidențiale.",
+      "menu": "Interfon video cu AI pentru blocuri."
+    },
+    "appliances": {
+      "name": "Electrocasnice și audio",
+      "chip": "Electrocasnice",
+      "text": "O boxă hi-fi, o oglindă de baie, un robot aspirator, o telecomandă și o priză, toate în aceeași aplicație.",
+      "menu": "Boxă hi-fi, oglindă de baie, robot aspirator."
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Casa inteligentă ORVIBO: panouri, întrerupătoare, iluminat, draperii și încuietori",
+      "description": "Sisteme ORVIBO pentru casa inteligentă: panouri de control MixPad, întrerupătoare inteligente, iluminat, draperii, încuietori, senzori și climatizare MixStation."
+    },
+    "hero": {
+      "label": "Prezentare",
+      "pause": "Pauză",
+      "play": "Redă",
+      "slides": {
+        "home": {
+          "tab": "Toată casa",
+          "eyebrow": "Casa inteligentă ORVIBO",
+          "title": "Un singur sistem pentru toată casa",
+          "lead": "Proiectat în Shenzhen din 2011 și folosit în peste 4,5 milioane de locuințe, de la vile de familie la ansambluri de 900 de apartamente și hoteluri.",
+          "cta": "Descoperă produsele",
+          "film": "Vezi filmul"
+        },
+        "mixpad": {
+          "tab": "MixPad",
+          "eyebrow": "Panouri de control MixPad",
+          "title": "Panoul care controlează casa",
+          "lead": "Ecrane tactile de la 4 la 12,3 inchi, cu gateway Zigbee integrat.",
+          "cta": "Descoperă MixPad"
+        },
+        "lighting": {
+          "tab": "Iluminat",
+          "eyebrow": "Iluminat inteligent SOPRO",
+          "title": "Lumină pentru fiecare scenă",
+          "lead": "Spoturi antiorbire și spoturi încastrate, cu reglaj fin al luminii.",
+          "cta": "Descoperă iluminatul"
+        },
+        "hotels": {
+          "tab": "Hoteluri",
+          "eyebrow": "Hoteluri și apartamente în regim hotelier",
+          "title": "Camere de oaspeți, ușor de controlat",
+          "lead": "Panouri, scene și încuietori inteligente, cu dezvoltare personalizată pentru proiecte hoteliere.",
+          "cta": "Soluții pentru hoteluri"
+        },
+        "climate": {
+          "tab": "Climatizare",
+          "eyebrow": "MixStation",
+          "title": "Răcire, încălzire și apă caldă",
+          "lead": "Aer condiționat, încălzire în pardoseală și apă caldă într-un singur sistem.",
+          "cta": "Descoperă climatizarea"
+        },
+        "partners": {
+          "tab": "Parteneri",
+          "eyebrow": "Program de parteneriat",
+          "title": "Devino partener ORVIBO",
+          "lead": "Pentru distribuitori, integratori și instalatori din peste 100 de țări și regiuni.",
+          "cta": "Devino partener"
+        }
+      }
+    },
+    "stats": [
+      {
+        "value": "4,5M+",
+        "label": "locuințe deservite în toată lumea"
+      },
+      {
+        "value": "100+",
+        "label": "țări și regiuni"
+      },
+      {
+        "value": "500+",
+        "label": "proiecte imobiliare cu sisteme ORVIBO"
+      },
+      {
+        "value": "17",
+        "label": "premii iF Design"
+      }
+    ],
+    "panels": {
+      "title": "Panouri de control MixPad",
+      "lead": "Panouri tactile care înlocuiesc un întrerupător și controlează toată casa.",
+      "cta": "Află mai multe",
+      "film": "Vezi filmul"
+    },
+    "solutions": {
+      "title": "Pentru case, ansambluri și hoteluri",
+      "lead": "Sisteme pentru toată casa, proiectate și instalate de parteneri ORVIBO locali.",
+      "cta": "Descoperă soluțiile"
+    },
+    "switches": {
+      "title": "Întrerupătoare inteligente",
+      "lead": "Întrerupătoare tactile și cu taste, în finisaje de sticlă și metal, cu una până la patru clape.",
+      "cta": "Află mai multe"
+    },
+    "lighting": {
+      "title": "Iluminat inteligent",
+      "lead": "Spoturi antiorbire, spoturi încastrate și plafoniere cu reglaj fin al luminii.",
+      "cta": "Află mai multe"
+    },
+    "climate": {
+      "title": "Climatizare",
+      "lead": "ORVIBO MixStation reunește aerul condiționat, încălzirea în pardoseală și apa caldă într-un singur sistem.",
+      "cta": "Află mai multe"
+    },
+    "locks": {
+      "title": "Încuietori inteligente",
+      "lead": "Acces cu amprentă, recunoaștere facială, card, cod și aplicație, pentru apartamente și vile.",
+      "cta": "Află mai multe"
+    },
+    "system": {
+      "title": "Totul începe cu un panou",
+      "lead": "Un sistem ORVIBO începe cu un MixPad, un panou tactil care înlocuiește un întrerupător obișnuit și controlează toată casa. Apoi adaugi ce îi trebuie fiecărei încăperi: iluminat antiorbire, motoare de draperii silențioase, încuietori inteligente care se deschid cu amprenta sau cu fața și MixStation pentru aer condiționat, încălzire în pardoseală și apă caldă. Toate produsele funcționează împreună, în aceeași aplicație.",
+      "all": "Toate produsele",
+      "allTile": "Vezi toate cele {count} produse",
+      "allTileText": "Panouri, întrerupătoare, iluminat, încuietori, senzori și climatizare într-un singur sistem ORVIBO."
+    },
+    "partner": {
+      "eyebrow": "Program de parteneriat",
+      "title": "Devino partener ORVIBO",
+      "lead": "Pentru distribuitori, integratori și instalatori care vând, montează și întrețin sisteme ORVIBO pe piața lor: te ajutăm cu proiectarea sistemului, instruirea și asistența după vânzare.",
+      "cta": "Devino partener"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Plănuiești un proiect?",
+    "lead": "Spune-ne la ce lucrezi și îți răspundem cât mai curând.",
+    "cta": "Vorbește cu echipa noastră",
+    "productTitle": "Întreabă despre {name}"
+  },
+  "productsPage": {
+    "meta": {
+      "title": "Produse",
+      "description": "Toate dispozitivele ORVIBO pentru casa inteligentă: panouri de control MixPad, întrerupătoare inteligente, iluminat, draperii, încuietori, camere și senzori și climatizare MixStation."
+    },
+    "eyebrow": "Produse",
+    "title": "Tot ce îi trebuie unei case inteligente, de la un singur producător",
+    "lead": "{count} produse în {families} familii, toate configurate în aplicația ORVIBO Home și controlate de pe panourile MixPad.",
+    "cta": "Cere o ofertă",
+    "families": "Familii de produse",
+    "details": "Detalii",
+    "breadcrumbHome": "Acasă",
+    "chips": "Familii de produse"
+  },
+  "productPage": {
+    "breadcrumb": "Navigare",
+    "home": "Acasă",
+    "products": "Produse",
+    "moreInFamily": "Mai multe din această familie",
+    "allInFamily": "Vezi toată familia",
+    "inquiry": "Cere o ofertă"
+  },
+  "footer": {
+    "tagline": "Sisteme de casă inteligentă pentru locuințe, ansambluri rezidențiale și hoteluri. Proiectate și produse în Shenzhen din 2011.",
+    "products": "Produse",
+    "solutions": "Soluții",
+    "company": "Companie",
+    "support": "Suport",
+    "aboutOrvibo": "Despre ORVIBO",
+    "contact": "Contact",
+    "supportCenter": "Centrul de suport",
+    "app": "Aplicația ORVIBO Home",
+    "privacy": "Politica de confidențialitate",
+    "copyright": "Copyright © {year} Shenzhen ORVIBO Technology Co., Ltd. Toate drepturile rezervate.",
+    "social": "ORVIBO pe rețelele sociale"
+  },
+  "comingSoon": {
+    "eyebrow": "În curând",
+    "lead": "Încă pregătim această pagină. Până atunci, descoperă produsele ORVIBO.",
+    "cta": "Toate produsele",
+    "home": "Înapoi la pagina principală",
+    "explore": "Descoperă produsele"
+  },
+  "notFound": {
+    "eyebrow": "Eroare 404",
+    "cta": "Înapoi la pagina principală",
+    "products": "Toate produsele"
+  },
+  "film": {
+    "close": "Închide",
+    "title": "Filmul de prezentare ORVIBO"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "header": {
+    "home": "ORVIBO home",
+    "products": "Products",
+    "solutions": "Solutions",
+    "projects": "Projects",
+    "news": "News",
+    "partner": "Become a partner",
+    "support": "Support",
+    "about": "About",
+    "inquiry": "Request a quote",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main",
+    "allProducts": "All products",
+    "projectsWorldwide": "Projects worldwide",
+    "featured": {
+      "title": "MixPad 7",
+      "text": "7-inch control panel and Zigbee hub"
+    },
+    "skip": "Skip to content",
+    "scrollTop": "Back to top"
+  },
+  "solutions": {
+    "homes": {
+      "tag": "Homes and villas",
+      "title": "Homes and villas",
+      "card": "Whole-home control for villas and apartments",
+      "text": "Whole-home control for apartments and villas: lighting, curtains, climate, locks and security."
+    },
+    "developments": {
+      "tag": "Apartments and developments",
+      "title": "Apartments and developments",
+      "card": "Smart apartments at project scale",
+      "text": "Smart apartments at project scale, with a package for each unit type."
+    },
+    "hotels": {
+      "tag": "Hotels and serviced apartments",
+      "title": "Hotels and serviced apartments",
+      "card": "Guest rooms that are simple to use",
+      "text": "Guest-room control for lighting, curtains and air conditioning, with simple scenes."
+    },
+    "seeSolution": "See the solution"
+  },
+  "families": {
+    "panels": {
+      "name": "MixPad control panels",
+      "chip": "MixPad panels",
+      "text": "Touchscreen panels that replace a switch and run the whole home.",
+      "menu": "Touchscreen panels that run the whole home."
+    },
+    "switches": {
+      "name": "Smart switches",
+      "chip": "Switches",
+      "text": "Touch and key switches in glass and metal finishes, 1 to 4 gangs.",
+      "menu": "Touch and key switches in glass and metal."
+    },
+    "lighting": {
+      "name": "Smart lighting",
+      "chip": "Lighting",
+      "text": "Anti-glare spotlights, downlights and ceiling lights with smooth dimming.",
+      "menu": "Anti-glare spotlights, downlights, ceiling lights."
+    },
+    "shading": {
+      "name": "Curtains & shading",
+      "chip": "Curtains",
+      "text": "Quiet curtain motors that open with scenes, schedules and voice.",
+      "menu": "Quiet curtain motors with scenes and voice."
+    },
+    "locks": {
+      "name": "Smart door locks",
+      "chip": "Door locks",
+      "text": "Fingerprint, face, card, code and app access for apartments and villas.",
+      "menu": "Fingerprint, face, card, code or app."
+    },
+    "security": {
+      "name": "Cameras & sensors",
+      "chip": "Cameras & sensors",
+      "text": "Cameras, door, motion and leak sensors that trigger alerts and scenes.",
+      "menu": "Cameras and sensors for alerts and scenes."
+    },
+    "climate": {
+      "name": "Climate control",
+      "chip": "Climate",
+      "text": "ORVIBO MixStation: air conditioning, floor heating and hot water in one system.",
+      "menu": "Air conditioning, floor heating and hot water."
+    },
+    "intercom": {
+      "name": "Video intercom",
+      "chip": "Intercom",
+      "text": "An AI video intercom for apartment buildings and gated communities.",
+      "menu": "AI video intercom for apartment buildings."
+    },
+    "appliances": {
+      "name": "Appliances & audio",
+      "chip": "Appliances",
+      "text": "A hi-fi speaker, a bathroom mirror, a robot vacuum, a remote and a plug, all in the same app.",
+      "menu": "Hi-fi speaker, bathroom mirror, robot vacuum."
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "ORVIBO smart home: panels, switches, lighting, curtains and locks",
+      "description": "ORVIBO whole-home smart systems: MixPad control panels, smart switches, lighting, curtains, locks, sensors and MixStation climate control."
+    },
+    "hero": {
+      "label": "Highlights",
+      "pause": "Pause",
+      "play": "Play",
+      "slides": {
+        "home": {
+          "tab": "Whole home",
+          "eyebrow": "ORVIBO smart home",
+          "title": "One system for the whole home",
+          "lead": "Designed in Shenzhen since 2011 and running in more than 4.5 million homes, from family villas to 900-unit apartment developments and hotels.",
+          "cta": "Explore products",
+          "film": "Watch the film"
+        },
+        "mixpad": {
+          "tab": "MixPad",
+          "eyebrow": "MixPad control panels",
+          "title": "The panel that runs the home",
+          "lead": "Touchscreens from 4″ to 12.3″, with a Zigbee gateway built in.",
+          "cta": "Explore MixPad"
+        },
+        "lighting": {
+          "tab": "Lighting",
+          "eyebrow": "SOPRO smart lighting",
+          "title": "Light, set by scene",
+          "lead": "Anti-glare spotlights and downlights with smooth dimming.",
+          "cta": "Explore lighting"
+        },
+        "hotels": {
+          "tab": "Hotels",
+          "eyebrow": "Hotels and serviced apartments",
+          "title": "Guest rooms, simply controlled",
+          "lead": "Panels, scenes and smart locks, with custom development for hotel projects.",
+          "cta": "Hotel solutions"
+        },
+        "climate": {
+          "tab": "Climate",
+          "eyebrow": "MixStation",
+          "title": "Cooling, heating and hot water",
+          "lead": "Air conditioning, floor heating and hot water in one system.",
+          "cta": "Explore climate"
+        },
+        "partners": {
+          "tab": "Partners",
+          "eyebrow": "Partner program",
+          "title": "Become an ORVIBO partner",
+          "lead": "For distributors, integrators and installers in more than 100 countries and regions.",
+          "cta": "Become a partner"
+        }
+      }
+    },
+    "stats": [
+      {
+        "value": "4.5M+",
+        "label": "households served worldwide"
+      },
+      {
+        "value": "100+",
+        "label": "countries and regions"
+      },
+      {
+        "value": "500+",
+        "label": "real estate projects with ORVIBO systems"
+      },
+      {
+        "value": "17",
+        "label": "iF Design Awards"
+      }
+    ],
+    "panels": {
+      "title": "MixPad control panels",
+      "lead": "Touchscreen panels that replace a switch and run the whole home.",
+      "cta": "Learn more",
+      "film": "Watch the film"
+    },
+    "solutions": {
+      "title": "For homes, developments and hotels",
+      "lead": "Whole-home systems designed and installed by local ORVIBO partners.",
+      "cta": "Explore solutions"
+    },
+    "switches": {
+      "title": "Smart switches",
+      "lead": "Touch and key switches in glass and metal finishes, 1 to 4 gangs.",
+      "cta": "Learn more"
+    },
+    "lighting": {
+      "title": "Smart lighting",
+      "lead": "Anti-glare spotlights, downlights and ceiling lights with smooth dimming.",
+      "cta": "Learn more"
+    },
+    "climate": {
+      "title": "Climate control",
+      "lead": "ORVIBO MixStation brings air conditioning, floor heating and hot water together in one system.",
+      "cta": "Learn more"
+    },
+    "locks": {
+      "title": "Smart door locks",
+      "lead": "Fingerprint, face, card, code and app access for apartments and villas.",
+      "cta": "Learn more"
+    },
+    "system": {
+      "title": "It starts with one panel",
+      "lead": "An ORVIBO system starts with a MixPad, a touchscreen panel that replaces an ordinary wall switch and runs the whole home. From there, add what each space needs: anti-glare lighting, quiet curtain motors, smart locks that open with a fingerprint or a face, and MixStation for air conditioning, floor heating and hot water. Every product works together in one app.",
+      "all": "All products",
+      "allTile": "See all {count} products",
+      "allTileText": "Panels, switches, lighting, locks, sensors and climate control in one ORVIBO system."
+    },
+    "partner": {
+      "eyebrow": "Partner program",
+      "title": "Become an ORVIBO partner",
+      "lead": "For distributors, integrators and installers who sell, install and service ORVIBO in their market: help with system design, training and after-sales support.",
+      "cta": "Become a partner"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Planning a project?",
+    "lead": "Tell us what you're working on and we'll get back to you.",
+    "cta": "Talk to our team",
+    "productTitle": "Ask about {name}"
+  },
+  "productsPage": {
+    "meta": {
+      "title": "Products",
+      "description": "Every ORVIBO smart home device: MixPad control panels, smart switches, lighting, curtains, locks, cameras and sensors, and MixStation climate control."
+    },
+    "eyebrow": "Products",
+    "title": "Every device for a smart home, from one manufacturer",
+    "lead": "{count} products in {families} families, all set up in the ORVIBO Home app and controlled from MixPad panels.",
+    "cta": "Request a quote",
+    "families": "Product families",
+    "details": "Details",
+    "breadcrumbHome": "Home",
+    "chips": "Product families"
+  },
+  "productPage": {
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "products": "Products",
+    "moreInFamily": "More in this family",
+    "allInFamily": "See the whole family",
+    "inquiry": "Request a quote"
+  },
+  "footer": {
+    "tagline": "Smart home systems for homes, developments and hotels. Designed and made in Shenzhen since 2011.",
+    "products": "Products",
+    "solutions": "Solutions",
+    "company": "Company",
+    "support": "Support",
+    "aboutOrvibo": "About ORVIBO",
+    "contact": "Contact",
+    "supportCenter": "Support center",
+    "app": "ORVIBO Home app",
+    "privacy": "Privacy notice",
+    "copyright": "Copyright © {year} Shenzhen ORVIBO Technology Co., Ltd. All rights reserved.",
+    "social": "ORVIBO on social media"
+  },
+  "comingSoon": {
+    "eyebrow": "Coming soon",
+    "lead": "We're still preparing this page. In the meantime, explore the ORVIBO products.",
+    "cta": "All products",
+    "home": "Back to the home page",
+    "explore": "Explore the products"
+  },
+  "film": {
+    "close": "Close",
+    "title": "ORVIBO brand film"
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "cta": "Back to the home page",
+    "products": "All products"
+  }
+}
