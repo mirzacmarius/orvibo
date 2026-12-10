@@ -27,6 +27,24 @@ export function MarketingVideo({
   const ref = useRef<HTMLVideoElement | null>(null);
   const [canPlay, setCanPlay] = useState(false);
   const [failed, setFailed] = useState(false);
+  /** Films start loading only when they come within a screen of the viewport. */
+  const [near, setNear] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || near) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setNear(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "100% 0px" },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [near]);
 
   useEffect(() => {
     const el = ref.current;
@@ -72,7 +90,7 @@ export function MarketingVideo({
       muted
       playsInline
       loop={loop}
-      preload="metadata"
+      preload={near ? "metadata" : "none"}
       poster={poster ? assetUrl(poster) : undefined}
       aria-label={title}
       onCanPlay={() => setCanPlay(true)}
