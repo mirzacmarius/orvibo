@@ -69,7 +69,7 @@ export function DevelopersSolution({ locale }: { locale: Locale }) {
   const projects = getCompanyCopy(locale, "projects");
   const routes = orviboRoutes(`/${locale}`);
   const inquiry = `${routes.contact}#inquiry`;
-  const planner = copy.planner;
+  const { planner } = copy;
   const links = Object.fromEntries(
     Object.entries(DEVICE_SLUGS).map(([key, [slug, family]]) => [
       key,

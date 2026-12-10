@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { SiteShell } from "@/components/orvibo/layout";
 import { ContactBand } from "@/components/orvibo/sections/site/ContactBand";
 import { FamilyChips } from "@/components/orvibo/sections/site/FamilyChips";
@@ -17,8 +19,6 @@ import { orviboRoutes } from "@/lib/orvibo/routes";
 import { localeAlternates } from "@/lib/orvibo/site";
 import { countBeforeNoun, fill, getSiteCopy } from "@/lib/orvibo/siteCopy";
 import { scene } from "@/lib/orvibo/siteMedia";
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
 import {
   formatPageTitle,
   getDictionary,

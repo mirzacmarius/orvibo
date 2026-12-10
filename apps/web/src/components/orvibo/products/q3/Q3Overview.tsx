@@ -1,9 +1,9 @@
+import Image from "next/image";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function Q3Overview({ locale, text, common }: ProductViewProps) {

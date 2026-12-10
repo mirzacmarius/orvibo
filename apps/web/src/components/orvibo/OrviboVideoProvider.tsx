@@ -1,5 +1,6 @@
 "use client";
 
+import { cn } from "@v1/ui/utils";
 import {
   createContext,
   useCallback,
@@ -8,7 +9,6 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { cn } from "@v1/ui/utils";
 import { OrviboPlayCircle } from "@/components/orvibo/icons";
 import { assetUrl } from "@/lib/orvibo/assetUrl";
 import { OrviboSiteVideoOverlay } from "./OrviboSiteVideoOverlay";

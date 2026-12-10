@@ -1,9 +1,9 @@
+import Image from "next/image";
 import { ProductFocusCarousel } from "@/components/orvibo/product/ProductFocusCarousel";
 import { ProductSlideshow } from "@/components/orvibo/product/ProductSlideshow";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function Chuanglian2Overview({
@@ -381,7 +381,7 @@ export function Chuanglian2Overview({
           </div>
           <div className="flex w-1/2 items-start">
             <p className="ml-[220px] text-[80px] leading-[1.6] text-[#888888]">
-              {"3"}
+              3
             </p>
             <p className="mt-[30px] ml-[20px] whitespace-nowrap text-[18px] leading-[1.6] text-[#888888]">
               {t("text.p22")}

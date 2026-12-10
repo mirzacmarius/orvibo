@@ -1,3 +1,5 @@
+import { cn } from "@v1/ui/utils";
+import { Fragment, type ReactNode } from "react";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import {
   CENTRE,
@@ -7,8 +9,6 @@ import {
   ResearchSection,
 } from "@/components/orvibo/products/hvac/HvacSections";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import { Fragment, type ReactNode } from "react";
 
 /** The pictures W260 and W300 share, without their words (hvac_clean.py); every word here is HTML laid over them.
  * Only the hero is each model's own, in /orvibo/products/<model>/. */

@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { CompanyContactBand } from "@/components/orvibo/company/CompanyContactBand";
 import {
   Band,
@@ -19,7 +20,6 @@ import {
 } from "@/lib/orvibo/company/page";
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { scene } from "@/lib/orvibo/siteMedia";
-import { notFound } from "next/navigation";
 import { isLocale } from "../dictionaries";
 
 export const generateMetadata = companyMetadata("about", "/about");

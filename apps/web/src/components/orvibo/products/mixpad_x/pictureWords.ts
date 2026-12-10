@@ -35,7 +35,7 @@ export const DESKTOP_WORDS = {
       {
         k: "pic.all_lights_on",
         x: 13.238,
-        y: 50.0,
+        y: 50,
         align: "left",
         size: 5.1944,
         color: "#ffffff",
@@ -91,7 +91,7 @@ export const DESKTOP_WORDS = {
       {
         k: "pic.focus",
         x: 13.035,
-        y: 50.0,
+        y: 50,
         align: "left",
         size: 6.0746,
         color: "#fefefe",
@@ -135,7 +135,7 @@ export const DESKTOP_WORDS = {
       {
         k: "pic.away",
         x: 13.238,
-        y: 50.0,
+        y: 50,
         align: "left",
         size: 6.4562,
         color: "#ffffff",

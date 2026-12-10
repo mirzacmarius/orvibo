@@ -1,3 +1,6 @@
+import { cn } from "@v1/ui/utils";
+import Image from "next/image";
+import type { CSSProperties, ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { ProductParallaxTitleMask } from "@/components/orvibo/product/ProductParallaxTitleMask";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
@@ -15,9 +18,6 @@ import {
   mixpad7VoiceBubbles,
 } from "@/lib/orvibo/products/content/mixpad_7";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import Image from "next/image";
-import type { CSSProperties, ReactNode } from "react";
 
 function multilineText(value: string): ReactNode {
   const lines = value.split("\n");

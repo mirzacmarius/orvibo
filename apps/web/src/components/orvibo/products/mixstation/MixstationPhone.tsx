@@ -1,7 +1,7 @@
+import { cn } from "@v1/ui/utils";
 import { PhonePicture } from "@/components/orvibo/product/PhonePicture";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
 import { figureWithUnit, richWords } from "./words";
 
 /** orvibo.com's phone pictures for this page (750 px wide) without their words, p01 to p25, and each one's height in
@@ -261,7 +261,7 @@ export function MixstationPhone({ locale, text, common }: ProductViewProps) {
   const { t, ts, img, bg, lines } = productPageHelpers(locale, text);
   const rich = (textKey: string, accent = "") => richWords(ts(textKey), accent);
   /** A text's lines as one paragraph, for words the desktop breaks to fit its picture. */
-  const flow = (textKey: string) => ts(textKey).replace(/\n/g, " ");
+  const flow = (textKey: string) => ts(textKey).replaceAll("\n", " ");
   /** One of a text's lines. */
   const line = (textKey: string, index: number) =>
     ts(textKey).split("\n")[index] ?? "";

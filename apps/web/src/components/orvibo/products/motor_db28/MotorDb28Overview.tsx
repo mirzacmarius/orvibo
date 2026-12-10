@@ -1,10 +1,10 @@
+import Image from "next/image";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function MotorDb28Overview({ locale, text, common }: ProductViewProps) {
@@ -60,11 +60,7 @@ export function MotorDb28Overview({ locale, text, common }: ProductViewProps) {
                     {t("tiles.quiet_value")}
                     <span className="ml-[0.06rem] text-[0.24rem]">dB</span>
                   </span>
-                  <span
-                    className={
-                      "text-[0.2rem] leading-[0.3rem] font-medium text-white/85"
-                    }
-                  >
+                  <span className="text-[0.2rem] leading-[0.3rem] font-medium text-white/85">
                     {t("tiles.quiet")}
                   </span>
                 </ProductReveal>

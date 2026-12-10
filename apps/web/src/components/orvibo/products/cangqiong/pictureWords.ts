@@ -16,7 +16,7 @@ export const DESKTOP_WORDS = {
         x: 5.6,
         y: 15.582,
         align: "left",
-        size: 3.0,
+        size: 3,
         weight: 600,
         color: "#ffffff",
         leading: 1.3,

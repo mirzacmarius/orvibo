@@ -106,7 +106,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.blinds",
-        x: 50.0,
+        x: 50,
         y: 76.99,
         align: "center",
         size: 2.2293,

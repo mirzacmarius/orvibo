@@ -47,7 +47,9 @@ export function globalHref(
   const [section, slug] = path.split("/").filter(Boolean);
   if (!section) return `${routes.home}${anchor}`;
   if (section === "products" && slug) {
-    const product = GLOBAL_PRODUCTS[slug] ?? { slug: slug.replace(/-/g, "_") };
+    const product = GLOBAL_PRODUCTS[slug] ?? {
+      slug: slug.replaceAll("-", "_"),
+    };
     return productOrFamilyHref(routes, product.slug, product.family);
   }
   if (section === "solutions" && slug) {

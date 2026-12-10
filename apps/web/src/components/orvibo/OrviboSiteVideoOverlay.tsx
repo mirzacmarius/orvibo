@@ -1,6 +1,5 @@
 "use client";
 
-import { useEffect } from "react";
 import {
   Dialog,
   DialogClose,
@@ -8,13 +7,14 @@ import {
   DialogDescription,
   DialogTitle,
 } from "@v1/ui/dialog";
+import { useEffect } from "react";
 import { OrviboClose } from "@/components/orvibo/icons";
 
-type Props = {
+interface Props {
   open: boolean;
   src: string | null;
   onClose: () => void;
-};
+}
 
 export function OrviboSiteVideoOverlay({ open, src, onClose }: Props) {
   useEffect(() => {

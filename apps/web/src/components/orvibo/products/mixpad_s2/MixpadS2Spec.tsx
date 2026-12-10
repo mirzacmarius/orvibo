@@ -1,11 +1,11 @@
+import Image from "next/image";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function MixpadS2Spec({ locale, text, common }: ProductViewProps) {
-  const { t, img, bg, lines } = productPageHelpers(locale, text);
+  const { t, img, lines } = productPageHelpers(locale, text);
 
   return (
     <div className="font-orvibo text-[16px] leading-[1.6] text-[#666666]">
@@ -70,7 +70,7 @@ export function MixpadS2Spec({ locale, text, common }: ProductViewProps) {
           <div className="mt-[0.71rem] flex justify-center gap-x-[2.34rem]">
             <dl className="grid h-fit grid-cols-[auto_3.15rem] gap-x-[0.14rem] text-[16px] leading-[0.36rem] text-[#2f2f2f]">
               <dt>{t("param3.left")}</dt>
-              <dd>{"S2"}</dd>
+              <dd>S2</dd>
               <dt>{t("param3.left2")}</dt>
               <dd>{t("param3.left3")}</dd>
               <dt>{t("param3.left4")}</dt>

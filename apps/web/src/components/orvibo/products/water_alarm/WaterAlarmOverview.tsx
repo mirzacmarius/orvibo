@@ -1,8 +1,8 @@
+import Image from "next/image";
 import { BalancedLines } from "@/components/orvibo/product/BalancedLines";
 import { ProductInView } from "@/components/orvibo/product/ProductInView";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 
 /** The spec list: label and value keys, in orvibo.com's order. */
 const SPEC = [

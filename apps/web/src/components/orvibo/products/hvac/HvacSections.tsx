@@ -1,6 +1,6 @@
+import { cn } from "@v1/ui/utils";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
 
 /** Pictures several HVAC pages share, without their words (hvac_clean.py); every word here is HTML over them. */
 const IMG = "/orvibo/products/hvac";

@@ -1,8 +1,8 @@
+import { cn } from "@v1/ui/utils";
+import { type CSSProperties, Fragment, type ReactNode } from "react";
 import { PhonePicture } from "@/components/orvibo/product/PhonePicture";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import { type CSSProperties, Fragment, type ReactNode } from "react";
 
 /** orvibo.com's phone pictures for this page (750 px wide) without their words, and each one's height in hundreds
  * of its pixels: the phone view's rem is a hundredth of the picture's width, so a word drawn at (x, y) px goes at
@@ -67,7 +67,7 @@ const OUTPUTS = [
 const COSTS = [
   ["summer", 11.7, 4.25, 5.15],
   ["winter", 12.43, 3.43, 6.1],
-  ["water", 13.18, 2.0, 2.45],
+  ["water", 13.18, 2, 2.45],
 ] as const;
 /** The room tags (08): their middle (they start at the leader lines). */
 const ROOMS = [
@@ -291,7 +291,7 @@ export function S350lPhone({ locale, text }: ProductViewProps) {
               "absolute w-[5rem] text-center text-[0.2rem] leading-[0.28rem] font-normal text-[#b4b4b9]",
               CENTRE,
             )}
-            style={spot(3.75, 5.0)}
+            style={spot(3.75, 5)}
           >
             {t("s5.patent")}
           </p>

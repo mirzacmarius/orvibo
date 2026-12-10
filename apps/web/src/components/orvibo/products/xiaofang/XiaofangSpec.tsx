@@ -32,7 +32,7 @@ export function XiaofangSpec({ locale, text, common }: ProductViewProps) {
               className="mx-auto h-[180px] w-[236px] bg-[position:-627px_-287px] bg-no-repeat"
               style={bg(XF)}
             />
-            <p className="mt-[10px] text-[16px] text-[#666666]">{"CT10W"}</p>
+            <p className="mt-[10px] text-[16px] text-[#666666]">CT10W</p>
           </div>
           <div
             className="h-[9px] w-[1150px] bg-[position:-22px_-493px] bg-no-repeat"
@@ -45,7 +45,7 @@ export function XiaofangSpec({ locale, text, common }: ProductViewProps) {
             </div>
             <div className="pb-[9px] pl-[148px]">
               <dt className="inline">{t("xf_page.xt_item3")} </dt>
-              <dd className="inline text-[#888888]">{"CT10W"}</dd>
+              <dd className="inline text-[#888888]">CT10W</dd>
             </div>
             <div className="relative after:absolute after:bottom-0 after:left-0 after:h-[9px] after:w-[1150px] after:bg-[image:var(--after-bg)] after:bg-[position:-22px_-493px] after:bg-no-repeat after:content-[''] pb-[9px] pl-[92px]">
               <dt className="inline">{t("xf_page.xt_item4")} </dt>
@@ -61,7 +61,7 @@ export function XiaofangSpec({ locale, text, common }: ProductViewProps) {
             </div>
             <div className="pb-[9px] pl-[148px]">
               <dt className="inline">{t("xf_page.xt_item8")} </dt>
-              <dd className="inline text-[#888888]">{"GB 4943.1-2011"}</dd>
+              <dd className="inline text-[#888888]">GB 4943.1-2011</dd>
             </div>
             <div className="relative after:absolute after:bottom-0 after:left-0 after:h-[9px] after:w-[1150px] after:bg-[image:var(--after-bg)] after:bg-[position:-22px_-493px] after:bg-no-repeat after:content-[''] pb-[9px] pl-[92px]">
               <dt className="inline">{t("xf_page.xt_item9")} </dt>

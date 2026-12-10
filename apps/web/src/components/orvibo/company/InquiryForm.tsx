@@ -1,11 +1,10 @@
 "use client";
 
-import { siteButton } from "@/components/orvibo/ui/siteButton";
-import { mailtoLink, whatsappLink } from "@/lib/orvibo/company/contact";
-import { fillCopy } from "@/lib/orvibo/company/copy";
-import type { FormCopy } from "@/lib/orvibo/company/copy";
 import { cn } from "@v1/ui/utils";
 import { type FormEvent, useId, useRef, useState } from "react";
+import { siteButton } from "@/components/orvibo/ui/siteButton";
+import { mailtoLink, whatsappLink } from "@/lib/orvibo/company/contact";
+import { type FormCopy, fillCopy } from "@/lib/orvibo/company/copy";
 import { CheckIcon, WhatsAppIcon } from "./icons";
 
 type FieldKey = keyof FormCopy["fields"];
@@ -88,12 +87,15 @@ export function InquiryForm({
   function values() {
     const data = new FormData(formRef.current ?? undefined);
     return Object.fromEntries(
-      FIELDS.map(({ key }) => [key, String(data.get(key) ?? "")]),
+      FIELDS.map(({ key }) => {
+        const value = data.get(key);
+        return [key, typeof value === "string" ? value : ""];
+      }),
     ) as Record<FieldKey, string>;
   }
 
   function message(v: Record<FieldKey, string>) {
-    const options = copy.fields.bussiness.options;
+    const { options } = copy.fields.bussiness;
     const type = Number(v.bussiness) > 0 ? options[Number(v.bussiness)] : "";
     const level = extra
       ? new FormData(formRef.current ?? undefined).get("level")

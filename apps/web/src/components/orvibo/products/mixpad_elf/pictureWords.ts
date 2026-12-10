@@ -177,7 +177,7 @@ export const PHONE_WORDS = {
         size: 1.218,
         weight: 500,
         color: "#9d9b95",
-        rotate: 5.0,
+        rotate: 5,
         en: {
           x: 15.12,
         },
@@ -436,7 +436,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.ir_remote",
-        x: 50.0,
+        x: 50,
         y: 70.812,
         align: "center",
         size: 2.8,
@@ -445,7 +445,7 @@ export const PHONE_WORDS = {
       {
         k: "pic.music_alarm_clock",
         x: 14.133,
-        y: 87.0,
+        y: 87,
         align: "left",
         size: 2.0611,
         color: "#010003",
@@ -455,8 +455,8 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.smart_speaker",
-        x: 50.0,
-        y: 87.0,
+        x: 50,
+        y: 87,
         align: "center",
         size: 2.8,
         color: "#010003",
@@ -464,7 +464,7 @@ export const PHONE_WORDS = {
       {
         k: "pic.ac_remote",
         x: 73.067,
-        y: 87.0,
+        y: 87,
         align: "left",
         size: 2.8,
         color: "#010003",
@@ -520,7 +520,7 @@ export const PHONE_WORDS = {
         x: 20.903,
         y: 16.189,
         align: "center",
-        size: 1.0,
+        size: 1,
         weight: 500,
         color: "#e7ddcc",
         en: {
@@ -659,7 +659,7 @@ export const PHONE_WORDS = {
         weight: 500,
         color: "#8b8c8b",
         en: {
-          size: 1.0,
+          size: 1,
         },
       },
       {

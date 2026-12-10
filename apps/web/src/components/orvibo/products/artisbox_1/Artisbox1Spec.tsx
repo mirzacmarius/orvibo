@@ -1,7 +1,7 @@
-import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
-import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import Image from "next/image";
 import { Fragment } from "react";
+import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
+import type { ProductViewProps } from "@/lib/orvibo/products/types";
 
 /** The parameters: label key, value key, in orvibo.com's order. */
 const ROWS = [

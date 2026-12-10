@@ -4,7 +4,7 @@ import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function BodysensorSpec({ locale, text, common }: ProductViewProps) {
-  const { t, bg, lines } = productPageHelpers(locale, text);
+  const { t, lines } = productPageHelpers(locale, text);
 
   return (
     <div className="font-orvibo text-[16px] leading-[1.6] text-[#666666]">

@@ -1,12 +1,5 @@
 "use client";
 
-import {
-  LOCALES,
-  LOCALE_NAMES,
-  type Locale,
-  switchLocalePath,
-} from "@/lib/orvibo/i18n";
-import type { SiteCopy } from "@/lib/orvibo/siteCopy";
 import { cn } from "@v1/ui/utils";
 import NextLink from "next/link";
 import { usePathname } from "next/navigation";
@@ -17,6 +10,13 @@ import {
   useRef,
   useState,
 } from "react";
+import {
+  LOCALES,
+  LOCALE_NAMES,
+  type Locale,
+  switchLocalePath,
+} from "@/lib/orvibo/i18n";
+import type { SiteCopy } from "@/lib/orvibo/siteCopy";
 import {
   ArrowIcon,
   ChevronDownIcon,
@@ -87,11 +87,11 @@ export function SiteHeader({
   featured,
   links,
 }: SiteHeaderProps) {
-  const pathname = usePathname() ?? "";
+  const pathname = usePathname();
   const [openMenu, setOpenMenu] = useState<MenuId | null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [over, setOver] = useState(mode === "overlay");
-  const closeTimer = useRef<number | undefined>(undefined);
+  const closeTimer = useRef<number | undefined>();
   const openedBy = useRef<"hover" | "click">("click");
   const headerRef = useRef<HTMLElement>(null);
 
@@ -104,10 +104,12 @@ export function SiteHeader({
     return () => window.removeEventListener("scroll", update);
   }, [mode]);
 
-  // close everything on navigation
+  // close everything on navigation: the route changes outside this component's state
   useEffect(() => {
+    // eslint-disable-next-line react/set-state-in-effect -- reacts to navigation, see above
     setOpenMenu(null);
     setDrawerOpen(false);
+    // eslint-disable-next-line react/exhaustive-effect-dependencies -- pathname is the trigger, not an input
   }, [pathname]);
 
   useEffect(() => {
@@ -161,7 +163,7 @@ export function SiteHeader({
     if (!pin) setOpenMenu(openMenu === menu ? null : menu);
   };
   const blurClose = (event: FocusEvent<HTMLDivElement>) => {
-    if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+    if (!event.currentTarget.contains(event.relatedTarget)) {
       setOpenMenu(null);
     }
   };

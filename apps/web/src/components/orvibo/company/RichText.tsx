@@ -1,7 +1,7 @@
-import { globalHref } from "@/lib/orvibo/company/links";
-import type { OrviboRoutes } from "@/lib/orvibo/routes";
 import NextLink from "next/link";
 import type { ReactNode } from "react";
+import { globalHref } from "@/lib/orvibo/company/links";
+import type { OrviboRoutes } from "@/lib/orvibo/routes";
 
 const TOKEN = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*/g;
 
@@ -24,7 +24,7 @@ export function RichText({
   const nodes: ReactNode[] = [];
   let last = 0;
   for (const match of text.matchAll(TOKEN)) {
-    const index = match.index ?? 0;
+    const { index } = match;
     if (index > last) nodes.push(text.slice(last, index));
     const [, label, href, bold] = match;
     if (bold) {
@@ -53,5 +53,5 @@ export function RichText({
     last = index + match[0].length;
   }
   if (last < text.length) nodes.push(text.slice(last));
-  return <>{nodes}</>;
+  return nodes;
 }

@@ -1,9 +1,9 @@
+import Image from "next/image";
 import { ProductFocusCarousel } from "@/components/orvibo/product/ProductFocusCarousel";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 /** The scene carousel: one evening in the bedroom, three light settings. */
@@ -247,7 +247,7 @@ export function S3Overview({ locale, text, common }: ProductViewProps) {
                 className="inline-block align-middle w-full h-[5.33rem]"
               />
               <p className="mt-[0.46rem] mb-[0.18rem] text-[0.28rem] font-medium text-black leading-[0.3rem] text-center">
-                {"Ra≥90*"}
+                Ra≥90*
               </p>
               <span className="text-[0.2rem] font-medium text-black leading-[0.3rem]">
                 {t("sec6.item5")}

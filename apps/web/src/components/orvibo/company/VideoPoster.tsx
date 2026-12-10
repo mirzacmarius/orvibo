@@ -1,9 +1,9 @@
 "use client";
 
-import { SiteImg } from "@/components/orvibo/sections/site/SiteImg";
-import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { cn } from "@v1/ui/utils";
 import { useEffect, useRef, useState } from "react";
+import { SiteImg } from "@/components/orvibo/sections/site/SiteImg";
+import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { PlayGlyph } from "./icons";
 
 /**
@@ -46,6 +46,7 @@ export function VideoPoster({
   return (
     <figure className="m-0 min-w-0">
       {playing ? (
+        // eslint-disable-next-line react/iframe-missing-sandbox -- YouTube's player needs scripts, same-origin storage and popups, so a sandbox would allow everything anyway
         <iframe
           allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
           allowFullScreen

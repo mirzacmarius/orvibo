@@ -81,7 +81,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.door_opens",
-        x: 50.0,
+        x: 50,
         y: 48.053,
         align: "center",
         size: 3.4375,

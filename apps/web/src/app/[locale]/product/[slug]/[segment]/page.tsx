@@ -1,24 +1,23 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
-import { LOCALES } from "@/lib/orvibo/i18n";
 import { ProductPageShell } from "@/components/orvibo/product/ProductPageShell";
+import { LOCALES } from "@/lib/orvibo/i18n";
+import { loadProductPageText } from "@/lib/orvibo/products/page-text";
+import { getProductDefinition } from "@/lib/orvibo/products/registry";
+import { resolveProductDefinition } from "@/lib/orvibo/products/resolve-product-copy";
+import { localeAlternates } from "@/lib/orvibo/site";
 import {
   formatPageTitle,
   getDictionary,
   isLocale,
 } from "../../../dictionaries";
-import { loadProductPageText } from "@/lib/orvibo/products/page-text";
-import { getProductDefinition } from "@/lib/orvibo/products/registry";
-import { resolveProductDefinition } from "@/lib/orvibo/products/resolve-product-copy";
-import { localeAlternates } from "@/lib/orvibo/site";
 
 function titleFromSlug(slug: string) {
-  return slug.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  return slug.replaceAll("_", " ").replaceAll(/\b\w/g, (c) => c.toUpperCase());
 }
 
 export async function generateStaticParams() {
-  const { listProductSlugs, getProductDefinition } =
-    await import("@/lib/orvibo/products/registry");
+  const { listProductSlugs } = await import("@/lib/orvibo/products/registry");
   const params: { locale: string; slug: string; segment: string }[] = [];
 
   for (const locale of LOCALES) {

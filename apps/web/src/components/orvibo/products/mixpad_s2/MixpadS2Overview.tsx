@@ -1,9 +1,9 @@
+import Image from "next/image";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { ProductScrollFrames } from "@/components/orvibo/product/ProductScrollFrames";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 export function MixpadS2Overview({ locale, text, common }: ProductViewProps) {
@@ -353,10 +353,10 @@ export function MixpadS2Overview({ locale, text, common }: ProductViewProps) {
             <li className="text-center">
               <p className="whitespace-nowrap">
                 <span className="bg-[linear-gradient(180deg,#ead3a9_0%,#c3a576_100%)] bg-clip-text text-transparent text-[0.36rem] leading-[0.4rem]">
-                  {"6000"}
+                  6000
                 </span>
                 <span className="ml-[0.06rem] text-[0.18rem] text-white">
-                  {"N"}
+                  N
                 </span>
               </p>
               <p className="mt-[0.24rem] text-[0.24rem] leading-[0.33rem] text-balance">
@@ -379,19 +379,19 @@ export function MixpadS2Overview({ locale, text, common }: ProductViewProps) {
             <li className="text-center">
               <p className="whitespace-nowrap">
                 <span className="bg-[linear-gradient(180deg,#ead3a9_0%,#c3a576_100%)] bg-clip-text text-transparent text-[0.36rem] leading-[0.4rem]">
-                  {"−40"}
+                  −40
                 </span>
                 <span className="ml-[0.06rem] text-[0.18rem] text-white">
-                  {"°C"}
+                  °C
                 </span>
                 <span className="mx-[0.06rem] text-[0.18rem] text-white">
-                  {"~"}
+                  ~
                 </span>
                 <span className="bg-[linear-gradient(180deg,#ead3a9_0%,#c3a576_100%)] bg-clip-text text-transparent text-[0.36rem] leading-[0.4rem]">
-                  {"75"}
+                  75
                 </span>
                 <span className="ml-[0.06rem] text-[0.18rem] text-white">
-                  {"°C"}
+                  °C
                 </span>
               </p>
               <p className="mt-[0.24rem] text-[0.24rem] leading-[0.33rem] text-balance">
@@ -401,7 +401,7 @@ export function MixpadS2Overview({ locale, text, common }: ProductViewProps) {
             <li className="text-center">
               <p className="whitespace-nowrap">
                 <span className="bg-[linear-gradient(180deg,#ead3a9_0%,#c3a576_100%)] bg-clip-text text-transparent text-[0.36rem] leading-[0.4rem]">
-                  {"48"}
+                  48
                 </span>
                 <span className="ml-[0.06rem] text-[0.18rem] text-white">
                   {t("sec13.hours")}
@@ -427,7 +427,7 @@ export function MixpadS2Overview({ locale, text, common }: ProductViewProps) {
             <li className="text-center">
               <p className="whitespace-nowrap">
                 <span className="bg-[linear-gradient(180deg,#ead3a9_0%,#c3a576_100%)] bg-clip-text text-transparent text-[0.36rem] leading-[0.4rem]">
-                  {"120"}
+                  120
                 </span>
                 <span className="ml-[0.06rem] text-[0.18rem] text-white">
                   {t("sec13.hours")}

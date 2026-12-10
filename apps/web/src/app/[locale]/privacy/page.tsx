@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { SiteShell } from "@/components/orvibo/layout";
 import { Crumbs } from "@/components/orvibo/sections/site/PageHero";
 import { getCompanyCopy } from "@/lib/orvibo/company/copy";
@@ -6,7 +7,6 @@ import {
   companyMetadata,
 } from "@/lib/orvibo/company/page";
 import { orviboRoutes } from "@/lib/orvibo/routes";
-import { notFound } from "next/navigation";
 import { isLocale } from "../dictionaries";
 
 export const generateMetadata = companyMetadata("privacy", "/privacy");

@@ -1,6 +1,6 @@
+import type { ReactNode } from "react";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import type { ReactNode } from "react";
 
 /**
  * Column widths and gaps that line each column up with its product in the
@@ -22,7 +22,7 @@ const NONE = "—";
 /** Keeps a name's "(variant)" together, so a line never breaks inside it. */
 function keepVariant(name: string): ReactNode {
   const at = name.indexOf(" (");
-  if (at < 0) return name;
+  if (at === -1) return name;
   return (
     <>
       {name.slice(0, at)}{" "}

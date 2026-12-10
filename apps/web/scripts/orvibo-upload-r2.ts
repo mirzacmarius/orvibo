@@ -1,7 +1,7 @@
-import { shouldHostOnCdn } from "../src/lib/orvibo/publicAssetFilter";
 import { readFile, readdir, stat } from "node:fs/promises";
 import path from "node:path";
 import { PutObjectCommand, S3Client } from "@aws-sdk/client-s3";
+import { shouldHostOnCdn } from "../src/lib/orvibo/publicAssetFilter";
 
 const UPLOAD_PREFIXES = [
   "guanwang_second",
@@ -105,7 +105,9 @@ async function runPool<T>(
       await worker(items[i]!);
     }
   }
-  await Promise.all(Array.from({ length: concurrency }, () => runWorker()));
+  await Promise.all(
+    Array.from({ length: concurrency }, async () => runWorker()),
+  );
 }
 
 async function main() {
@@ -166,9 +168,9 @@ async function main() {
       uploaded += 1;
       if (uploaded % 50 === 0)
         console.log(`Uploaded ${uploaded}/${jobs.length}…`);
-    } catch (err) {
+    } catch (error) {
       failed += 1;
-      console.error(`Failed ${key}:`, err);
+      console.error(`Failed ${key}:`, error);
     }
   });
 
@@ -191,7 +193,7 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
+main().catch((error: unknown) => {
+  console.error(error);
   process.exit(1);
 });

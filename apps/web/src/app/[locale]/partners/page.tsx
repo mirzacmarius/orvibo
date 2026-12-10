@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { ContactWays } from "@/components/orvibo/company/ContactWays";
 import { InquiryForm } from "@/components/orvibo/company/InquiryForm";
 import { PartnerApplyLink } from "@/components/orvibo/company/PartnerApplyLink";
@@ -29,7 +30,6 @@ import {
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { SITE_URL } from "@/lib/orvibo/site";
 import { scene } from "@/lib/orvibo/siteMedia";
-import { notFound } from "next/navigation";
 import { isLocale } from "../dictionaries";
 
 export const generateMetadata = companyMetadata("partners", "/partners");

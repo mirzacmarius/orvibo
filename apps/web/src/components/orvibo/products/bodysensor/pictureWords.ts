@@ -321,7 +321,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.tool_free_install_hassle",
-        x: 50.0,
+        x: 50,
         y: 19.955,
         align: "center",
         size: 2.1875,
@@ -330,7 +330,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.connect_it_to_your",
-        x: 50.0,
+        x: 50,
         y: 27.292,
         align: "center",
         size: 0.8854,
@@ -574,7 +574,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.needs_a_gateway_and",
-        x: 50.0,
+        x: 50,
         y: 85.859,
         align: "center",
         size: 2.1519,
@@ -597,7 +597,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.away_mode",
-        x: 50.0,
+        x: 50,
         y: 41.55,
         align: "center",
         size: 2.6406,
@@ -606,7 +606,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.abnormal_detection",
-        x: 50.0,
+        x: 50,
         y: 59.6,
         align: "center",
         size: 2.6406,
@@ -615,7 +615,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.notifications",
-        x: 50.0,
+        x: 50,
         y: 77.8,
         align: "center",
         size: 2.6406,
@@ -624,7 +624,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.start_recording",
-        x: 50.0,
+        x: 50,
         y: 95.9,
         align: "center",
         size: 2.6406,
@@ -648,7 +648,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.person",
-        x: 0.0,
+        x: 0,
         y: 88.938,
         align: "left",
         size: 4.8433,
@@ -656,7 +656,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.light",
-        x: 100.0,
+        x: 100,
         y: 88.938,
         align: "right",
         size: 4.8433,
@@ -671,7 +671,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.orvibo_home",
-        x: 0.0,
+        x: 0,
         y: 90.234,
         align: "left",
         size: 5.9925,
@@ -679,7 +679,7 @@ export const PHONE_WORDS = {
       },
       {
         k: "pic.mini_gateway",
-        x: 100.0,
+        x: 100,
         y: 90.234,
         align: "right",
         size: 5.9925,

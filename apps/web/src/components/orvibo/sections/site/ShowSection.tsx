@@ -1,6 +1,6 @@
-import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { cn } from "@v1/ui/utils";
 import type { ReactNode } from "react";
+import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { SiteImg } from "./SiteImg";
 
 interface ShowSectionProps {

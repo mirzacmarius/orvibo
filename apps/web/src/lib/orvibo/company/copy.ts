@@ -62,7 +62,7 @@ export function getCompanyCopy<P extends CompanyCopyPage>(
   locale: Locale,
   page: P,
 ): CompanyCopy<P> {
-  return COPY[page][locale] as CompanyCopy<P>;
+  return COPY[page][locale];
 }
 
 /** `{name}` placeholders in `template` replaced by `values`. */
@@ -70,7 +70,7 @@ export function fillCopy(
   template: string,
   values: Record<string, string | number>,
 ): string {
-  return template.replace(/\{(\w+)\}/g, (match, key: string) =>
+  return template.replaceAll(/\{(\w+)\}/g, (match, key: string) =>
     key in values ? String(values[key]) : match,
   );
 }

@@ -1,3 +1,4 @@
+import { cn } from "@v1/ui/utils";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
@@ -8,7 +9,6 @@ import {
   PHOTO,
 } from "@/components/orvibo/products/hvac/HvacSections";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
 import { figureWithUnit, richWords } from "./words";
 
 /** orvibo.com's pictures that carry no words, used as they are; the savings, power and tank backgrounds (sec3, sec9

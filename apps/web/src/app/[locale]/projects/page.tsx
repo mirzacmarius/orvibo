@@ -1,3 +1,5 @@
+import { cn } from "@v1/ui/utils";
+import { notFound } from "next/navigation";
 import { CompanyContactBand } from "@/components/orvibo/company/CompanyContactBand";
 import { VideoPoster } from "@/components/orvibo/company/VideoPoster";
 import { Band, Eyebrow } from "@/components/orvibo/company/parts";
@@ -18,8 +20,6 @@ import {
   VIDEO_POSTERS,
 } from "@/lib/orvibo/company/projects";
 import { orviboRoutes } from "@/lib/orvibo/routes";
-import { cn } from "@v1/ui/utils";
-import { notFound } from "next/navigation";
 import { isLocale } from "../dictionaries";
 
 export const generateMetadata = companyMetadata("projects", "/projects");

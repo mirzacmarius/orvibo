@@ -667,7 +667,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.according_to_the_s2_2",
-        x: 50.0,
+        x: 50,
         y: 93.157,
         align: "center",
         size: 0.8333,

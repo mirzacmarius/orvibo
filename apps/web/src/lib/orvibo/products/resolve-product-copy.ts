@@ -1,5 +1,8 @@
-import type { Dictionary, ProductCopy } from "@/app/[locale]/dictionaries";
-import { getProductCopy } from "@/app/[locale]/dictionaries";
+import {
+  type Dictionary,
+  getProductCopy,
+  type ProductCopy,
+} from "@/app/[locale]/dictionaries";
 import type { ProductDefinition, ProductTab } from "./types";
 
 export function resolveProductDefinition(

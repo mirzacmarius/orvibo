@@ -1,7 +1,7 @@
+import Link from "next/link";
 import { ProductInView } from "@/components/orvibo/product/ProductInView";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Link from "next/link";
 
 const ICONS = "/html/images/products/suite/suite_icons.webp";
 const PRODUCTS = "/html/images/products/suite/suite_products.webp";

@@ -1,9 +1,9 @@
+import Image from "next/image";
+import { Fragment } from "react";
 import { BalancedLines } from "@/components/orvibo/product/BalancedLines";
 import { ProductInView } from "@/components/orvibo/product/ProductInView";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
-import { Fragment } from "react";
 
 /** The four photo panels: picture and question key. */
 const PANELS = [

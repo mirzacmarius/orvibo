@@ -194,7 +194,7 @@ export const DESKTOP_WORDS = {
         x: 39.917,
         y: 70.139,
         align: "left",
-        size: 2.0,
+        size: 2,
         color: "#d8a68d",
       },
       {

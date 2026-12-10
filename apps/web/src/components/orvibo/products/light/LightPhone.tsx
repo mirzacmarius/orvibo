@@ -1,10 +1,10 @@
+import { cn } from "@v1/ui/utils";
+import type { ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { PhonePicture } from "@/components/orvibo/product/PhonePicture";
 import { ProductSlideshow } from "@/components/orvibo/product/ProductSlideshow";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import type { ReactNode } from "react";
 
 /** orvibo.com's phone pictures for this page (750 px wide) without their words, and each one's height in hundreds
  * of its pixels: the phone view's rem is a hundredth of the picture's width, so a word drawn at (x, y) px goes at
@@ -101,7 +101,7 @@ export function LightPhone({ locale, text }: ProductViewProps) {
       .split("\n")
       .map((part) => (
         <span key={part} className="block text-balance">
-          {part.replace(/(\p{L})-(\p{L})/gu, "$1‑$2")}
+          {part.replaceAll(/(\p{L})-(\p{L})/gu, "$1‑$2")}
         </span>
       ));
   /** One of the five headings on black: the lamp's name, then its claim, large. */

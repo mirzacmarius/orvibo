@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import {
   FAMILY_IDS,
   familyThumb,
@@ -6,7 +7,6 @@ import {
 import { DEFAULT_LOCALE, type Locale, isLocale } from "@/lib/orvibo/i18n";
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { getSiteCopy } from "@/lib/orvibo/siteCopy";
-import type { ReactNode } from "react";
 import { SiteFooter } from "./SiteFooter";
 import { type HeaderMode, SiteHeader } from "./SiteHeader";
 import { SiteScrollTop } from "./SiteScrollTop";

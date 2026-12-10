@@ -353,7 +353,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.custom_rooms",
-        x: 50.0,
+        x: 50,
         y: 75.892,
         align: "center",
         size: 7.1856,
@@ -366,7 +366,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.extra_care_where_it",
-        x: 50.0,
+        x: 50,
         y: 89.112,
         align: "center",
         size: 5.3892,
@@ -382,7 +382,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.one_tap_virtual_walls",
-        x: 50.0,
+        x: 50,
         y: 75.892,
         align: "center",
         size: 7.1856,
@@ -395,7 +395,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.no_go_zones",
-        x: 50.0,
+        x: 50,
         y: 89.112,
         align: "center",
         size: 5.3892,
@@ -411,7 +411,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.ai_route_planning",
-        x: 50.0,
+        x: 50,
         y: 75.892,
         align: "center",
         size: 7.1856,
@@ -424,7 +424,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.zone_memory_multi_floor",
-        x: 50.0,
+        x: 50,
         y: 89.112,
         align: "center",
         size: 5.3892,
@@ -440,7 +440,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.cleans_like_you_would",
-        x: 50.0,
+        x: 50,
         y: 75.892,
         align: "center",
         size: 7.1856,
@@ -453,7 +453,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.zigzag_y_and_grid",
-        x: 50.0,
+        x: 50,
         y: 89.112,
         align: "center",
         size: 5.3892,
@@ -548,7 +548,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.only_9_8_cm",
-        x: 50.0,
+        x: 50,
         y: 79.202,
         align: "center",
         size: 6.0268,
@@ -558,7 +558,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.slim_enough_to_glide",
-        x: 50.0,
+        x: 50,
         y: 89.182,
         align: "center",
         size: 4.4643,
@@ -600,7 +600,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.drop_protection",
-        x: 50.0,
+        x: 50,
         y: 79.202,
         align: "center",
         size: 6.0268,
@@ -610,7 +610,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.cliff_sensors_spot_stairs",
-        x: 50.0,
+        x: 50,
         y: 89.182,
         align: "center",
         size: 4.4643,

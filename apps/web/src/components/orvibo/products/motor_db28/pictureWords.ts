@@ -55,7 +55,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.titanium_grey_aluminum_made",
-        x: 50.0,
+        x: 50,
         y: 48.177,
         align: "center",
         size: 5.5882,

@@ -1,5 +1,5 @@
-import { formatPageTitle, isLocale } from "@/app/[locale]/dictionaries";
 import type { Metadata } from "next";
+import { formatPageTitle, isLocale } from "@/app/[locale]/dictionaries";
 import { localeAlternates } from "../site";
 import { type CompanyCopyPage, getCompanyCopy } from "./copy";
 

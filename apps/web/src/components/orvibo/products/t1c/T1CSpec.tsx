@@ -104,9 +104,9 @@ export function T1CSpec({ locale, text, common }: ProductViewProps) {
         <div className="mx-auto my-[84px] flex w-[1200px] justify-between gap-x-[0.6rem]">
           <dl className="grid h-fit grid-cols-[auto_3.9rem] gap-x-[0.14rem] text-[16px] leading-[32px] text-[#2f2f2f]">
             <dt>{t("content.clear")}</dt>
-            <dd className="mb-[5px]">{"T1C"}</dd>
+            <dd className="mb-[5px]">T1C</dd>
             <dt>{t("content.clear2")}</dt>
-            <dd className="mb-[5px]">{"336mm*66mm*70mm"}</dd>
+            <dd className="mb-[5px]">336mm*66mm*70mm</dd>
             <dt>{t("content.clear3")}</dt>
             <dd className="mb-[5px]">{t("content.clear4")}</dd>
             <dt>{t("content.clear5")}</dt>
@@ -136,7 +136,7 @@ export function T1CSpec({ locale, text, common }: ProductViewProps) {
             <dt>{t("content.clear27")}</dt>
             <dd className="mb-[5px]">{t("content.clear28")}</dd>
             <dt>{t("content.clear29")}</dt>
-            <dd className="mb-[5px]">{"0~90%RH/-20℃~50℃"}</dd>
+            <dd className="mb-[5px]">0~90%RH/-20℃~50℃</dd>
             <dt>{t("content.clear30")}</dt>
             <dd className="mb-[5px]">{t("content.clear31")}</dd>
           </dl>

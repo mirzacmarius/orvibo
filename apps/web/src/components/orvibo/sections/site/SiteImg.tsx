@@ -1,5 +1,5 @@
-import type { SiteImage } from "@/lib/orvibo/siteMedia";
 import { cn } from "@v1/ui/utils";
+import type { SiteImage } from "@/lib/orvibo/siteMedia";
 
 interface SiteImgProps {
   image: SiteImage;

@@ -1,10 +1,10 @@
 "use client";
 
-import type { ProductTab } from "@/lib/orvibo/products/types";
 import { cn } from "@v1/ui/utils";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
+import type { ProductTab } from "@/lib/orvibo/products/types";
 
 /** The phone layout's copy of a section has this after the section's id (ProductDefinition.PhoneView). */
 const PHONE_ID = "-phone";
@@ -164,7 +164,7 @@ export function ProductDetailNav({
               }
 
               if (tab.sectionId) {
-                const sectionId = tab.sectionId;
+                const { sectionId } = tab;
                 return (
                   <li key={tab.id}>
                     <a

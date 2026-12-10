@@ -1,8 +1,8 @@
+import { cn } from "@v1/ui/utils";
+import type { CSSProperties } from "react";
 import { PhonePicture } from "@/components/orvibo/product/PhonePicture";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import type { CSSProperties } from "react";
 
 /** orvibo.com's phone pictures for this page (750 px wide) without their words, and each one's height in hundreds
  * of its pixels: the phone view's rem is a hundredth of the picture's width, so a word drawn at (x, y) px goes at
@@ -111,7 +111,7 @@ const COSTS = [
   {
     key: "heatPump",
     y: 5.26,
-    end: 4.0,
+    end: 4,
     tone: "text-[#ededec]",
     cost: "text-[#e4e4e2]",
     more: "s6.heatPumpMore",
@@ -186,7 +186,7 @@ const PLANS = [
     pill: 9.69,
     unit: 6.32,
     head: 10.44,
-    rows: [11.0, 11.61, 12.22],
+    rows: [11, 11.61, 12.22],
     config: ["units3", "units5", "units6"],
     extra: undefined,
     models: ["EV180", "EV260", "EV300"],
@@ -663,7 +663,7 @@ export function JidachengPhone({ locale, text }: ProductViewProps) {
           </p>
           {(
             [
-              ["app", 2.0],
+              ["app", 2],
               ["ota", 5.44],
             ] as const
           ).map(([key, x]) => (

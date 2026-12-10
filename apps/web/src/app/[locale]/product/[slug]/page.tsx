@@ -1,15 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { LOCALES } from "@/lib/orvibo/i18n";
 import { OrviboPageShell } from "@/components/orvibo/OrviboPageShell";
 import { ProductPageShell } from "@/components/orvibo/product/ProductPageShell";
-import {
-  type Dictionary,
-  formatPageTitle,
-  getDictionary,
-  getProductCopy,
-  isLocale,
-} from "../../dictionaries";
+import { LOCALES } from "@/lib/orvibo/i18n";
 import { loadProductPageText } from "@/lib/orvibo/products/page-text";
 import {
   getProductDefinition,
@@ -21,15 +14,22 @@ import {
   listUpcomingProductSlugs,
 } from "@/lib/orvibo/products/upcoming";
 import { localeAlternates, PLACEHOLDER_ROBOTS } from "@/lib/orvibo/site";
+import {
+  type Dictionary,
+  formatPageTitle,
+  getDictionary,
+  getProductCopy,
+  isLocale,
+} from "../../dictionaries";
 
 function titleFromSlug(slug: string) {
-  return slug.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  return slug.replaceAll("_", " ").replaceAll(/\b\w/g, (c) => c.toUpperCase());
 }
 
 /** Display name for a product that is linked from the site but not built yet. */
 function upcomingProductTitle(dict: Dictionary, slug: string) {
   const labelKey = getUpcomingProductLabelKey(slug);
-  if (!labelKey) return undefined;
+  if (!labelKey) return;
   return dict.navProducts[labelKey] ?? titleFromSlug(slug);
 }
 

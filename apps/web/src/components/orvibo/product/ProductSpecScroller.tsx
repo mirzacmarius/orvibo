@@ -1,6 +1,5 @@
 "use client";
 
-import { SWIPER_ARROWS } from "@/components/orvibo/product/ProductFocusCarousel";
 import { cn } from "@v1/ui/utils";
 import {
   type ReactNode,
@@ -9,6 +8,7 @@ import {
   useRef,
   useState,
 } from "react";
+import { SWIPER_ARROWS } from "@/components/orvibo/product/ProductFocusCarousel";
 
 /**
  * A spec table wider than the page (orvibo.com's s_install downlights): its

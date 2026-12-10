@@ -34,7 +34,8 @@ async function main() {
       const files = await walkFiles(dir);
       let bytes = 0;
       for (const file of files) {
-        bytes += (await stat(file)).size;
+        const { size } = await stat(file);
+        bytes += size;
       }
       prefixStats[prefix] = { files: files.length, bytes };
     } catch {
@@ -81,7 +82,7 @@ Next steps:
   }
 }
 
-main().catch((err) => {
-  console.error(err);
+main().catch((error: unknown) => {
+  console.error(error);
   process.exit(1);
 });

@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { SiteShell } from "@/components/orvibo/layout";
 import { CineSection } from "@/components/orvibo/sections/site/CineSection";
 import { ContactBand } from "@/components/orvibo/sections/site/ContactBand";
@@ -13,8 +15,6 @@ import { orviboRoutes } from "@/lib/orvibo/routes";
 import { localeAlternates } from "@/lib/orvibo/site";
 import { countBeforeNoun, fill, getSiteCopy } from "@/lib/orvibo/siteCopy";
 import { BRAND_FILM, film, scene } from "@/lib/orvibo/siteMedia";
-import type { Metadata } from "next";
-import { notFound } from "next/navigation";
 import { isLocale } from "./dictionaries";
 
 export async function generateMetadata({
@@ -41,11 +41,11 @@ export default async function Page({
   if (!isLocale(locale)) notFound();
 
   const copy = getSiteCopy(locale);
-  const home = copy.home;
+  const { home } = copy;
   const base = `/${locale}`;
   const routes = orviboRoutes(base);
   const family = (id: string) => `${routes.productList}#${id}`;
-  const slides = home.hero.slides;
+  const { slides } = home.hero;
   const productCount = allProducts().length;
 
   return (

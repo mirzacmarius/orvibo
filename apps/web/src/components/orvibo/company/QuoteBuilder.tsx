@@ -1,10 +1,13 @@
 "use client";
 
-import { siteButton } from "@/components/orvibo/ui/siteButton";
-import type { CompanyCopy, FormCopy } from "@/lib/orvibo/company/copy";
-import { fillCopy } from "@/lib/orvibo/company/copy";
 import { cn } from "@v1/ui/utils";
 import { useEffect, useMemo, useState } from "react";
+import { siteButton } from "@/components/orvibo/ui/siteButton";
+import {
+  type CompanyCopy,
+  type FormCopy,
+  fillCopy,
+} from "@/lib/orvibo/company/copy";
 import { InquiryForm } from "./InquiryForm";
 
 type BuilderCopy = CompanyCopy<"store">["builder"];
@@ -84,17 +87,18 @@ export function QuoteBuilder({
     const slug = new URLSearchParams(window.location.search).get("add");
     const found = slug ? bySlug.get(slug) : undefined;
     if (!slug || !found) return;
+    // eslint-disable-next-line react/set-state-in-effect -- the address is read after hydration, so server and client render the same first
     setQty((prev) => ({ ...prev, [slug]: Math.max(1, prev[slug] ?? 0) }));
     setFamily(found.family);
   }, [bySlug]);
 
   const set = (slug: string, n: number) =>
     setQty((prev) => {
-      const next = { ...prev };
       const value = clamp(n);
-      if (value > 0) next[slug] = value;
-      else delete next[slug];
-      return next;
+      if (value > 0) return { ...prev, [slug]: value };
+      return Object.fromEntries(
+        Object.entries(prev).filter(([key]) => key !== slug),
+      );
     });
 
   // the list in the families' order

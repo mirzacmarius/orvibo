@@ -1,9 +1,9 @@
 "use client";
 
-import { assetUrl } from "@/lib/orvibo/assetUrl";
 import { useEffect, useRef, useState } from "react";
+import { assetUrl } from "@/lib/orvibo/assetUrl";
 
-type Props = {
+interface Props {
   className?: string;
   src: string;
   poster?: string;
@@ -13,7 +13,7 @@ type Props = {
   loop?: boolean;
   /** When true, omit the layout wrapper so section components can size the video directly. */
   bare?: boolean;
-};
+}
 
 export function MarketingVideo({
   className,
@@ -71,7 +71,7 @@ export function MarketingVideo({
 
     observer = new IntersectionObserver(
       (entries) => {
-        const entry = entries[0];
+        const [entry] = entries;
         if (!entry) return;
         if (entry.isIntersecting) void play();
         else pause();
@@ -80,7 +80,7 @@ export function MarketingVideo({
     );
 
     observer.observe(el);
-    return () => observer?.disconnect();
+    return () => observer.disconnect();
   }, [autoPlayWhenVisible]);
 
   const video = (

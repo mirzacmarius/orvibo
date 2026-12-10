@@ -1,8 +1,8 @@
+import Link from "next/link";
 import { ProductInView } from "@/components/orvibo/product/ProductInView";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Link from "next/link";
 import { DESKTOP_WORDS } from "./pictureWords";
 
 const ICONS = "/html/images/products/suite/door_icons.webp";

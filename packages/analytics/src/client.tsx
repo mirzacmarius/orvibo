@@ -10,24 +10,27 @@ const isProd = process.env.NODE_ENV === "production";
 const Provider = () => (
   <OpenPanelComponent
     clientId={process.env.NEXT_PUBLIC_OPENPANEL_CLIENT_ID!}
-    trackAttributes={true}
+    trackAttributes
     trackScreenViews={isProd}
     trackOutgoingLinks={isProd}
   />
 );
 
-const track = (options: { event: string } & TrackProperties) => {
+/** Call in a component; the function it returns can run in event handlers. */
+const useTrack = () => {
   const { track: openTrack } = useOpenPanel();
 
-  if (!isProd) {
-    logger.info({ track: options }, "Track");
+  return (options: { event: string } & TrackProperties) => {
+    if (!isProd) {
+      logger.info({ track: options }, "Track");
 
-    return;
-  }
+      return;
+    }
 
-  const { event, ...rest } = options;
+    const { event, ...rest } = options;
 
-  openTrack(event, rest);
+    openTrack(event, rest);
+  };
 };
 
-export { Provider, track };
+export { Provider, useTrack };

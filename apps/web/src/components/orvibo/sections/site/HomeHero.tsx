@@ -1,9 +1,9 @@
 "use client";
 
-import type { SiteFilm, SiteImage } from "@/lib/orvibo/siteMedia";
 import { cn } from "@v1/ui/utils";
 import NextLink from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import type { SiteFilm, SiteImage } from "@/lib/orvibo/siteMedia";
 import { useOrviboVideo } from "../../OrviboVideoProvider";
 import { PauseIcon, PlayIcon } from "../../ui/icons";
 import { siteButton } from "../../ui/siteButton";
@@ -54,12 +54,15 @@ export function HomeHero({
     const update = () => setPhone(phoneQuery.matches);
     update();
     phoneQuery.addEventListener("change", update);
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      // eslint-disable-next-line react/set-state-in-effect -- the browser's setting is known only after hydration
       setPaused(true);
+    }
     return () => phoneQuery.removeEventListener("change", update);
   }, []);
 
   useEffect(() => {
+    // eslint-disable-next-line react/set-state-in-effect -- marks a slide's film as loaded once it has been shown
     setLoaded((list) => (list.includes(active) ? list : [...list, active]));
   }, [active]);
 
@@ -71,11 +74,12 @@ export function HomeHero({
         if (video.dataset.slide !== String(active) || video.ended)
           video.currentTime = 0;
         video.dataset.slide = String(active);
-        void video.play().catch(() => undefined);
+        void video.play().catch(() => null);
       } else {
         video.pause();
       }
     });
+    // eslint-disable-next-line react/exhaustive-effect-dependencies -- loaded and phone mount new <video> elements, which must start too
   }, [active, paused, loaded, phone]);
 
   const next = useCallback(

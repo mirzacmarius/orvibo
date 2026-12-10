@@ -23,6 +23,8 @@ export interface ProductSlide {
   swatch?: { label: ReactNode; text: string; dot: string };
 }
 
+const DEFAULT_BAR_COLORS = { track: "bg-[#2f2f2f]", fill: "bg-[#cccccc]" };
+
 /**
  * orvibo.com's looping slideshows: one slide at a time, swipeable, with
  * clickable pagination at the bottom edge of the box set by `className`.
@@ -45,7 +47,7 @@ export function ProductSlideshow({
   direction = "horizontal",
   pagination = "dots",
   paginationClassName,
-  barColors = { track: "bg-[#2f2f2f]", fill: "bg-[#cccccc]" },
+  barColors = DEFAULT_BAR_COLORS,
   children,
 }: {
   slides: ProductSlide[];

@@ -1,3 +1,5 @@
+import { cn } from "@v1/ui/utils";
+import NextLink from "next/link";
 import { SiteImg } from "@/components/orvibo/sections/site/SiteImg";
 import { ArrowIcon } from "@/components/orvibo/ui/icons";
 import { siteButton } from "@/components/orvibo/ui/siteButton";
@@ -5,8 +7,6 @@ import type { CompanyCopy } from "@/lib/orvibo/company/copy";
 import { copyImage } from "@/lib/orvibo/company/media";
 import type { Locale } from "@/lib/orvibo/i18n";
 import type { OrviboRoutes } from "@/lib/orvibo/routes";
-import { cn } from "@v1/ui/utils";
-import NextLink from "next/link";
 import { RichText } from "./RichText";
 
 /*
@@ -27,7 +27,7 @@ type Block =
   | { figure: { image: string; alt: string; caption: string } };
 
 function blocks(article: Article): Block[] {
-  return article.body as Block[];
+  return article.body;
 }
 
 /** Articles whose links describe global.orvibo.com itself, so they point there. */
@@ -208,6 +208,7 @@ function ArticleBlock({
               {[corner ?? "", ...head].map((cell, index) => (
                 <th
                   className="border-b border-ov-line bg-ov-paper px-[14px] py-[12px] text-start align-top font-semibold text-ov-ink"
+                  // eslint-disable-next-line react/no-array-index-key -- the header row of a static table; cells may repeat
                   key={`${index}-${cell}`}
                   scope="col"
                 >
@@ -284,7 +285,7 @@ export function ArticleBody({
           block={block}
           external={external}
           // Blocks never move: their order is the article's.
-          // biome-ignore lint/suspicious/noArrayIndexKey: static article
+          // eslint-disable-next-line react/no-array-index-key -- static article
           key={index}
           routes={routes}
         />

@@ -1,12 +1,12 @@
+import { cn } from "@v1/ui/utils";
+import Image from "next/image";
+import type { ReactNode } from "react";
 import {
   TextImage,
   type TextImageFit,
 } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import Image from "next/image";
-import type { ReactNode } from "react";
 import { RoundmirrorModes } from "./RoundmirrorModes";
 import {
   ROUNDMIRROR_PICTURES,
@@ -58,7 +58,7 @@ function Band({
 export function RoundmirrorPhone({ locale, text, common }: ProductViewProps) {
   const { t, ts, bg, img, lines } = productPageHelpers(locale, text);
   /** A desktop paragraph's lines, flowing on a phone. */
-  const flow = (key: string) => ts(key).replace(/\n/g, " ");
+  const flow = (key: string) => ts(key).replaceAll("\n", " ");
   const crop = (name: keyof typeof CROPS) => (
     <div className={cn("relative isolate", CROPS[name].box)}>
       <TextImage

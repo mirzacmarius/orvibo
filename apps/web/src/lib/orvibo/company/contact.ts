@@ -22,7 +22,7 @@ export const ORVIBO_CONTACT = {
  */
 function plain(text: string): string {
   return encodeURIComponent(
-    text.replace(/\u2011/g, "-").replace(/[\u00a0\u202f]/g, " "),
+    text.replaceAll("‑", "-").replaceAll(/[\u00A0\u202F]/g, " "),
   );
 }
 

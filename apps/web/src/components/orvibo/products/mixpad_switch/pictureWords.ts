@@ -79,7 +79,7 @@ export const PHONE_WORDS = {
     labels: [
       {
         k: "pic.light_gold",
-        x: 74.0,
+        x: 74,
         y: 31.108,
         align: "right",
         size: 4.5333,

@@ -1,7 +1,7 @@
-import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
-import type { ProductViewProps } from "@/lib/orvibo/products/types";
 import { cn } from "@v1/ui/utils";
 import { Fragment, type ReactNode } from "react";
+import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
+import type { ProductViewProps } from "@/lib/orvibo/products/types";
 
 /** orvibo.com's twelve pictures without their words (hvac_clean.py); every word here is HTML laid over them. */
 const IMG = "/orvibo/products/jidacheng";

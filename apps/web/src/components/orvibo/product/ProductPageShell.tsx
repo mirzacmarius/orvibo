@@ -1,5 +1,6 @@
+import { notFound } from "next/navigation";
+import type { ReactNode } from "react";
 import {
-  type Locale,
   getDictionary,
   getProductCopy,
   isLocale,
@@ -20,8 +21,6 @@ import {
 import type { ProductDefinition } from "@/lib/orvibo/products/types";
 import { orviboRoutes } from "@/lib/orvibo/routes";
 import { fill, getSiteCopy } from "@/lib/orvibo/siteCopy";
-import { notFound } from "next/navigation";
-import type { ReactNode } from "react";
 
 interface ProductPageShellProps {
   locale: string;
@@ -44,7 +43,7 @@ export async function ProductPageShell({
 }: ProductPageShellProps) {
   if (!isLocale(locale)) notFound();
 
-  const dict = await getDictionary(locale as Locale);
+  const dict = await getDictionary(locale);
   const site = getSiteCopy(locale);
   const base = `/${locale}`;
   const routes = orviboRoutes(base);

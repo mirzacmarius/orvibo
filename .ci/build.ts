@@ -31,7 +31,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { homedir } from "node:os";
-import { dirname, join, relative } from "node:path";
+import nodePath from "node:path";
 
 const SLOTS = 2;
 const KEPT = new Set(["node_modules", ".next", ".turbo", ".git"]);
@@ -40,7 +40,8 @@ const STALE_LOCK_MS = 30 * 60 * 1000;
 
 const source = process.cwd();
 const root =
-  process.env.ORVIBO_CI_SLOTS ?? join(homedir(), ".cache", "orvibo-ci");
+  process.env.ORVIBO_CI_SLOTS ??
+  nodePath.join(homedir(), ".cache", "orvibo-ci");
 
 function alive(pid: number): boolean {
   try {
@@ -55,15 +56,17 @@ function takeLock(lock: string): boolean {
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       mkdirSync(lock);
-      writeFileSync(join(lock, "pid"), String(process.pid));
+      writeFileSync(nodePath.join(lock, "pid"), String(process.pid));
       return true;
     } catch (error) {
       if ((error as NodeJS.ErrnoException).code !== "EEXIST") throw error;
     }
     let pid = 0;
     try {
-      pid = Number(readFileSync(join(lock, "pid"), "utf8"));
-    } catch {}
+      pid = Number(readFileSync(nodePath.join(lock, "pid"), "utf8"));
+    } catch {
+      // no pid file yet: the lock was just made
+    }
     const age = Date.now() - statSync(lock).mtimeMs;
     if (pid > 0 && alive(pid) && age < STALE_LOCK_MS) return false;
     rmSync(lock, { recursive: true, force: true });
@@ -74,8 +77,8 @@ function takeLock(lock: string): boolean {
 function walk(dir: string, into: Map<string, Dirent>, base = dir) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     if (KEPT.has(entry.name)) continue;
-    const path = join(dir, entry.name);
-    into.set(relative(base, path), entry);
+    const path = nodePath.join(dir, entry.name);
+    into.set(nodePath.relative(base, path), entry);
     if (entry.isDirectory()) walk(path, into, base);
   }
 }
@@ -104,11 +107,11 @@ function sync(from: string, to: string): number {
       wanted.isSymbolicLink() === held.isSymbolicLink()
     )
       continue;
-    rmSync(join(to, path), { recursive: true, force: true });
+    rmSync(nodePath.join(to, path), { recursive: true, force: true });
   }
   for (const [path, entry] of [...want].sort(([a], [b]) => (a < b ? -1 : 1))) {
-    const src = join(from, path);
-    const dst = join(to, path);
+    const src = nodePath.join(from, path);
+    const dst = nodePath.join(to, path);
     if (entry.isDirectory()) {
       mkdirSync(dst, { recursive: true });
     } else if (entry.isSymbolicLink()) {
@@ -120,7 +123,7 @@ function sync(from: string, to: string): number {
       symlinkSync(link, dst);
       written++;
     } else if (!sameFile(src, dst)) {
-      mkdirSync(dirname(dst), { recursive: true });
+      mkdirSync(nodePath.dirname(dst), { recursive: true });
       writeFileSync(dst, readFileSync(src), { mode: statSync(src).mode });
       written++;
     }
@@ -137,7 +140,7 @@ function installKey(dir: string): string {
       hash
         .update(path)
         .update("\0")
-        .update(readFileSync(join(dir, path)));
+        .update(readFileSync(nodePath.join(dir, path)));
     }
   }
   return hash.digest("hex");
@@ -146,16 +149,17 @@ function installKey(dir: string): string {
 function removeNodeModules(dir: string) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     if (!entry.isDirectory() || entry.name === ".git") continue;
-    const path = join(dir, entry.name);
+    const path = nodePath.join(dir, entry.name);
     if (entry.name === "node_modules")
       rmSync(path, { recursive: true, force: true });
     else if (!KEPT.has(entry.name)) removeNodeModules(path);
   }
 }
 
-function run(command: string[], cwd: string): number {
+function run(command: [string, ...string[]], cwd: string): number {
   const started = performance.now();
-  const result = spawnSync(command[0] as string, command.slice(1), {
+  const [file, ...args] = command;
+  const result = spawnSync(file, args, {
     cwd,
     stdio: "inherit",
   });
@@ -176,8 +180,8 @@ function build(dir: string): number {
 mkdirSync(root, { recursive: true });
 let slot: string | undefined;
 for (let index = 0; index < SLOTS && !slot; index++) {
-  if (takeLock(join(root, `slot-${index}.lock`)))
-    slot = join(root, `slot-${index}`);
+  if (takeLock(nodePath.join(root, `slot-${index}.lock`)))
+    slot = nodePath.join(root, `slot-${index}`);
 }
 
 if (!slot) {
@@ -206,7 +210,7 @@ try {
   // node_modules were installed from. It is written only after an install
   // succeeds, and removed before node_modules change.
   const key = installKey(slot);
-  const keyFile = join(slot, ".turbo", "orvibo-ci-install-key");
+  const keyFile = nodePath.join(slot, ".turbo", "orvibo-ci-install-key");
   const kept = existsSync(keyFile) && readFileSync(keyFile, "utf8") === key;
   if (!kept) {
     rmSync(keyFile, { force: true });
@@ -218,7 +222,7 @@ try {
   );
   code = run(["bun", "install", "--frozen-lockfile"], slot);
   if (code === 0) {
-    mkdirSync(dirname(keyFile), { recursive: true });
+    mkdirSync(nodePath.dirname(keyFile), { recursive: true });
     writeFileSync(keyFile, key);
     code = run(["bun", "run", "ci:build"], slot);
   }

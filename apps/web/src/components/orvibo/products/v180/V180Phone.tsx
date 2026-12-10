@@ -1,8 +1,8 @@
+import { cn } from "@v1/ui/utils";
+import { type CSSProperties, Fragment, type ReactNode } from "react";
 import { PhonePicture } from "@/components/orvibo/product/PhonePicture";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import { type CSSProperties, Fragment, type ReactNode } from "react";
 
 /** orvibo.com's phone pictures for this page (750 px wide) without their words, and each one's height in hundreds
  * of its pixels: the phone view's rem is a hundredth of the picture's width, so a word drawn at (x, y) px goes at
@@ -12,16 +12,16 @@ const PIC = "/orvibo/products/v180/phone";
 const CCTV = "/orvibo/products/mixstation/phone/p02.webp";
 const HEIGHT = {
   p01: 14.61,
-  p03: 12.0,
+  p03: 12,
   p04: 18.55,
   p05: 11.99,
-  p06: 12.0,
-  p07: 12.0,
-  p08: 12.0,
-  p09: 12.0,
+  p06: 12,
+  p07: 12,
+  p08: 12,
+  p09: 12,
   p10: 11.99,
   p11: 12.01,
-  p12: 12.0,
+  p12: 12,
   p13: 16.75,
   p14: 12.01,
   p15: 10.03,
@@ -92,7 +92,7 @@ const PROOFS = [
 ] as const;
 /** The installation steps (14): the middle of each column, and each row's top. */
 const STEP_X = [1.545, 2.655, 3.685, 4.775, 5.91] as const;
-const STEP_Y = [9.95, 11.0] as const;
+const STEP_Y = [9.95, 11] as const;
 /** The spec table (16), in orvibo.com's phone order: each row's key group and name. */
 const SPECS = [
   ["spec", "supply"],
@@ -378,7 +378,7 @@ export function V180Phone({ locale, text }: ProductViewProps) {
         </PhonePicture>
         {/* HeatCycle: the heat recovered and reused, the water's way */}
         <PhonePicture {...pic("p10")}>
-          {head("s9.title", "s9.desc", 1.0, {
+          {head("s9.title", "s9.desc", 1, {
             titleClass: BLUE,
             descClass: "text-[#bfbfc1]",
           })}

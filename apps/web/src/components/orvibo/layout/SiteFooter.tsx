@@ -1,6 +1,7 @@
-import { type SiteCopy, fill } from "@/lib/orvibo/siteCopy";
 import NextLink from "next/link";
 import type { ComponentType, SVGProps } from "react";
+import { type SiteCopy, fill } from "@/lib/orvibo/siteCopy";
+import { LocaleSwitcher } from "./LocaleSwitcher";
 import {
   FacebookIcon,
   InstagramIcon,
@@ -8,7 +9,9 @@ import {
   XIcon,
   YouTubeIcon,
 } from "../ui/icons";
-import { LocaleSwitcher } from "./LocaleSwitcher";
+
+/** The footer is rendered when a page is built, so its year is the build's. */
+const BUILD_YEAR = new Date().getFullYear();
 
 export interface FooterLink {
   href: string;
@@ -104,9 +107,7 @@ export function SiteFooter({
           ))}
         </div>
         <div className="mt-[48px] flex flex-wrap justify-between gap-[12px] border-t border-[rgba(255,255,255,0.1)] pt-[22px] text-[13.5px]">
-          <span>
-            {fill(copy.copyright, { year: new Date().getFullYear() })}
-          </span>
+          <span>{fill(copy.copyright, { year: BUILD_YEAR })}</span>
           <LocaleSwitcher label={languageLabel} />
         </div>
       </div>

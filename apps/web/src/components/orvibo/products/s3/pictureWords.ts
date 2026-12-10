@@ -98,7 +98,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.bright",
-        x: 50.0,
+        x: 50,
         y: 91.385,
         align: "center",
         size: 8.6053,
@@ -115,7 +115,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.no_visible_flicker",
-        x: 50.0,
+        x: 50,
         y: 91.385,
         align: "center",
         size: 8.6053,
@@ -132,7 +132,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.true_colors",
-        x: 50.0,
+        x: 50,
         y: 91.556,
         align: "center",
         size: 8.6053,

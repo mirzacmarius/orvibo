@@ -1,12 +1,11 @@
 "use client";
 
-import { siteButton } from "@/components/orvibo/ui/siteButton";
-import { mailtoLink } from "@/lib/orvibo/company/contact";
-import type { CompanyCopy } from "@/lib/orvibo/company/copy";
-import { fillCopy } from "@/lib/orvibo/company/copy";
 import { cn } from "@v1/ui/utils";
 import NextLink from "next/link";
 import { useId, useMemo, useState } from "react";
+import { siteButton } from "@/components/orvibo/ui/siteButton";
+import { mailtoLink } from "@/lib/orvibo/company/contact";
+import { type CompanyCopy, fillCopy } from "@/lib/orvibo/company/copy";
 
 type PlannerCopy = CompanyCopy<"developers">["planner"];
 export type PlannerDevice = keyof PlannerCopy["products"];
@@ -37,6 +36,12 @@ function rule(pk: number, b: number): [PlannerDevice, number][] {
   ];
 }
 
+/** A count typed in the planner: a whole number from 0 to 99,999. */
+function unitCount(value: string): number {
+  const whole = Math.floor(Number(value)) || 0;
+  return Math.max(0, Math.min(99_999, whole));
+}
+
 /**
  * "Get a first device list" on Developers: choose a package and the number of
  * units of each type, see the devices for the whole project, and send the
@@ -64,7 +69,7 @@ export function UnitPlanner({
   const rows = units
     .map((value, index) => ({
       b: index + 1,
-      n: Math.max(0, Math.min(99999, Math.floor(Number(value)) || 0)),
+      n: unitCount(value),
       type: copy.types[index] ?? "",
     }))
     .filter((row) => row.n > 0);
@@ -142,7 +147,7 @@ export function UnitPlanner({
                   className="min-h-[44px] w-[112px] flex-none rounded-[10px] border border-ov-line-2 bg-white px-[12px] py-[8px] text-right text-[16px] tabular-nums outline-none focus:border-ov-ink max-[760px]:w-[96px]"
                   id={`${id}-u${index}`}
                   inputMode="numeric"
-                  max={99999}
+                  max={99_999}
                   min={0}
                   onChange={(event) =>
                     setUnits((prev) =>

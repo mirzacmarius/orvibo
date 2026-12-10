@@ -32,7 +32,7 @@ export function DoorsensorSpec({ locale, text, common }: ProductViewProps) {
               className="mx-auto h-[180px] w-[139px] bg-[position:-417px_0] bg-no-repeat"
               style={bg("/html/images/products/suite/door_icons.webp")}
             />
-            <p className="mt-[10px] text-[16px] text-[#666666]">{"CT10"}</p>
+            <p className="mt-[10px] text-[16px] text-[#666666]">CT10</p>
           </div>
           <div
             className="h-[9px] w-[1150px] bg-[position:-22px_-493px] bg-no-repeat"

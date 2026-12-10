@@ -1,8 +1,8 @@
+import { cn } from "@v1/ui/utils";
+import { type CSSProperties, Fragment, type ReactNode } from "react";
 import { PhonePicture } from "@/components/orvibo/product/PhonePicture";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import { type CSSProperties, Fragment, type ReactNode } from "react";
 
 /** orvibo.com's phone pictures for W260 and W300 (750 px wide) without their words, and each one's height in
  * hundreds of its pixels: the phone view's rem is a hundredth of the picture's width, so a word drawn at (x, y) px
@@ -13,8 +13,8 @@ const PIC = "/orvibo/products/hvac/w-series/phone";
 const CCTV = "/orvibo/products/mixstation/phone/p02.webp";
 const HEIGHT = {
   p01: 14.61,
-  p03: 12.0,
-  p04: 12.0,
+  p03: 12,
+  p04: 12,
   p05: 22.14,
   p06: 12.02,
   p07: 12.71,
@@ -63,7 +63,7 @@ const TAG =
 /** p05: the frosted bubbles by the control screen: the key and the left edge and middle. */
 const BUBBLES = [
   ["s4.freshOn", 3.6, 18.53],
-  ["s4.acSet", 2.0, 19.7],
+  ["s4.acSet", 2, 19.7],
 ] as const;
 const BUBBLE =
   "absolute -translate-y-1/2 rounded-full border border-white/50 bg-white/25 px-[0.12rem] text-[0.12rem] leading-[0.24rem] whitespace-nowrap text-white shadow-[0_0_0.05rem_rgb(255_255_255/0.6)] [text-shadow:0_0_0.04rem_rgb(0_0_0/0.4)]";
@@ -195,7 +195,7 @@ export function WSeriesPhone({
   /** A key's lines (`\n`) as blocks. */
   const lines = (key: string) => blocks(ts(key).split("\n"));
   /** A key's lines run together. */
-  const flat = (key: string) => ts(key).replace(/\n/g, " ");
+  const flat = (key: string) => ts(key).replaceAll("\n", " ");
   /** A block of words centred across the picture from `top` (rem). */
   const block = (top: number, children: ReactNode, inset = 0.5) => (
     <div
@@ -568,7 +568,7 @@ export function WSeriesPhone({
               "absolute text-center text-[0.11rem] leading-[0.15rem] font-normal text-balance text-[#8a8a8c]",
               CENTRE,
             )}
-            style={spot(2.8, 10.17, 3.0)}
+            style={spot(2.8, 10.17, 3)}
           >
             {t("s7.other")}
           </p>

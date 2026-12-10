@@ -34,7 +34,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.smart_control_for_every",
-        x: 50.0,
+        x: 50,
         y: 14.16,
         align: "center",
         size: 4.0936,
@@ -51,7 +51,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.ultra_thin_track_ultra",
-        x: 50.0,
+        x: 50,
         y: 17.849,
         align: "center",
         size: 7.6524,
@@ -67,7 +67,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.patented_museum_grade_healthy",
-        x: 50.0,
+        x: 50,
         y: 15.256,
         align: "center",
         size: 6.3636,
@@ -77,7 +77,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.anti_glare_lens_for",
-        x: 50.0,
+        x: 50,
         y: 28.986,
         align: "center",
         size: 6.3636,
@@ -94,7 +94,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.classic_buttons_even_grandparents",
-        x: 50.0,
+        x: 50,
         y: 18.4,
         align: "center",
         size: 5.0934,
@@ -111,7 +111,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.even_in_a_12",
-        x: 50.0,
+        x: 50,
         y: 80.73,
         align: "center",
         size: 4.1502,
@@ -121,7 +121,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.patented_lens_technology",
-        x: 50.0,
+        x: 50,
         y: 91.662,
         align: "center",
         size: 2.5692,
@@ -137,7 +137,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.high_brightness_60_lm",
-        x: 50.0,
+        x: 50,
         y: 80.73,
         align: "center",
         size: 4.1502,
@@ -154,7 +154,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.color_rendering_up_to",
-        x: 50.0,
+        x: 50,
         y: 80.73,
         align: "center",
         size: 4.1502,
@@ -191,7 +191,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.ultra_high_3840hz_output",
-        x: 50.0,
+        x: 50,
         y: 80.73,
         align: "center",
         size: 4.1502,
@@ -208,7 +208,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.50_000_hours_of",
-        x: 50.0,
+        x: 50,
         y: 80.73,
         align: "center",
         size: 4.1502,
@@ -235,7 +235,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.strong_interference_resistance",
-        x: 50.0,
+        x: 50,
         y: 64.89,
         align: "center",
         size: 4.1176,
@@ -251,7 +251,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.works_without_internet",
-        x: 50.0,
+        x: 50,
         y: 64.89,
         align: "center",
         size: 4.1176,
@@ -267,7 +267,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.industrial_grade_stability_point",
-        x: 50.0,
+        x: 50,
         y: 71.223,
         align: "center",
         size: 4.1176,
@@ -283,7 +283,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.ultra_high_precision_millisecond",
-        x: 50.0,
+        x: 50,
         y: 68.723,
         align: "center",
         size: 4.1176,
@@ -299,7 +299,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.large_scale_multi_group",
-        x: 50.0,
+        x: 50,
         y: 68.723,
         align: "center",
         size: 4.1176,
@@ -315,7 +315,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.in_house_scc_group",
-        x: 50.0,
+        x: 50,
         y: 68.723,
         align: "center",
         size: 4.1176,
@@ -384,7 +384,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.i_connector",
-        x: 50.0,
+        x: 50,
         y: 86.402,
         align: "center",
         size: 5.5587,
@@ -432,7 +432,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.corner_l_connector",
-        x: 50.0,
+        x: 50,
         y: 86.402,
         align: "center",
         size: 5.5587,

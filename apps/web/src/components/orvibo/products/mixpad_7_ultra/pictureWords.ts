@@ -13,7 +13,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.tech_aesthetics_built_into",
-        x: 50.0,
+        x: 50,
         y: 12.696,
         align: "center",
         size: 4.5688,
@@ -59,7 +59,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.a_beautiful_7_inch",
-        x: 50.0,
+        x: 50,
         y: 16.667,
         align: "center",
         size: 4.7214,
@@ -94,7 +94,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.voice_control_even_offline",
-        x: 50.0,
+        x: 50,
         y: 26.329,
         align: "center",
         size: 8.5671,
@@ -162,7 +162,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.separate_stereo_chamber",
-        x: 50.0,
+        x: 50,
         y: 39.163,
         align: "center",
         size: 7.3171,
@@ -171,7 +171,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.dts_pro_tuning",
-        x: 50.0,
+        x: 50,
         y: 57.143,
         align: "center",
         size: 7.0122,
@@ -196,7 +196,7 @@ export const DESKTOP_WORDS = {
       },
       {
         k: "pic.max_1200_w_lighting",
-        x: 50.0,
+        x: 50,
         y: 80.563,
         align: "center",
         size: 7.0122,
@@ -228,7 +228,7 @@ export const DESKTOP_WORDS = {
     labels: [
       {
         k: "pic.three_beautiful_color_finishes",
-        x: 50.0,
+        x: 50,
         y: 50.256,
         align: "center",
         size: 3.962,

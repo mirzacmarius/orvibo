@@ -1,7 +1,7 @@
+import Image from "next/image";
 import { ProductInView } from "@/components/orvibo/product/ProductInView";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import Image from "next/image";
 
 const XF = "/html/images/products/xiaofang/xf_icons.webp";
 /** The five panels: caption key, photo, and the caption's icon in xf_icons. */

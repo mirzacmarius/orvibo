@@ -30,10 +30,10 @@ export function splitLocalePath(pathname: string): {
   locale: Locale | undefined;
   rest: string;
 } {
-  const match = pathname.match(/^\/([^/]+)(\/.*)?$/);
+  const match = /^\/([^/]+)(\/.*)?$/.exec(pathname);
   const first = match?.[1];
   if (first && isLocale(first)) {
-    return { locale: first, rest: match?.[2] ?? "" };
+    return { locale: first, rest: match[2] ?? "" };
   }
   return { locale: undefined, rest: pathname === "/" ? "" : pathname };
 }

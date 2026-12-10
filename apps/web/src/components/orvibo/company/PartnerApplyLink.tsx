@@ -21,8 +21,7 @@ export function PartnerApplyLink({
   children: ReactNode;
 }) {
   return (
-    // A real link to the form; the click only presets two of its fields.
-    // biome-ignore lint/a11y/useValidAnchor: navigates to #apply
+    // A real link to the form (#apply); the click only presets two of its fields.
     <a
       className={className}
       href="#apply"

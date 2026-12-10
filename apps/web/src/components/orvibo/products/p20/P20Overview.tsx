@@ -1,9 +1,9 @@
+import type { ReactNode } from "react";
 import { MarketingVideo } from "@/components/orvibo/MarketingVideo";
 import { ProductReveal } from "@/components/orvibo/product/ProductReveal";
 import { TextImage } from "@/components/orvibo/product/TextImage";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import type { ReactNode } from "react";
 import { P20_WORDS } from "./pictureWords";
 
 const CN = "/guanwang_second/front/images/products/mixpad_p20";

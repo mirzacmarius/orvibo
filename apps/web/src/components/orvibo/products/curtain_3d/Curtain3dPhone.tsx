@@ -1,9 +1,9 @@
+import { cn } from "@v1/ui/utils";
+import type { ReactNode } from "react";
 import { OrviboWatchTrigger } from "@/components/orvibo/OrviboVideoProvider";
 import { PhonePicture } from "@/components/orvibo/product/PhonePicture";
 import { productPageHelpers } from "@/components/orvibo/product/productPageHelpers";
 import type { ProductViewProps } from "@/lib/orvibo/products/types";
-import { cn } from "@v1/ui/utils";
-import type { ReactNode } from "react";
 
 /** orvibo.com's phone pictures for this page (750 px wide) without their words, and each one's height in hundreds
  * of its pixels: the phone view's rem is a hundredth of the picture's width, so a word drawn at (x, y) px goes at
@@ -121,7 +121,7 @@ export function Curtain3dPhone({ locale, text }: ProductViewProps) {
           .split("\n")
           .map((part) => (
             <span key={part} className="block">
-              {part.replace(/(\p{L})-(\p{L})/gu, "$1‑$2")}
+              {part.replaceAll(/(\p{L})-(\p{L})/gu, "$1‑$2")}
             </span>
           ))}
       </h2>

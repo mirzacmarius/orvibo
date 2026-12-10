@@ -1,11 +1,11 @@
 "use client";
 
 import {
-  ArrowUp,
-  CaretRight,
-  PlayCircleIcon,
-  X,
+  ArrowUpIcon as ArrowUp,
+  CaretRightIcon as CaretRight,
   type IconProps,
+  PlayCircleIcon,
+  XIcon as X,
 } from "@phosphor-icons/react";
 
 export function OrviboCaretRight(props: IconProps) {
