@@ -51,23 +51,6 @@ export const DESKTOP_WORDS = {
     height: 550,
     labels: [
       {
-        k: "pic.customer_service_400_060",
-        x: 40.573,
-        y: 39.273,
-        align: "left",
-        size: 1.4115,
-        weight: 500,
-        color: "#2e2e2e",
-      },
-      {
-        k: "pic.mon_sun_9_00",
-        x: 40.729,
-        y: 45.364,
-        align: "left",
-        size: 0.9323,
-        color: "#b1b1b1",
-      },
-      {
         k: "pic.3_year_warranty",
         x: 71.458,
         y: 67.545,

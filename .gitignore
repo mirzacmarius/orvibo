@@ -46,12 +46,6 @@ yarn-error.log*
 # heavy's notes in its CI copies of the repository (.ci/factory.json)
 .heavy
 
-# react-email
-.react-email
-packages/email/public
-!packages/email/public/.gitkeep
-!packages/email/.react-email/.gitkeep
-
 # Storybook
 storybook-static
 tailwind.css
