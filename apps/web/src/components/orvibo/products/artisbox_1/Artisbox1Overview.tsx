@@ -248,7 +248,7 @@ export function Artisbox1Overview({ locale, text, common }: ProductViewProps) {
         {/* sec7: the drivers (an animated GIF) */}
         <section
           className={cn("h-[15.47rem] pt-[1.1rem]", PHOTO)}
-          style={bg(`${DIR}/sec7-3f0d70c8f4.gif`)}
+          style={bg(`${DIR}/sec7-3f0d70c8f4.webp`)}
         >
           <ProductReveal className="text-center text-white">
             <h2 className={TITLE}>{t("sec7.title")}</h2>

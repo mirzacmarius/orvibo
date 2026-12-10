@@ -216,7 +216,7 @@ export function Artisbox1Phone({ locale, text, common }: ProductViewProps) {
             role="img"
             aria-label={ts("alt.drivers")}
             className={cn("-mt-[0.6rem] aspect-[1920/1582] w-full", PHOTO)}
-            style={bg(`${DIR}/sec7-3f0d70c8f4.gif`)}
+            style={bg(`${DIR}/sec7-3f0d70c8f4.webp`)}
           />
         </section>
         {/* sec8: sound; the words on the film's own near-black */}

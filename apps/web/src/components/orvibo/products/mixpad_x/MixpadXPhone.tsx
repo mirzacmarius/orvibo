@@ -259,7 +259,7 @@ export function MixpadXPhone({ locale, text, common }: ProductViewProps) {
             <div
               className="bg-center bg-no-repeat bg-cover absolute left-0 bottom-0 w-full h-[10.08rem]"
               style={bg(
-                "/guanwang_second/front/mobile/images/new/product/mixpad_x/sec8-118dfe2cd8.gif",
+                "/guanwang_second/front/mobile/images/new/product/mixpad_x/sec8-118dfe2cd8.webp",
               )}
             />
           </div>
@@ -353,7 +353,7 @@ export function MixpadXPhone({ locale, text, common }: ProductViewProps) {
                       <div
                         className="size-full bg-center bg-no-repeat bg-cover"
                         style={bg(
-                          "/guanwang_second/front/mobile/images/new/product/mixpad_x/sec12_1-301a3d37ac.gif",
+                          "/guanwang_second/front/mobile/images/new/product/mixpad_x/sec12_1-301a3d37ac.webp",
                         )}
                       />
                     </div>
