@@ -9,7 +9,7 @@
     "lint": "biome lint",
     "format": "biome format --write .",
     "start": "next start",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "bun check",
     "orvibo:upload-r2": "bun scripts/orvibo-upload-r2.ts",
     "orvibo:upload-r2:dry": "bun scripts/orvibo-upload-r2.ts --dry-run",
     "orvibo:r2-preflight": "bun scripts/orvibo-r2-preflight.ts",
