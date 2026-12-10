@@ -46,14 +46,14 @@ export function P20Phone({ locale, text, common }: ProductViewProps) {
       <div id="overview-phone" className="bg-black overflow-hidden">
         {/* banner: the title above, the bedroom photo on the lock's side */}
         <section className="px-[0.4rem] pt-[0.8rem] pb-[0.4rem] text-center">
-          <h1>
+          <h2>
             <span className={`block text-[0.32rem] leading-[1.4] ${gold}`}>
               {t("p20_banner.title_text")}
             </span>
             <span className={`block text-[0.56rem] leading-[1.3] ${gold}`}>
               {t("p20_banner.title_text2")}
             </span>
-          </h1>
+          </h2>
           <p className="mt-[0.2rem] text-[0.22rem] leading-[1.6] text-[#ffebd2]">
             {t("p20_banner.banner_desc")} · {t("p20_banner.banner_desc2")} ·{" "}
             {t("p20_banner.banner_desc3")}

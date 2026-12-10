@@ -211,9 +211,9 @@ export function V180Overview({ locale, text, common }: ProductViewProps) {
               <p className="text-[0.3rem] leading-[0.4rem] font-medium text-[#f7ede4]">
                 {t("s1.name")}
               </p>
-              <h1 className="mt-[0.22rem] text-[0.7rem] leading-[0.86rem] font-semibold text-[#f6ece4]">
+              <h2 className="mt-[0.22rem] text-[0.7rem] leading-[0.86rem] font-semibold text-[#f6ece4]">
                 {t("s1.title")}
-              </h1>
+              </h2>
               <p className="mt-[0.3rem] text-[0.3rem] leading-[0.42rem] text-[#f7ede4]">
                 {t("s1.uses")}
               </p>

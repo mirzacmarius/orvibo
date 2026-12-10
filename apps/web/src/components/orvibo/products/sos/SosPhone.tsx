@@ -17,9 +17,9 @@ export function SosPhone({ locale, text, common }: ProductViewProps) {
               "/guanwang_second/front/mobile/images/details/se20/bg_01-8ad608c8d3.webp",
             )}
           >
-            <h1 className="mb-[0.33rem] font-medium text-[0.384rem] text-[#333333]">
+            <h2 className="mb-[0.33rem] font-medium text-[0.384rem] text-[#333333]">
               {t("se20_sec_1.tit")}
-            </h1>
+            </h2>
             <p className="mb-[4.2rem] px-[6%] text-[#888888] text-[0.192rem]">
               {t("m.hero")}
             </p>

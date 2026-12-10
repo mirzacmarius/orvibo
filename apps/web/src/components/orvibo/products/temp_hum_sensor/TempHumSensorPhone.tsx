@@ -17,9 +17,9 @@ export function TempHumSensorPhone({ locale, text, common }: ProductViewProps) {
               "/guanwang_second/front/mobile/images/details/st20/bg_01-23a89181a4.webp",
             )}
           >
-            <h1 className="px-[5%] mb-[0.12rem] font-medium text-[0.384rem] leading-[1.2] text-[#333333] text-balance">
+            <h2 className="px-[5%] mb-[0.12rem] font-medium text-[0.384rem] leading-[1.2] text-[#333333] text-balance">
               {t("temp_sec_1.tit")}
-            </h1>
+            </h2>
             <p className="mx-auto px-[0.4rem] text-[0.19rem] leading-[1.45] text-[#888888] text-balance">
               {t("temp_sec_1.fp_content")}
               <br />

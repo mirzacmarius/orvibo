@@ -1,7 +1,6 @@
 "use client";
 
 import type { ProductTab } from "@/lib/orvibo/products/types";
-import { Tabs, TabsList, TabsTrigger } from "@v1/ui/tabs";
 import { cn } from "@v1/ui/utils";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -29,9 +28,9 @@ interface ProductDetailNavProps {
   crumbs?: { label: string; products: string; productsHref: string };
 }
 
-/** Tab look of the product menu: grey, white when active (global.orvibo.com's dark bar). */
+/** Tab look of the product menu (links, not ARIA tabs: there are no tab panels): grey, white when active (global.orvibo.com's dark bar). */
 const TAB_CLASS =
-  "h-auto rounded-none bg-transparent p-0 font-ov text-[13.5px] font-medium leading-[50px] text-ov-on-2 shadow-none transition-colors hover:text-white data-[state=active]:bg-transparent data-[state=active]:text-white data-[state=active]:shadow-none max-[767px]:leading-[1.4]";
+  "inline-flex items-center justify-center whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 h-auto rounded-none bg-transparent p-0 font-ov text-[13.5px] font-medium leading-[50px] text-ov-on-2 shadow-none transition-colors hover:text-white data-[state=active]:bg-transparent data-[state=active]:text-white data-[state=active]:shadow-none max-[767px]:leading-[1.4]";
 
 export function ProductDetailNav({
   title,
@@ -132,64 +131,67 @@ export function ProductDetailNav({
               </span>
             </>
           ) : null}
-          <span
+          {/* The page's one h1: the product name (the bodies use h2). */}
+          <h1
             aria-current="page"
             className="min-w-0 overflow-hidden text-ellipsis font-medium text-white"
           >
             {title}
-          </span>
+          </h1>
         </nav>
-        <Tabs value={activeValue} className="flex shrink-0">
-          <TabsList className="flex h-auto justify-end gap-[28px] overflow-x-auto rounded-none bg-transparent p-0 text-ov-on-2 max-lg:gap-[22px] max-[767px]:w-full max-[767px]:justify-start">
+        {/* Plain links (sections of this page and its other tabs), styled like tabs. */}
+        <nav aria-label={title} className="flex shrink-0 max-[767px]:w-full">
+          <ul className="flex h-auto items-center justify-end gap-[28px] overflow-x-auto text-ov-on-2 max-lg:gap-[22px] max-[767px]:w-full max-[767px]:justify-start">
             {tabs.map((tab) => {
+              const value = tab.segment ?? tab.sectionId ?? tab.id;
+              const active = value === activeValue;
+              const linkProps = {
+                "aria-current": active ? ("page" as const) : undefined,
+                className: TAB_CLASS,
+                "data-state": active ? "active" : "inactive",
+              };
               if (tab.segment) {
-                const href = `${base}/product/${slug}/${tab.segment}`;
                 return (
-                  <TabsTrigger
-                    asChild
-                    key={tab.id}
-                    value={tab.segment}
-                    className={TAB_CLASS}
-                  >
-                    <Link href={href}>{tab.label}</Link>
-                  </TabsTrigger>
+                  <li key={tab.id}>
+                    <Link
+                      {...linkProps}
+                      href={`${base}/product/${slug}/${tab.segment}`}
+                    >
+                      {tab.label}
+                    </Link>
+                  </li>
                 );
               }
 
               if (tab.sectionId) {
+                const sectionId = tab.sectionId;
                 return (
-                  <TabsTrigger
-                    asChild
-                    key={tab.id}
-                    value={tab.sectionId}
-                    className={TAB_CLASS}
-                  >
+                  <li key={tab.id}>
                     <a
-                      href={`#${tab.sectionId}`}
+                      {...linkProps}
+                      aria-current={active ? "location" : undefined}
+                      href={`#${sectionId}`}
                       onClick={(event) => {
                         event.preventDefault();
-                        scrollToSection(tab.sectionId!);
+                        scrollToSection(sectionId);
                       }}
                     >
                       {tab.label}
                     </a>
-                  </TabsTrigger>
+                  </li>
                 );
               }
 
               return (
-                <TabsTrigger
-                  asChild
-                  key={tab.id}
-                  value={tab.id}
-                  className={TAB_CLASS}
-                >
-                  <Link href={`${base}/product/${slug}`}>{tab.label}</Link>
-                </TabsTrigger>
+                <li key={tab.id}>
+                  <Link {...linkProps} href={`${base}/product/${slug}`}>
+                    {tab.label}
+                  </Link>
+                </li>
               );
             })}
-          </TabsList>
-        </Tabs>
+          </ul>
+        </nav>
       </div>
     </div>
   );

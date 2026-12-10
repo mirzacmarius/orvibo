@@ -21,9 +21,9 @@ export function DoorsensorPhone({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/mobile/images/details/door/images/bg_01-741a079307.webp",
           )}
         >
-          <h1 className="mb-[0.5rem] pt-[0.8rem] pl-[0.2rem] font-medium text-[0.384rem]">
+          <h2 className="mb-[0.5rem] pt-[0.8rem] pl-[0.2rem] font-medium text-[0.384rem]">
             {t("ds_page.dt_item2")}
-          </h1>
+          </h2>
         </section>
         {/* door_sec2 */}
         <section className="block w-full">

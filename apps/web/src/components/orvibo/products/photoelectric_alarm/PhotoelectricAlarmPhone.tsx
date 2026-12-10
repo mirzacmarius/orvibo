@@ -55,9 +55,9 @@ export function PhotoelectricAlarmPhone({
             "/guanwang_second/front/images/products/sf20/bg_01-ffd5645af7.webp",
           )}
         >
-          <h1 className="text-balance text-[0.44rem] leading-[1.3] font-medium">
+          <h2 className="text-balance text-[0.44rem] leading-[1.3] font-medium">
             {t("sec1.title")}
-          </h1>
+          </h2>
         </section>
         {/* the fire: words on a band of the smoke's colour, then the photo */}
         <section className="bg-[#5f5d4b] pt-[0.8rem] text-center text-white">

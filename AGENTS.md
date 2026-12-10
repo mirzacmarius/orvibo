@@ -82,8 +82,9 @@ under `apps/web/.next/types` after you delete a route, remove `apps/web/.next`
   file any property the markup toggles with utilities. New top-level blocks set
   their own `font-size` (the root size is 75–133px, so an inherited line box is
   over 100px tall).
-- **Media paths** go through `assetUrl()` in `src/lib/orvibo/assetUrl.ts` so they can
-  be served from R2. Upload new media with `bun run orvibo:upload-r2` (needs the R2
+- **Media paths** go through `assetUrl()` in `src/lib/orvibo/assetUrl.ts`: films get
+  the R2 origin, pictures stay on the site's own domain (committed in `public/`, so
+  they need no upload). Upload new films with `bun run orvibo:upload-r2` (needs the R2
   credentials described in `apps/web/.env.example`). Media of the new look live in
   `public/site/` (films `v/`, photographs `s/` with 800 and 1200 px copies in
   `s/r/`, product pictures `p/`); Vercel serves them and `assetUrl()` leaves

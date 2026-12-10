@@ -18,9 +18,9 @@ export function MiniHostPhone({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/mobile/images/details/zigbee/images/bg_01-dddd0feb3c.webp",
           )}
         >
-          <h1 className="px-[5%] mb-[0.3rem] pt-[0.8rem] pl-[0.2rem] font-medium text-[0.384rem] text-balance">
+          <h2 className="px-[5%] mb-[0.3rem] pt-[0.8rem] pl-[0.2rem] font-medium text-[0.384rem] text-balance">
             {t("pdbuy_center.pdbc_buyLeft")}
-          </h1>
+          </h2>
           <p className="px-[5%] text-[#888888] text-center text-[0.224rem] text-balance">
             {t("m.hero")}
           </p>

@@ -157,14 +157,14 @@ export function MixpadSPhone({ locale, text, common }: ProductViewProps) {
       <div id="overview-phone" className="overflow-hidden bg-white">
         {/* sec1: the name and the four features, then the panel */}
         <section className="bg-black px-[0.4rem] pt-[0.8rem] text-white">
-          <h1 className="text-center">
+          <h2 className="text-center">
             <span className="block text-[0.28rem] leading-[1.5] text-white/80">
               {t("sec1.subtitle")}
             </span>
             <span className="mt-[0.1rem] block text-balance text-[0.5rem] leading-[1.3] font-bold">
               {flat("sec1.title")}
             </span>
-          </h1>
+          </h2>
           <ul className="mx-auto mt-[0.4rem] w-fit space-y-[0.12rem] text-[0.26rem] leading-[1.5] text-white/85">
             {[1, 2, 3, 4].map((n) => (
               <li key={n} className="flex items-center gap-[0.16rem]">

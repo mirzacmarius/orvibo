@@ -74,7 +74,7 @@ export function GlobalProductView({
                 {site.families[family].name}
               </p>
             ) : null}
-            <h1 className="ov-h1 text-balance">{name}</h1>
+            <h2 className="ov-h1 text-balance">{name}</h2>
             <p className="ov-lead mx-auto mt-[16px] max-w-[50ch] text-ov-muted">
               {text.lead}
             </p>

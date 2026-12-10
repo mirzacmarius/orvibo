@@ -1,7 +1,10 @@
 import { SOLUTION_SLUGS } from "@/app/[locale]/dictionaries/routes";
 import { getCompanyCopy } from "@/lib/orvibo/company/copy";
 import { LOCALES } from "@/lib/orvibo/i18n";
-import { listProductSlugs } from "@/lib/orvibo/products/registry";
+import {
+  getProductDefinition,
+  listProductSlugs,
+} from "@/lib/orvibo/products/registry";
 import { SITE_URL, localeAlternateUrls } from "@/lib/orvibo/site";
 import type { MetadataRoute } from "next";
 
@@ -17,7 +20,18 @@ const COMPANY_PATHS = [
   "/privacy",
   "/solutions",
   ...SOLUTION_SLUGS.map((slug) => `/solutions/${slug}`),
+  "/store",
 ];
+
+/** Each product page, then its extra tabs (`/spec`, …) right after it. */
+function productPaths(): string[] {
+  return listProductSlugs().flatMap((slug) => [
+    `/product/${slug}`,
+    ...Object.keys(getProductDefinition(slug)?.segmentViews ?? {}).map(
+      (segment) => `/product/${slug}/${segment}`,
+    ),
+  ]);
+}
 
 /**
  * Lists only pages with real content, once per locale with `hreflang`
@@ -25,12 +39,7 @@ const COMPANY_PATHS = [
  * out of the sitemap until they are built.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = [
-    "",
-    "/product",
-    ...listProductSlugs().map((slug) => `/product/${slug}`),
-    ...COMPANY_PATHS,
-  ];
+  const paths = ["", "/product", ...productPaths(), ...COMPANY_PATHS];
   return paths.flatMap((path) =>
     LOCALES.map((locale) => ({
       url: `${SITE_URL}/${locale}${path}`,

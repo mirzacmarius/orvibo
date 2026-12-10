@@ -46,7 +46,7 @@ export function MotorDb28Overview({ locale, text, common }: ProductViewProps) {
                   </div>
                   <Image
                     src={img(
-                      "/guanwang_second/front/images/new/products/db28/product-888e543722.png",
+                      "/guanwang_second/front/images/new/products/db28/product-888e543722.webp",
                     )}
                     alt=""
                     width={800}

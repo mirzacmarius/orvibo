@@ -1,6 +1,6 @@
 /** Canonical dictionary keys for inner marketing routes. */
 
-export const PAGE_KEYS = ["product", "store"] as const;
+export const PAGE_KEYS = ["product"] as const;
 
 export type PageKey = (typeof PAGE_KEYS)[number];
 

@@ -21,9 +21,9 @@ export function BodysensorPhone({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/mobile/images/details/sensor/images/bg_01-56e939781f.webp",
           )}
         >
-          <h1 className="mb-[0.2rem] pt-[0.7rem] font-medium text-[0.384rem]">
+          <h2 className="mb-[0.2rem] pt-[0.7rem] font-medium text-[0.384rem]">
             {t("pdbuy_center.pdbc_buyLeft")}
-          </h1>
+          </h2>
           <p className="px-[0.6rem] text-center text-[#888888] text-[0.224rem] text-balance">
             {t("m.hero")}
           </p>

@@ -98,12 +98,12 @@ export function Q3Phone({ locale, text }: ProductViewProps) {
         {/* hero: the name and its badge, the two lines */}
         <PhonePicture {...pic("p01")}>
           <div className="absolute top-[1.9rem] inset-x-[0.4rem] text-center text-[#3f2d18]">
-            <h1 className="text-[0.3rem] leading-[0.46rem] font-medium">
+            <h2 className="text-[0.3rem] leading-[0.46rem] font-medium">
               {t("m.hero.name")}
               <span className="ml-[0.1rem] inline-block rounded-[0.06rem] bg-[#7d6c55] px-[0.06rem] align-[0.03rem] text-[0.2rem] leading-[0.3rem] text-[#efe6d8]">
                 Q3
               </span>
-            </h1>
+            </h2>
             <p className="mt-[0.3rem] text-[0.62rem] leading-[0.9rem] font-semibold">
               {heading("m.hero.title")}
             </p>

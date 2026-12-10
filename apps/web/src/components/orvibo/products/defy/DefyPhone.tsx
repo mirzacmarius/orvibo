@@ -58,7 +58,7 @@ export function DefyPhone({ locale, text, common }: ProductViewProps) {
       <div id="overview-phone" className="bg-white">
         {/* hero: the name and its tag, the line under it, then the stack of switches */}
         <div className="min-h-[3.95rem] px-[0.4rem] pt-[1.4rem] pb-[0.3rem] text-center">
-          <h1 className="flex flex-wrap items-center justify-center gap-x-[0.18rem] gap-y-[0.06rem]">
+          <h2 className="flex flex-wrap items-center justify-center gap-x-[0.18rem] gap-y-[0.06rem]">
             <span
               className={cn(
                 "text-[0.46rem] leading-[0.66rem] font-semibold",
@@ -70,7 +70,7 @@ export function DefyPhone({ locale, text, common }: ProductViewProps) {
             <span className="rounded-[0.04rem] border-[0.015rem] border-[#e8b988] px-[0.07rem] text-[0.17rem] leading-[0.26rem] font-normal text-[#e8b988]">
               {t("sec1.tag")}
             </span>
-          </h1>
+          </h2>
           <p className="mt-[0.21rem] text-[0.38rem] leading-[0.52rem] font-normal tracking-[0.04em] text-balance text-black">
             {t("sec1.desc")}
           </p>

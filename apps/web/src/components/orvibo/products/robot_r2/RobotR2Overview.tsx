@@ -85,9 +85,9 @@ export function RobotR2Overview({ locale, text, common }: ProductViewProps) {
           )}
         >
           <div className="absolute top-[1.91rem] left-[2.51rem] text-black">
-            <h1 className="text-[0.63rem] font-extrabold">
+            <h2 className="text-[0.63rem] font-extrabold">
               {t("r2_banner.banner_title")}
-            </h1>
+            </h2>
             <p className="mt-[0.22rem] flex items-start gap-x-[0.1rem]">
               <span className="text-[0.36rem] font-medium text-[#070707]">
                 {t("r2_banner.desc_text")}

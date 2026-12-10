@@ -57,9 +57,9 @@ export function ChuanglianOverview({ locale, text, common }: ProductViewProps) {
           "/guanwang_second/front/images/new/products/chuanglian/bg1-c37e179b4b.webp",
         )}
       >
-        <h1 className="pt-[250px] text-[#2f2f2f] text-[36px] font-normal">
+        <h2 className="pt-[250px] text-[#2f2f2f] text-[36px] font-normal">
           {t("sec1.sec1")}
-        </h1>
+        </h2>
         <h2 className="text-[#2f2f2f] text-[30px] font-normal">
           {t("sec1.sec12")}
         </h2>

@@ -151,9 +151,9 @@ export function Curtain3dPhone({ locale, text }: ProductViewProps) {
             <p className="text-[0.28rem] leading-[0.5rem] font-normal tracking-[0.06em] text-[#2a1e24]">
               {t("curtain_banner.banner_desc")}
             </p>
-            <h1 className="mx-auto mt-[0.12rem] w-fit bg-[image:linear-gradient(90deg,#3d2b25,#6b4c32,#9a7440)] bg-clip-text text-[0.46rem] leading-[0.66rem] font-semibold text-balance text-transparent">
+            <h2 className="mx-auto mt-[0.12rem] w-fit bg-[image:linear-gradient(90deg,#3d2b25,#6b4c32,#9a7440)] bg-clip-text text-[0.46rem] leading-[0.66rem] font-semibold text-balance text-transparent">
               {t("curtain_banner.banner_title")}
-            </h1>
+            </h2>
           </div>
           <p className="absolute top-[4.58rem] right-[1.15rem] rounded-[0.3rem] rounded-br-[0.06rem] bg-white/55 px-[0.26rem] text-[0.26rem] leading-[0.6rem] font-normal text-[#915e20] backdrop-blur-[0.06rem]">
             {t("m.reply")}

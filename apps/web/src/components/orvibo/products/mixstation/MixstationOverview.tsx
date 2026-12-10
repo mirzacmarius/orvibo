@@ -237,9 +237,9 @@ export function MixstationOverview({ locale, text, common }: ProductViewProps) {
               <p className="mt-[0.43rem] text-[0.36rem] leading-[0.5rem] font-normal text-[#c3c3c3]">
                 {t("hero.brand")}
               </p>
-              <h1 className="mt-[0.26rem] text-[0.56rem] leading-[0.72rem] font-bold text-white">
+              <h2 className="mt-[0.26rem] text-[0.56rem] leading-[0.72rem] font-bold text-white">
                 {t("hero.title")}
-              </h1>
+              </h2>
               <p className="mt-[0.1rem] text-[0.38rem] leading-[0.56rem] font-semibold text-white">
                 {t("hero.subtitle")}
               </p>

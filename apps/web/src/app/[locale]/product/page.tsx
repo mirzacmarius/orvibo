@@ -80,7 +80,9 @@ export default async function ProductListPage({
     <SiteShell base={base}>
       <div className="ov-page">
         <PageHero
-          actions={<ButtonLink href={routes.contact}>{page.cta}</ButtonLink>}
+          actions={
+            <ButtonLink href={`${routes.store}#lista`}>{page.cta}</ButtonLink>
+          }
           align="center"
           crumbs={[
             { label: page.breadcrumbHome, href: routes.home },
@@ -136,7 +138,7 @@ export default async function ProductListPage({
               )}
               <ProductGrid
                 detailsLabel={page.details}
-                inquiryHref={routes.contact}
+                inquiryHref={routes.quote}
                 inquiryLabel={copy.productPage.inquiry}
                 products={family.products}
               />

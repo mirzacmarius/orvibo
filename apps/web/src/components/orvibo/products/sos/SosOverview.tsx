@@ -37,9 +37,9 @@ export function SosOverview({ locale, text, common }: ProductViewProps) {
           )}
         >
           <div className="mx-auto w-[1010px] pt-[328px]">
-            <h1 className="mb-[30px] text-[44px] text-[#333333]">
+            <h2 className="mb-[30px] text-[44px] text-[#333333]">
               {t("se20_sec_1.tit")}
-            </h1>
+            </h2>
             <p className="w-[555px] text-[18px] text-[#888888]">
               {t("se20_sec_1.cont")}
             </p>

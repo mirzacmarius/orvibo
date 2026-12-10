@@ -5,9 +5,17 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { DocumentLang } from "@/components/orvibo/layout/DocumentLang";
 import { OrviboVideoProvider } from "@/components/orvibo/OrviboVideoProvider";
-import { LOCALE_LANG } from "@/lib/orvibo/i18n";
+import { LOCALES, LOCALE_LANG } from "@/lib/orvibo/i18n";
 import { setRequestLocale } from "@/lib/orvibo/requestLocale";
 import { getDictionary, isLocale } from "./dictionaries";
+
+/**
+ * Both locales are known at build time, so every page under them is
+ * prerendered (served from the CDN) unless it opts out.
+ */
+export function generateStaticParams() {
+  return LOCALES.map((locale) => ({ locale }));
+}
 
 export async function generateMetadata({
   params,

@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Unde cumperi produse ORVIBO pentru casa inteligentă în România",
+    "description": "Alcătuiește lista de produse ORVIBO pentru casa inteligentă și trimite‑o pe e‑mail sau WhatsApp pentru o ofertă, sau cumpără prin programul de parteneri ORVIBO, ca dezvoltator ori ca hotel."
+  },
+  "hero": {
+    "eyebrow": "Unde cumperi",
+    "title": "Cumpără ORVIBO în România",
+    "lead": "orvibo.ro nu are încă un coș de cumpărături. Alcătuiește lista de produse pe această pagină și trimite‑o: ORVIBO îți răspunde cu o ofertă pentru lista ta.",
+    "cta": "Alcătuiește lista",
+    "whatsapp": "Întreabă pe WhatsApp"
+  },
+  "steps": {
+    "eyebrow": "Cum funcționează",
+    "title": "De la o listă la o casă inteligentă care funcționează",
+    "items": [
+      {
+        "title": "Alege produsele",
+        "text": "Adaugă ce îți trebuie din familiile de mai jos, cu numărul de bucăți."
+      },
+      {
+        "title": "Trimite lista",
+        "text": "Pe e‑mail sau pe WhatsApp, cu numele tău și cum te putem contacta."
+      },
+      {
+        "title": "Primești oferta",
+        "text": "Prețuri și disponibilitate pentru lista ta, ca răspuns la mesaj."
+      },
+      {
+        "title": "Instalare și configurare",
+        "text": "Un partener ORVIBO poate monta sistemul, sau îl configurezi singur în aplicația ORVIBO Home."
+      }
+    ]
+  },
+  "builder": {
+    "eyebrow": "Lista ta",
+    "title": "Alcătuiește lista de produse",
+    "lead": "Alege o familie, apoi adaugă produsele și cantitățile. Lista intră în mesajul tău.",
+    "families": "Familii de produse",
+    "add": "Adaugă",
+    "addLabel": "Adaugă {name} în listă",
+    "decrease": "O bucată mai puțin: {name}",
+    "increase": "O bucată în plus: {name}",
+    "quantity": "Bucăți de {name}",
+    "details": "Detalii",
+    "detailsLabel": "Detalii despre {name} (se deschide într‑o filă nouă)",
+    "listTitle": "Lista ta",
+    "empty": "Lista e goală. Adaugă produse mai sus sau descrie pur și simplu proiectul în mesaj.",
+    "products": "Produse",
+    "pieces": "Bucăți",
+    "remove": "Scoate {name}",
+    "clear": "Golește lista",
+    "toForm": "Trimite lista",
+    "attachment": "Lista de produse",
+    "line": "{qty} × {name}",
+    "formTitle": "Trimite lista",
+    "remarksPlaceholder": "Unde e proiectul, când ai nevoie, întrebări"
+  },
+  "ways": {
+    "eyebrow": "Alte căi de cumpărare",
+    "title": "Pentru instalatori, dezvoltatori și hoteluri",
+    "items": [
+      {
+        "title": "Instalatori și integratori",
+        "text": "Montezi sisteme smart home pentru clienți? Intră în programul de parteneri ORVIBO: clienți potențiali, instruire și sprijin de marketing pentru afacerea ta.",
+        "more": "Devino partener",
+        "href": "/partners/"
+      },
+      {
+        "title": "Dezvoltatori imobiliari",
+        "text": "Apartamente inteligente la scara proiectului: un pachet pentru fiecare tip de apartament și o primă listă de dispozitive pentru tot proiectul.",
+        "more": "Soluții pentru dezvoltatori",
+        "href": "/solutions/developers/"
+      },
+      {
+        "title": "Hoteluri și apartamente în regim hotelier",
+        "text": "Lumini, draperii și aer condiționat pe un panou lângă pat și unul lângă ușă.",
+        "more": "Soluții pentru hoteluri",
+        "href": "/solutions/hospitality/"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Întrebări",
+    "title": "Cum cumperi ORVIBO",
+    "items": [
+      {
+        "q": "Pot comanda online pe orvibo.ro?",
+        "a": "Încă nu. Deocamdată o comandă începe cu o ofertă: trimite lista de produse de pe această pagină, iar ORVIBO îți răspunde cu prețuri și disponibilitate."
+      },
+      {
+        "q": "Cine instalează sistemul?",
+        "a": "Un partener ORVIBO îl poate monta și configura, sau îl poți configura singur în aplicația ORVIBO Home. Produsele legate la rețeaua electrică, cum ar fi panourile, întrerupătoarele, încuietorile și motoarele de draperii, trebuie montate de un electrician autorizat."
+      },
+      {
+        "q": "Ce se întâmplă cu datele mele?",
+        "a": "orvibo.ro nu păstrează nici lista, nici ce scrii. Butonul Trimite deschide un mesaj în aplicația ta de e‑mail sau o conversație pe WhatsApp, cu totul scris deja, iar nimic nu pleacă până nu îl trimiți tu."
+      },
+      {
+        "q": "Nu știi exact ce îți trebuie?",
+        "a": "Descrie locuința sau proiectul în mesaj, de pildă camerele, ce vrei să controlezi și bugetul, și cere o recomandare."
+      }
+    ]
+  }
+}

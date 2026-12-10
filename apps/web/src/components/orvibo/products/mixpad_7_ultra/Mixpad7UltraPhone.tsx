@@ -129,9 +129,9 @@ export function Mixpad7UltraPhone({ locale, text, common }: ProductViewProps) {
       <div id="overview-phone" className="bg-black">
         {/* hero: the three panels round the logo, and the two lines under it */}
         <PhonePicture {...pic("p01")}>
-          <h1 className="absolute top-[6.8rem] inset-x-0 text-center text-[0.3rem] leading-[0.4rem] font-normal text-[#dbdbdb]">
+          <h2 className="absolute top-[6.8rem] inset-x-0 text-center text-[0.3rem] leading-[0.4rem] font-normal text-[#dbdbdb]">
             {t("sec1.title")}
-          </h1>
+          </h2>
           <p
             className={cn(
               "absolute top-[7.42rem] inset-x-[0.5rem] text-center text-[0.36rem] leading-[0.48rem] font-medium text-balance bg-[image:linear-gradient(90deg,#d6cdbb_0%,#c9c0a7_50%,#b5a888_100%)]",

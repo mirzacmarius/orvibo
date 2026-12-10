@@ -126,9 +126,9 @@ export function MotorDb28Phone({ locale, text }: ProductViewProps) {
         {/* hero: the name and its line */}
         <PhonePicture {...pic("p01")}>
           <div className="absolute top-[1.36rem] inset-x-[0.4rem] text-center">
-            <h1 className="text-[0.5rem] leading-[0.66rem] font-semibold text-white">
+            <h2 className="text-[0.5rem] leading-[0.66rem] font-semibold text-white">
               {lines("db28_banner.banner_title")}
-            </h1>
+            </h2>
             <p className="mt-[0.14rem] text-[0.3rem] leading-[0.44rem] font-normal text-[#d7cec7]">
               {ts("db28_banner.banner_desc").replace("\n", " ")}
             </p>

@@ -230,9 +230,9 @@ export function V180Phone({ locale, text }: ProductViewProps) {
             {t("s1.name")}
           </p>
           <div className="absolute inset-x-[0.45rem] top-[2.47rem] flex h-[2.8rem] items-center justify-center text-center">
-            <h1 className="text-[0.56rem] leading-[0.84rem] font-medium tracking-[0.04em] text-balance text-[#f4ebe2]">
+            <h2 className="text-[0.56rem] leading-[0.84rem] font-medium tracking-[0.04em] text-balance text-[#f4ebe2]">
               {lines("s1.title")}
-            </h1>
+            </h2>
           </div>
           <p className="absolute inset-x-[0.45rem] top-[5.48rem] flex flex-wrap justify-center gap-x-[0.24rem] text-[0.24rem] leading-[0.34rem] font-normal text-[#f6eae1]">
             {ts("s1.uses")

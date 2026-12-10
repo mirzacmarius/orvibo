@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Where to buy ORVIBO smart home products in Romania",
+    "description": "Build a list of ORVIBO smart home products and send it by email or WhatsApp for a quote, or buy through the ORVIBO partner programme, as a developer or as a hotel."
+  },
+  "hero": {
+    "eyebrow": "Where to buy",
+    "title": "Buy ORVIBO in Romania",
+    "lead": "orvibo.ro has no shopping cart yet. Put together your product list on this page and send it: ORVIBO answers with a quote for your list.",
+    "cta": "Build your list",
+    "whatsapp": "Ask on WhatsApp"
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "From a list to a working smart home",
+    "items": [
+      {
+        "title": "Choose the products",
+        "text": "Add what you need from the families below, with the number of pieces."
+      },
+      {
+        "title": "Send the list",
+        "text": "By email or WhatsApp, with your name and how to reach you."
+      },
+      {
+        "title": "Get a quote",
+        "text": "Prices and availability for your list, in reply to your message."
+      },
+      {
+        "title": "Install and set up",
+        "text": "An ORVIBO partner can fit the system, or you set it up yourself in the ORVIBO Home app."
+      }
+    ]
+  },
+  "builder": {
+    "eyebrow": "Your list",
+    "title": "Build your product list",
+    "lead": "Pick a family, then add products and quantities. The list goes into your message.",
+    "families": "Product families",
+    "add": "Add",
+    "addLabel": "Add {name} to the list",
+    "decrease": "One fewer: {name}",
+    "increase": "One more: {name}",
+    "quantity": "Pieces of {name}",
+    "details": "Details",
+    "detailsLabel": "Details of {name} (opens in a new tab)",
+    "listTitle": "Your list",
+    "empty": "Your list is empty. Add products above, or just describe your project in the message.",
+    "products": "Products",
+    "pieces": "Pieces",
+    "remove": "Remove {name}",
+    "clear": "Clear the list",
+    "toForm": "Send the list",
+    "attachment": "Product list",
+    "line": "{qty} × {name}",
+    "formTitle": "Send your list",
+    "remarksPlaceholder": "Where is the project, when do you need it, any questions"
+  },
+  "ways": {
+    "eyebrow": "Other ways to buy",
+    "title": "For installers, developers and hotels",
+    "items": [
+      {
+        "title": "Installers and integrators",
+        "text": "Fit smart homes for your clients? Join the ORVIBO partner programme: leads, training and marketing support for your business.",
+        "more": "Become a partner",
+        "href": "/partners/"
+      },
+      {
+        "title": "Property developers",
+        "text": "Smart apartments at project scale: a package for each unit type and a first device list for the whole project.",
+        "more": "Solutions for developers",
+        "href": "/solutions/developers/"
+      },
+      {
+        "title": "Hotels and serviced apartments",
+        "text": "Lights, curtains and air conditioning on one panel by the bed and one by the door.",
+        "more": "Solutions for hotels",
+        "href": "/solutions/hospitality/"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Buying ORVIBO",
+    "items": [
+      {
+        "q": "Can I order online on orvibo.ro?",
+        "a": "Not yet. For now an order starts with a quote: send your product list from this page and ORVIBO answers with prices and availability."
+      },
+      {
+        "q": "Who installs the system?",
+        "a": "An ORVIBO partner can install and set it up, or you can set it up yourself in the ORVIBO Home app. Products wired to the mains, such as panels, switches, locks and curtain motors, should be fitted by a qualified electrician."
+      },
+      {
+        "q": "What happens to my details?",
+        "a": "orvibo.ro does not store your list or what you type. Send opens a message in your email app, or a WhatsApp chat, with everything written out, and nothing leaves until you send it yourself."
+      },
+      {
+        "q": "Not sure what you need?",
+        "a": "Describe the home or the project in the message, such as the rooms, what you want to control and the budget, and ask for a suggestion."
+      }
+    ]
+  }
+}

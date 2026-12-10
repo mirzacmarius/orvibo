@@ -253,9 +253,9 @@ export function S350lOverview({ locale, text, common }: ProductViewProps) {
                 {t("s1.edition")}
               </span>
             </p>
-            <h1 className="absolute top-[2.62rem] left-[6.43rem] w-[9rem] -translate-x-1/2 text-center text-[0.72rem] leading-[0.86rem] font-semibold text-white">
+            <h2 className="absolute top-[2.62rem] left-[6.43rem] w-[9rem] -translate-x-1/2 text-center text-[0.72rem] leading-[0.86rem] font-semibold text-white">
               {t("s1.title")}
-            </h1>
+            </h2>
             <p
               className={cn(
                 "absolute top-[4.72rem] left-[6.43rem] whitespace-nowrap text-[0.24rem] leading-[0.32rem] text-[#b6b6b5]",

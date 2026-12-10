@@ -46,9 +46,9 @@ export function DoorsensorOverview({
           className="h-[950px] bg-center bg-no-repeat text-center"
           style={bg("/html/images/products/suite/door_bg1.webp")}
         >
-          <h1 className="pt-[368px] text-[44px] text-white">
+          <h2 className="pt-[368px] text-[44px] text-white">
             {t("ds_page.ds_page")}
-          </h1>
+          </h2>
         </section>
         {/* ds_page ds_second: the scenes rise into place, then their captions fade in */}
         <ProductInView

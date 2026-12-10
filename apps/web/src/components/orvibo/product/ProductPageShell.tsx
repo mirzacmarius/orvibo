@@ -101,7 +101,7 @@ export async function ProductPageShell({
                 />
                 <ProductGrid
                   detailsLabel={site.productsPage.details}
-                  inquiryHref={routes.contact}
+                  inquiryHref={routes.quote}
                   inquiryLabel={site.productPage.inquiry}
                   products={relatives}
                 />

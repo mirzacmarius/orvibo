@@ -282,7 +282,7 @@ export function MixpadMirrorOverview({
             className="absolute inset-0 -z-10"
           />
           <div className="absolute top-[3.38rem] left-[2.29rem]">
-            <h1>
+            <h2>
               <span className="flex items-start">
                 <span className={HERO_TITLE}>
                   {t("mirror_header.header_title")}
@@ -305,7 +305,7 @@ export function MixpadMirrorOverview({
               >
                 {t("mirror_header.header_title2")}
               </span>
-            </h1>
+            </h2>
             <p className="mt-[0.43rem] text-[0.29rem] leading-[0.45rem] font-medium tracking-[0.05rem] text-black/80">
               {t("mirror_header.header_desc")}
             </p>

@@ -193,7 +193,7 @@ export function S350lPhone({ locale, text }: ProductViewProps) {
             </span>
           </p>
           <div className="absolute inset-x-[0.45rem] top-[2.78rem] text-center">
-            <h1 className="text-[0.54rem] leading-[0.68rem] font-semibold text-[#f9f9f9]">
+            <h2 className="text-[0.54rem] leading-[0.68rem] font-semibold text-[#f9f9f9]">
               {ts("s1.title")
                 .split("\n")
                 .map((part) => (
@@ -201,7 +201,7 @@ export function S350lPhone({ locale, text }: ProductViewProps) {
                     {part}
                   </span>
                 ))}
-            </h1>
+            </h2>
             <p className="mt-[0.16rem] text-[0.2rem] leading-[0.3rem] font-normal text-balance text-[#9a9a9a]">
               {t("s1.uses")}
             </p>

@@ -338,9 +338,9 @@ export function W180Phone({ locale, text }: ProductViewProps) {
           {block(
             2.48,
             <>
-              <h1 className="text-[0.5rem] leading-[0.68rem] font-semibold text-balance text-[#fafafa]">
+              <h2 className="text-[0.5rem] leading-[0.68rem] font-semibold text-balance text-[#fafafa]">
                 {lines("s1.title")}
-              </h1>
+              </h2>
               <p className="mt-[0.3rem] flex flex-wrap justify-center gap-x-[0.16rem] text-[0.2rem] leading-[0.32rem] font-normal text-[#a9a8a9]">
                 {row("s1.uses")}
               </p>

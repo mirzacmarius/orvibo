@@ -111,12 +111,12 @@ export function GaosiPhone({ locale, text, common }: ProductViewProps) {
         {/* hero: the name and its tag, the line under it and the slogan over the screen, then the five tiles */}
         <PhonePicture {...pic("p01")}>
           <div className="absolute top-[1.38rem] inset-x-[0.3rem] text-center text-white">
-            <h1 className="flex items-center justify-center gap-x-[0.12rem] text-[0.32rem] leading-[0.44rem] font-normal">
+            <h2 className="flex items-center justify-center gap-x-[0.12rem] text-[0.32rem] leading-[0.44rem] font-normal">
               {t("sec1.name")}
               <span className="rounded-[0.06rem] border-[0.02rem] border-white px-[0.06rem] text-[0.2rem] leading-[0.28rem]">
                 G1
               </span>
-            </h1>
+            </h2>
             <p className="mt-[0.1rem] text-[0.2rem] leading-[0.3rem]">
               {t("sec1.subtitle")}
             </p>

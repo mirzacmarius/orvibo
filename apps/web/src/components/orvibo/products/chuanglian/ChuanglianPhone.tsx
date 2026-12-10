@@ -100,9 +100,9 @@ export function ChuanglianPhone({ locale, text, common }: ProductViewProps) {
           "/guanwang_second/front/mobile/images/products/chuanglian/bg1-de1cfe4baa.webp",
         )}
       >
-        <h1 className="pt-[1.5rem] font-normal text-[0.288rem] text-[#2f2f2f] px-[5%] text-balance">
+        <h2 className="pt-[1.5rem] font-normal text-[0.288rem] text-[#2f2f2f] px-[5%] text-balance">
           {t("sec1.sec1")}
-        </h1>
+        </h2>
         <h2 className="mt-[0.1rem] font-normal text-[0.192rem] text-[#2f2f2f]">
           {t("sec1.sec12")}
         </h2>

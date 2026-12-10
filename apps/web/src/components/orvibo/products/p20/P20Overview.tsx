@@ -113,7 +113,7 @@ export function P20Overview({ locale, text, common }: ProductViewProps) {
             className="absolute inset-0 -z-10"
           />
           <div className="absolute top-[1.93rem] left-[2.36rem]">
-            <h1>
+            <h2>
               <span className={`block text-[0.4rem] leading-[0.56rem] ${gold}`}>
                 {t("p20_banner.title_text")}
               </span>
@@ -122,7 +122,7 @@ export function P20Overview({ locale, text, common }: ProductViewProps) {
               >
                 {t("p20_banner.title_text2")}
               </span>
-            </h1>
+            </h2>
             <div className="mt-[0.3rem] flex items-center text-[0.18rem] leading-[0.26rem] font-medium text-[#ffebd2]">
               {t("p20_banner.banner_desc")}
               <span className="mx-[0.16rem] w-[1px] h-[0.16rem] bg-[#ffebd2]" />

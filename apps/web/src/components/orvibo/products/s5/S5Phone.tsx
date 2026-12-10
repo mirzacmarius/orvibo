@@ -90,9 +90,9 @@ export function S5Phone({ locale, text }: ProductViewProps) {
         {/* hero: the name, its badge and the line are in the film */}
         {film(
           "p01",
-          <h1 className="sr-only">
+          <h2 className="sr-only">
             {ts("sec1.title")} S5. {ts("sec1.desc")}
-          </h1>,
+          </h2>,
         )}
         {/* the band after it */}
         <div className="px-[0.5rem] py-[1.7rem] text-center">

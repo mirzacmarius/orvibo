@@ -279,9 +279,9 @@ export function JidachengPhone({ locale, text }: ProductViewProps) {
             </p>
           </div>
           <div className="absolute inset-x-[0.5rem] top-[2.5rem] text-center">
-            <h1 className="text-[0.5rem] leading-[0.66rem] font-medium text-[#cd5713]">
+            <h2 className="text-[0.5rem] leading-[0.66rem] font-medium text-[#cd5713]">
               {lines("s1.title")}
-            </h1>
+            </h2>
             <p className="mt-[0.22rem] text-[0.26rem] leading-[0.38rem] font-normal tracking-[0.04em] text-balance text-[#8b6852]">
               {t("s1.desc")}
             </p>

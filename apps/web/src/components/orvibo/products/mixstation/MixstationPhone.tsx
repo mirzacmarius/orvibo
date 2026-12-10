@@ -290,9 +290,9 @@ export function MixstationPhone({ locale, text, common }: ProductViewProps) {
           <p className="text-[0.32rem] leading-[0.42rem] font-normal">
             {t("hero.brand")}
           </p>
-          <h1 className="mt-[0.24rem] text-[0.46rem] leading-[0.6rem] font-bold text-balance">
+          <h2 className="mt-[0.24rem] text-[0.46rem] leading-[0.6rem] font-bold text-balance">
             {flow("hero.title")}
-          </h1>
+          </h2>
           <p className="mt-[0.12rem] text-[0.36rem] leading-[0.5rem] font-bold text-balance">
             {t("hero.subtitle")}
           </p>

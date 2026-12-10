@@ -107,9 +107,9 @@ export function CoAlarmOverview({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/images/products/sp20/bg_01-62cfceacad.webp",
           )}
         >
-          <h1 className="pt-[172px] text-center text-[42px] text-[#333333]">
+          <h2 className="pt-[172px] text-center text-[42px] text-[#333333]">
             {t("sec1.title")}
-          </h1>
+          </h2>
         </div>
         {/* sp20_sec2: the panel under the pointer shows in colour, without its veil */}
         <div className="relative flex h-[960px] overflow-hidden">

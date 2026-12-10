@@ -57,7 +57,6 @@ export type Dictionary = {
   navProducts: Record<string, string>;
   pages: {
     product: PageCopy;
-    store: PageCopy;
   };
   products: Record<ProductSlug, ProductCopy>;
 };

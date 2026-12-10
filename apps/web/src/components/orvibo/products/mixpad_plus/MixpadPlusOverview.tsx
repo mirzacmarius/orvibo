@@ -693,9 +693,9 @@ export function MixpadPlusOverview({
           <p className="text-[0.24rem] leading-[0.33rem] font-normal">
             {t("banner.bannerDesc")}
           </p>
-          <h1 className="mt-[0.01rem] text-[0.54rem] leading-[0.75rem] font-extrabold">
+          <h2 className="mt-[0.01rem] text-[0.54rem] leading-[0.75rem] font-extrabold">
             {t("banner.bannerTitle")}
-          </h1>
+          </h2>
           <div className="mt-[0.3rem] flex items-center justify-center text-[0.18rem] leading-[0.4rem] font-normal">
             <OrviboWatchTrigger
               videoSrc="/8f4239b1vodgzp1251222210/b3463c425285890801436420507/ArPkCONowNcA.mp4"
