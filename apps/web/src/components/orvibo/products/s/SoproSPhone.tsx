@@ -152,6 +152,13 @@ export function SoproSPhone({ locale, text, base, common }: ProductViewProps) {
   return (
     <div className="font-orvibo text-[16px] leading-[1.6] text-[#333333]">
       <div id="overview-phone" className="w-full bg-black overflow-hidden">
+        {/* The hero is a CSS background, which the browser finds late: fetch it first (it is the phone's largest paint). */}
+        <link
+          rel="preload"
+          as="image"
+          href={`${PIC}/banner-09d458eaa4.webp`}
+          fetchPriority="high"
+        />
         {/* s__banner */}
         <div
           className="bg-center bg-no-repeat bg-cover relative h-[13.44rem] text-white"
