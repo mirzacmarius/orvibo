@@ -45,11 +45,13 @@ locally. See "Media and the CDN" below.
 bun run lint                          # Biome + sherif
 bun run typecheck                     # bun check (TypeScript 7) in every package that has a typecheck script
 bunx turbo run build --filter=@v1/web # production build of the site
+bun run ci:checks                     # CI's checks job: lint and typecheck in parallel, every failure listed
+bun run ci:build                      # CI's build job: the build, then bun check with the route types it generated
 ```
 
 CI is [heavy](https://github.com/pnkfluffy/heavy) on Marius's Mac, as for devize. Every minute it
 tests each open pull request into `main` (merged into `main`) with the checks of `.ci/factory.json`
-(lint, typecheck, build), and posts the commit status `ci-cd/gate` on the PR's head. It runs only the
+(`checks`: lint and typecheck; `build`), and posts the commit status `ci-cd/gate` on the PR's head. It runs only the
 PRs that Marius's login opened and pushed, never forks. Running it costs nothing, but it runs only while
 the Mac is awake: a `pending` that lasts means the Mac sleeps or is off.
 

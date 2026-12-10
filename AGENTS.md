@@ -21,9 +21,8 @@ Run the same checks as CI (`.ci/factory.json`):
 
 ```bash
 bun install --frozen-lockfile
-bun run lint
-bun run typecheck
-bunx turbo run build --filter=@v1/web
+bun run ci:checks   # lint and typecheck in parallel
+bun run ci:build    # web build, then bun check with its route types
 ```
 
 CI is heavy on Marius's Mac (see README, "Checks"): it runs the checks of `.ci/factory.json` on each
