@@ -109,7 +109,15 @@ const FAMILIES: Record<FamilyId, FamilyDefinition> = {
     thumb: "mixpad_plus",
   },
   appliances: {
-    slugs: ["artisbox_play", "mixpad_mirror", "robot_r2", "xiaofang", "s30c"],
+    slugs: [
+      "artisbox_play",
+      "artisbox_1",
+      "mixpad_mirror",
+      "roundmirror",
+      "robot_r2",
+      "xiaofang",
+      "s30c",
+    ],
     thumb: "robot_r2",
   },
 };
@@ -119,6 +127,7 @@ const FAMILIES: Record<FamilyId, FamilyDefinition> = {
  * cut-outs were too small, or showed Chinese on a screen. Cards fill their frame with these.
  */
 const PHOTO_PRODUCTS = new Set([
+  "artisbox_1",
   "artisbox_play",
   "mixpad_plus",
   "mixpad_s_flagship",

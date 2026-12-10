@@ -210,5 +210,13 @@
   "photoelectric_alarm": {
     "en": "The smart smoke alarm catches danger at the first spark",
     "ro": "Detectorul inteligent de fum prinde pericolul de la prima scânteie"
+  },
+  "artisbox_1": {
+    "en": "A fresh delight for eyes and ears, for a home with taste",
+    "ro": "O bucurie nouă pentru ochi și urechi, pentru o casă cu gust"
+  },
+  "roundmirror": {
+    "en": "A mirror at rest, a smart screen when awake",
+    "ro": "Oglindă în repaus, ecran inteligent când se trezește"
   }
 }
