@@ -14,8 +14,8 @@
 //    delete its node_modules first, so a package removed from the lockfile
 //    cannot linger and hide a missing dependency.
 // 4. `bun install --frozen-lockfile`, then `bun run ci:build` (next build
-//    without turbo's cache, then `bun check` on the app).
-import { spawnSync } from "node:child_process";
+//    without turbo's cache, then `bun check` on the app), each phase inside
+//    its time budget (BUDGET below).
 import { createHash } from "node:crypto";
 import {
   type Dirent,
@@ -32,6 +32,8 @@ import {
 } from "node:fs";
 import { homedir } from "node:os";
 import nodePath from "node:path";
+
+import { runWithin, verdict } from "./run.ts";
 
 const SLOTS = 2;
 const KEPT = new Set(["node_modules", ".next", ".turbo", ".git"]);
@@ -156,77 +158,100 @@ function removeNodeModules(dir: string) {
   }
 }
 
-function run(command: [string, ...string[]], cwd: string): number {
-  const started = performance.now();
-  const [file, ...args] = command;
-  const result = spawnSync(file, args, {
-    cwd,
-    stdio: "inherit",
+// Budgets in seconds; a build over one fails even when it passed (see
+// run.ts). A cache hit is the usual case: the slot kept its node_modules and
+// its webpack cache. A cache miss is a dependency change (node_modules are
+// installed again), a slot's first build, or a build in place; it should be
+// under 5% of runs, and gets the larger budget.
+// The build budget fits the slower of heavy's two hosts: on 2026-12-10 a warm
+// build took about 23 s on the Mac and 40-47 s on the iMac, so 35 s failed
+// every build placed on the iMac. 35 s is the target once only fast hosts
+// build orvibo.
+const BUDGET = {
+  hit: { build: 60, setup: 15 },
+  miss: { build: 180, setup: 60 },
+};
+
+function since(started: number): number {
+  return (performance.now() - started) / 1000;
+}
+
+async function setupAndBuild(
+  dir: string,
+  hit: boolean,
+  started: number,
+  installed?: () => void,
+): Promise<number> {
+  const budget = hit ? BUDGET.hit : BUDGET.miss;
+  console.log(`[ci build] cache ${hit ? "hit" : "miss"}`);
+  // Setup is everything before the build: the slot's lock, copying the
+  // tree into it and the install.
+  const install = await runWithin(
+    budget.setup - since(started),
+    ["bun", "install", "--frozen-lockfile"],
+    dir,
+  );
+  const seconds = since(started);
+  const setup = verdict("setup (slot, copy, install)", budget.setup, {
+    code: install.code,
+    over: install.over || seconds > budget.setup,
+    seconds,
   });
-  const seconds = ((performance.now() - started) / 1000).toFixed(1);
-  console.log(
-    `[ci build] ${command.join(" ")}: exit ${result.status ?? result.signal} in ${seconds} s`,
-  );
-  return result.status ?? 1;
+  if (setup !== 0) return setup;
+  installed?.();
+  const build = await runWithin(budget.build, ["bun", "run", "ci:build"], dir);
+  return verdict("build (next build, then bun check)", budget.build, build);
 }
 
-function build(dir: string): number {
-  return (
-    run(["bun", "install", "--frozen-lockfile"], dir) ||
-    run(["bun", "run", "ci:build"], dir)
-  );
-}
+async function main(): Promise<number> {
+  const started = performance.now();
+  mkdirSync(root, { recursive: true });
+  let slot: string | undefined;
+  for (let index = 0; index < SLOTS && !slot; index++) {
+    if (takeLock(nodePath.join(root, `slot-${index}.lock`)))
+      slot = nodePath.join(root, `slot-${index}`);
+  }
 
-mkdirSync(root, { recursive: true });
-let slot: string | undefined;
-for (let index = 0; index < SLOTS && !slot; index++) {
-  if (takeLock(nodePath.join(root, `slot-${index}.lock`)))
-    slot = nodePath.join(root, `slot-${index}`);
-}
+  if (!slot) {
+    console.log("[ci build] every slot is busy: building in place, cold");
+    return setupAndBuild(source, false, started);
+  }
 
-if (!slot) {
-  console.log(
-    "[ci build] every slot is busy: building in place, without a warm cache",
-  );
-  process.exit(build(source));
-}
+  const lock = `${slot}.lock`;
+  const release = () => rmSync(lock, { recursive: true, force: true });
+  for (const signal of ["SIGINT", "SIGTERM", "SIGHUP"] as const) {
+    process.on(signal, () => {
+      release();
+      process.exit(
+        128 + (signal === "SIGINT" ? 2 : signal === "SIGTERM" ? 15 : 1),
+      );
+    });
+  }
 
-const lock = `${slot}.lock`;
-const release = () => rmSync(lock, { recursive: true, force: true });
-for (const signal of ["SIGINT", "SIGTERM", "SIGHUP"] as const) {
-  process.on(signal, () => {
-    release();
-    process.exit(
-      128 + (signal === "SIGINT" ? 2 : signal === "SIGTERM" ? 15 : 1),
+  try {
+    const warmed = existsSync(nodePath.join(slot, "apps/web/.next/cache"));
+    const written = sync(source, slot);
+    // The key names the lockfile and package.json files that the slot's
+    // node_modules were installed from. It is written only after an install
+    // succeeds, and removed before node_modules change.
+    const key = installKey(slot);
+    const keyFile = nodePath.join(slot, ".turbo", "orvibo-ci-install-key");
+    const kept = existsSync(keyFile) && readFileSync(keyFile, "utf8") === key;
+    if (!kept) {
+      rmSync(keyFile, { force: true });
+      removeNodeModules(slot);
+    }
+    console.log(
+      `[ci build] ${slot}: ${written} files written, node_modules ${kept ? "kept" : "reinstalled"}, ` +
+        `webpack cache ${warmed ? "kept" : "empty"}`,
     );
-  });
+    return await setupAndBuild(slot, kept && warmed, started, () => {
+      mkdirSync(nodePath.dirname(keyFile), { recursive: true });
+      writeFileSync(keyFile, key);
+    });
+  } finally {
+    release();
+  }
 }
 
-let code = 1;
-try {
-  const started = performance.now();
-  const written = sync(source, slot);
-  // The key names the lockfile and package.json files that the slot's
-  // node_modules were installed from. It is written only after an install
-  // succeeds, and removed before node_modules change.
-  const key = installKey(slot);
-  const keyFile = nodePath.join(slot, ".turbo", "orvibo-ci-install-key");
-  const kept = existsSync(keyFile) && readFileSync(keyFile, "utf8") === key;
-  if (!kept) {
-    rmSync(keyFile, { force: true });
-    removeNodeModules(slot);
-  }
-  console.log(
-    `[ci build] ${slot}: ${written} files written, node_modules ${kept ? "kept" : "reinstalled"}, ` +
-      `${((performance.now() - started) / 1000).toFixed(1)} s`,
-  );
-  code = run(["bun", "install", "--frozen-lockfile"], slot);
-  if (code === 0) {
-    mkdirSync(nodePath.dirname(keyFile), { recursive: true });
-    writeFileSync(keyFile, key);
-    code = run(["bun", "run", "ci:build"], slot);
-  }
-} finally {
-  release();
-}
-process.exit(code);
+void main().then((code) => process.exit(code));
