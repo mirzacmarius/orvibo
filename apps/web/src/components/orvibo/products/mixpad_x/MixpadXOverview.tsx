@@ -57,7 +57,7 @@ export function MixpadXOverview({ locale, text, common }: ProductViewProps) {
         <div className="relative h-[9.49rem]">
           <MarketingVideo
             bare
-            src="/8f4239b1vodgzp1251222210/fec3e337387702292186548451/D54QyFOXCVkA.mp4"
+            src="/site/v/p/mixpad-x-sec1.mp4"
             className="w-full h-full aspect-[2048/858]"
           />
           <OrviboWatchTrigger

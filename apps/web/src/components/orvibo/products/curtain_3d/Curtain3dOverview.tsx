@@ -18,7 +18,7 @@ export function Curtain3dOverview({ locale, text, common }: ProductViewProps) {
         <div className="relative w-full">
           <MarketingVideo
             bare
-            src="/orvibo/videos/curtain_3d_banner_3.mp4"
+            src="/site/v/p/curtain-3d-banner.mp4"
             poster="/guanwang_second/front/images/new/products/curtain_3d/curtain_3d_banner-61325dfd84.webp"
             className="w-full h-full aspect-[3840/2160]"
           />
