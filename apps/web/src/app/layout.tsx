@@ -1,24 +1,26 @@
 import "@v1/ui/globals.css";
 import { Provider as AnalyticsProvider } from "@v1/analytics/client";
 import { cn } from "@v1/ui/utils";
-import { GeistMono } from "geist/font/mono";
-import { GeistSans } from "geist/font/sans";
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import localFont from "next/font/local";
+import { Instrument_Sans, Inter } from "next/font/google";
 import { DEFAULT_LOCALE, LOCALE_LANG } from "@/lib/orvibo/i18n";
 import { SITE_URL } from "@/lib/orvibo/site";
 
-/** Site text font: covers Romanian diacritics (ă â î ș ț) on every platform. */
+/**
+ * The site's font, as on global.orvibo.com (variable, 400–700). latin-ext
+ * covers the Romanian diacritics (ă â î ș ț).
+ */
+const instrumentSans = Instrument_Sans({
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-instrument",
+  display: "swap",
+});
+
+/** Text inside the product pages copied from orvibo.com, laid out for it. */
 const inter = Inter({
   subsets: ["latin", "latin-ext"],
   variable: "--font-inter",
   display: "swap",
-});
-
-const DepartureMono = localFont({
-  src: "../fonts/DepartureMono-Regular.woff2",
-  variable: "--font-departure-mono",
 });
 
 export const metadata: Metadata = {
@@ -36,7 +38,7 @@ export default function RootLayout({
     <html lang={LOCALE_LANG[DEFAULT_LOCALE]} suppressHydrationWarning>
       <body
         className={cn(
-          `${inter.variable} ${DepartureMono.variable} ${GeistSans.variable} ${GeistMono.variable}`,
+          `${instrumentSans.variable} ${inter.variable}`,
           "antialiased",
         )}
       >

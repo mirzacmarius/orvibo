@@ -1,51 +1,33 @@
 "use client";
 
-import NextLink from "next/link";
-import { usePathname } from "next/navigation";
-import { Fragment } from "react";
 import {
+  LOCALES,
   LOCALE_LANG,
   LOCALE_NAMES,
-  LOCALES,
-  type Locale,
   splitLocalePath,
   switchLocalePath,
 } from "@/lib/orvibo/i18n";
-
-interface LocaleSwitcherProps {
-  label: string;
-}
+import NextLink from "next/link";
+import { usePathname } from "next/navigation";
 
 /** Footer language links that keep the visitor on the same page. */
-export function LocaleSwitcher({ label }: LocaleSwitcherProps) {
+export function LocaleSwitcher({ label }: { label: string }) {
   const pathname = usePathname() ?? "/";
   const current = splitLocalePath(pathname).locale;
 
   return (
-    <nav aria-label={label} className="flex shrink-0">
-      {LOCALES.map((locale: Locale, index) => (
-        <Fragment key={locale}>
-          {index > 0 ? <span aria-hidden="true">|</span> : null}
-          {locale === current ? (
-            <span
-              aria-current="true"
-              className="px-[16px] text-white/60"
-              lang={LOCALE_LANG[locale]}
-            >
-              {LOCALE_NAMES[locale]}
-            </span>
-          ) : (
-            <span className="px-[16px] text-white/60 hover:text-white">
-              <NextLink
-                href={switchLocalePath(pathname, locale)}
-                hrefLang={LOCALE_LANG[locale]}
-                lang={LOCALE_LANG[locale]}
-              >
-                {LOCALE_NAMES[locale]}
-              </NextLink>
-            </span>
-          )}
-        </Fragment>
+    <nav aria-label={label} className="flex flex-wrap gap-[18px]">
+      {LOCALES.map((locale) => (
+        <NextLink
+          aria-current={locale === current ? "true" : undefined}
+          className="transition-colors hover:text-white aria-[current]:text-white"
+          href={switchLocalePath(pathname, locale)}
+          hrefLang={LOCALE_LANG[locale]}
+          key={locale}
+          lang={LOCALE_LANG[locale]}
+        >
+          {LOCALE_NAMES[locale]}
+        </NextLink>
       ))}
     </nav>
   );

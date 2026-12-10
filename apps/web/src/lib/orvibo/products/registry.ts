@@ -18,6 +18,8 @@ import { Chuanglian2Spec } from "@/components/orvibo/products/chuanglian2/Chuang
 import { ChuangliansmartOverview } from "@/components/orvibo/products/chuangliansmart/ChuangliansmartOverview";
 import { ChuangliansmartPhone } from "@/components/orvibo/products/chuangliansmart/ChuangliansmartPhone";
 import { ChuangliansmartSpec } from "@/components/orvibo/products/chuangliansmart/ChuangliansmartSpec";
+import { CoAlarmOverview } from "@/components/orvibo/products/co_alarm/CoAlarmOverview";
+import { CoAlarmPhone } from "@/components/orvibo/products/co_alarm/CoAlarmPhone";
 import { Curtain3dOverview } from "@/components/orvibo/products/curtain_3d/Curtain3dOverview";
 import { Curtain3dPhone } from "@/components/orvibo/products/curtain_3d/Curtain3dPhone";
 import { CurtainMotorOverview } from "@/components/orvibo/products/curtain_motor/CurtainMotorOverview";
@@ -34,6 +36,8 @@ import { DownlightPhone } from "@/components/orvibo/products/downlight/Downlight
 import { DownlightSpec } from "@/components/orvibo/products/downlight/DownlightSpec";
 import { GaosiOverview } from "@/components/orvibo/products/gaosi/GaosiOverview";
 import { GaosiPhone } from "@/components/orvibo/products/gaosi/GaosiPhone";
+import { GasSensorOverview } from "@/components/orvibo/products/gas_sensor/GasSensorOverview";
+import { GasSensorPhone } from "@/components/orvibo/products/gas_sensor/GasSensorPhone";
 import { JidachengOverview } from "@/components/orvibo/products/jidacheng/JidachengOverview";
 import { JidachengPhone } from "@/components/orvibo/products/jidacheng/JidachengPhone";
 import { LightOverview } from "@/components/orvibo/products/light/LightOverview";
@@ -62,6 +66,8 @@ import { MixstationOverview } from "@/components/orvibo/products/mixstation/Mixs
 import { MixstationPhone } from "@/components/orvibo/products/mixstation/MixstationPhone";
 import { MotorDb28Overview } from "@/components/orvibo/products/motor_db28/MotorDb28Overview";
 import { MotorDb28Phone } from "@/components/orvibo/products/motor_db28/MotorDb28Phone";
+import { PhotoelectricAlarmOverview } from "@/components/orvibo/products/photoelectric_alarm/PhotoelectricAlarmOverview";
+import { PhotoelectricAlarmPhone } from "@/components/orvibo/products/photoelectric_alarm/PhotoelectricAlarmPhone";
 import { SoproQOverview } from "@/components/orvibo/products/q/SoproQOverview";
 import { SoproQSpec } from "@/components/orvibo/products/q/SoproQSpec";
 import { Q3Overview } from "@/components/orvibo/products/q3/Q3Overview";
@@ -596,6 +602,30 @@ const definitions: ProductDefinition[] = [
     tabs: [{ id: "overview", label: "Overview" }],
     View: W300Overview,
     PhoneView: W300Phone,
+  },
+  {
+    slug: "co_alarm",
+    title: "Carbon Monoxide Alarm",
+    rootClass: "co_alarm",
+    tabs: [{ id: "overview", label: "Overview" }],
+    View: CoAlarmOverview,
+    PhoneView: CoAlarmPhone,
+  },
+  {
+    slug: "gas_sensor",
+    title: "Combustible Gas Sensor",
+    rootClass: "gas_sensor",
+    tabs: [{ id: "overview", label: "Overview" }],
+    View: GasSensorOverview,
+    PhoneView: GasSensorPhone,
+  },
+  {
+    slug: "photoelectric_alarm",
+    title: "Smoke Alarm",
+    rootClass: "photoelectric_alarm",
+    tabs: [{ id: "overview", label: "Overview" }],
+    View: PhotoelectricAlarmOverview,
+    PhoneView: PhotoelectricAlarmPhone,
   },
 ];
 

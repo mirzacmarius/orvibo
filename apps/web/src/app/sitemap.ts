@@ -1,7 +1,7 @@
-import type { MetadataRoute } from "next";
 import { LOCALES } from "@/lib/orvibo/i18n";
 import { listProductSlugs } from "@/lib/orvibo/products/registry";
-import { localeAlternateUrls, SITE_URL } from "@/lib/orvibo/site";
+import { SITE_URL, localeAlternateUrls } from "@/lib/orvibo/site";
+import type { MetadataRoute } from "next";
 
 /**
  * Lists only pages with real content, once per locale with `hreflang`
@@ -9,7 +9,11 @@ import { localeAlternateUrls, SITE_URL } from "@/lib/orvibo/site";
  * out of the sitemap until they are built.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ["", ...listProductSlugs().map((slug) => `/product/${slug}`)];
+  const paths = [
+    "",
+    "/product",
+    ...listProductSlugs().map((slug) => `/product/${slug}`),
+  ];
   return paths.flatMap((path) =>
     LOCALES.map((locale) => ({
       url: `${SITE_URL}/${locale}${path}`,

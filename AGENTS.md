@@ -49,11 +49,24 @@ under `apps/web/.next/types` after you delete a route, remove `apps/web/.next`
 
 - **Copy** belongs in `src/app/[locale]/dictionaries/en.json`, read through the
   helpers in `dictionaries.ts`. Run `bun run orvibo:extract-i18n` to refresh the
-  CN/global source report in `dictionaries/i18n-extract-report.json`.
+  CN/global source report in `dictionaries/i18n-extract-report.json`. The site
+  chrome and the new-look pages (header, footer, home, Produse, coming soon, 404)
+  read `dictionaries/site.<locale>.json` through `getSiteCopy()` in
+  `src/lib/orvibo/siteCopy.ts`; both files keep the same keys.
+- **Look.** The site follows global.orvibo.com: Instrument Sans, warm paper and
+  ink, pill buttons. Tokens live in `tailwind.config.ts` (`ov-*` colours,
+  `font-ov`, `rounded-ov`, and the `.ov-wrap`, `.ov-h1`, `.ov-h2`, `.ov-lead`,
+  `.ov-eyebrow` classes), components in `src/components/orvibo/sections/site/`,
+  `ui/siteButton.tsx` and `ui/icons.tsx`, the header, its menus and the hero in
+  `src/styles/orvibo.css`. Product pages keep their orvibo.com/cn bodies (Inter)
+  inside the new header, product bar, family cards and footer.
 - **Products.** A product page is registered in `src/lib/orvibo/products/registry.ts`.
   Slugs the menus link to without a page live in `products/upcoming.ts` and render a
-  noindex "coming soon" page; every other slug is a 404. Keep the two lists in step
-  with the links in `SiteHeader.tsx`, `SiteFooter.tsx` and the home page.
+  noindex "coming soon" page; every other slug is a 404. The families on the menus,
+  the home page and Produse come from `src/lib/orvibo/catalog.ts`: add a new product
+  to its family there, with a card picture in `public/site/p/<slug>.webp` (a
+  trimmed cut-out at most 720 px, or a 4:3 photograph listed in `PHOTO_PRODUCTS`)
+  and a one-line tagline in `dictionaries/product-taglines.json`.
 - **Placeholder pages** use `PLACEHOLDER_ROBOTS` from `src/lib/orvibo/site.ts` and are
   left out of `src/app/sitemap.ts`. Remove the first and add the second when a page
   gets real content.
@@ -64,9 +77,18 @@ under `apps/web/.next/types` after you delete a route, remove `apps/web/.next`
   times larger than usual, and more on wide screens. Use pixel values (`p-[24px]`)
   for chrome, or `calc(var(--orvibo-rem-scale)*N)` for sections that should scale
   with the viewport.
-- **Link colours.** `.orvibo-site a { color: inherit }` beats single-class utilities
-  on an anchor, so `text-*` classes on a link have no effect. Put the colour on the
-  link's parent element instead.
+- **Link colours.** Links inherit their colour through
+  `:where(.orvibo-site) a { color: inherit }`, which has no specificity, so `text-*`
+  classes on a link work.
+- **CSS order.** `src/styles/orvibo.css` loads after Tailwind's utilities, so a
+  property it sets on a class beats a utility of the same specificity on the same
+  element: a `display` there overrides `min-[1024px]:hidden`. Leave out of that
+  file any property the markup toggles with utilities. New top-level blocks set
+  their own `font-size` (the root size is 75–133px, so an inherited line box is
+  over 100px tall).
 - **Media paths** go through `assetUrl()` in `src/lib/orvibo/assetUrl.ts` so they can
   be served from R2. Upload new media with `bun run orvibo:upload-r2` (needs the R2
-  credentials described in `apps/web/.env.example`).
+  credentials described in `apps/web/.env.example`). Media of the new look live in
+  `public/site/` (films `v/`, photographs `s/` with 800 and 1200 px copies in
+  `s/r/`, product pictures `p/`); Vercel serves them and `assetUrl()` leaves
+  `/site/` paths alone, so they need no upload.

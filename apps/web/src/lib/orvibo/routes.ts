@@ -1,33 +1,96 @@
 /** Canonical Next.js paths for the Orvibo marketing site (no `.html`). */
 
+import { splitLocalePath } from "@/lib/orvibo/i18n";
+
+/** Pages under `/solutions/`, as on global.orvibo.com. */
+export type SolutionPage = "homes" | "developers" | "hospitality";
+
 export interface OrviboRoutes {
   home: string;
   productList: string;
   product: (slug: string) => string;
   productCategory: (categoryId: number | string) => string;
-  about: (slug: string) => string;
-  cooperation: string;
-  estateCooperation: string;
-  service: (slug: string) => string;
-  app: string;
+  /** Company pages, at the same paths as on global.orvibo.com. */
+  aboutUs: string;
+  contact: string;
+  partners: string;
+  projects: string;
+  news: string;
+  newsArticle: (slug: string) => string;
+  support: string;
+  privacy: string;
+  solutions: string;
+  solution: (slug: SolutionPage) => string;
   store: string;
+  /** @deprecated orvibo.com/cn page; use aboutUs or contact. */
+  about: (slug: string) => string;
+  /** @deprecated orvibo.com/cn page; use partners. */
+  cooperation: string;
+  /** @deprecated orvibo.com/cn page; use solution("developers"). */
+  estateCooperation: string;
+  /** @deprecated orvibo.com/cn page; use solution("homes") or projects. */
+  service: (slug: string) => string;
+  /** @deprecated orvibo.com/cn page; use support. */
+  app: string;
+  /** @deprecated orvibo.com/cn page; use news. */
   exploreConference: string;
 }
 
 export function orviboRoutes(base: string): OrviboRoutes {
+  // The deprecated helpers point straight at the page that replaced the old
+  // one, so links never go through the redirect.
+  const moved = (path: string) => `${base}${MOVED_PATHS[path] ?? path}`;
   return {
     home: base,
     productList: `${base}/product`,
     product: (slug) => `${base}/product/${normalizeProductSlug(slug)}`,
     productCategory: (id) => `${base}/product#${id}`,
-    about: (slug) => `${base}/about/${slug}`,
-    cooperation: `${base}/cooperation`,
-    estateCooperation: `${base}/cooperation/estate`,
-    service: (slug) => `${base}/services/${slug}`,
-    app: `${base}/app`,
+    aboutUs: `${base}/about`,
+    contact: `${base}/contact`,
+    partners: `${base}/partners`,
+    projects: `${base}/projects`,
+    news: `${base}/news`,
+    newsArticle: (slug) => `${base}/news/${slug}`,
+    support: `${base}/support`,
+    privacy: `${base}/privacy`,
+    solutions: `${base}/solutions`,
+    solution: (slug) => `${base}/solutions/${slug}`,
     store: `${base}/store`,
-    exploreConference: `${base}/explore/conference-2023`,
+    about: (slug) => moved(`/about/${slug}`),
+    cooperation: moved("/cooperation"),
+    estateCooperation: moved("/cooperation/estate"),
+    service: (slug) => moved(`/services/${slug}`),
+    app: moved("/app"),
+    exploreConference: moved("/explore/conference-2023"),
   };
+}
+
+/**
+ * orvibo.com/cn company pages (paths without the locale) → the
+ * global.orvibo.com page that replaced each of them.
+ */
+const MOVED_PATHS: Record<string, string> = {
+  "/about/about_us": "/about",
+  "/about/culture": "/about",
+  "/about/join_us": "/about",
+  "/about/contact": "/contact",
+  "/cooperation": "/partners",
+  "/cooperation/estate": "/solutions/developers",
+  "/services/customization": "/solutions/homes",
+  "/services/case": "/projects",
+  "/explore/conference-2023": "/news",
+  "/app": "/support",
+};
+
+/**
+ * The new path for an old company page, keeping its locale prefix
+ * (`/en/cooperation` → `/en/partners`), or `null` when the page did not move.
+ */
+export function redirectMovedOrviboPath(pathname: string): string | null {
+  const { locale, rest } = splitLocalePath(pathname);
+  const target = MOVED_PATHS[rest.replace(/(.)\/$/, "$1")];
+  if (!target) return null;
+  return locale ? `/${locale}${target}` : target;
 }
 
 export function normalizeProductSlug(slug: string): string {
