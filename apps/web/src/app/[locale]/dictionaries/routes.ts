@@ -65,6 +65,7 @@ export const PRODUCT_SLUGS = [
   "photoelectric_alarm",
   "artisbox_1",
   "roundmirror",
+  "p20",
 ] as const;
 
 export type ProductSlug = (typeof PRODUCT_SLUGS)[number];

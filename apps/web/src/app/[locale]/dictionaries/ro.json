@@ -739,6 +739,14 @@
         "overview": "Prezentare"
       },
       "sections": {}
+    },
+    "p20": {
+      "title": "Încuietoare inteligentă P20",
+      "tabs": {
+        "overview": "Prezentare",
+        "spec": "Specificații"
+      },
+      "sections": {}
     }
   }
 }

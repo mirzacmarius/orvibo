@@ -77,7 +77,7 @@ const FAMILIES: Record<FamilyId, FamilyDefinition> = {
     scene: scene("b-curtain", "50% 40%"),
   },
   locks: {
-    slugs: ["v5", "mixpad_s2", "t1c"],
+    slugs: ["v5", "mixpad_s2", "t1c", "p20"],
     thumb: "v5",
     scene: scene("lock-wall", "50% 45%"),
   },

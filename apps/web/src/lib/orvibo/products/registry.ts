@@ -69,6 +69,8 @@ import { MixstationOverview } from "@/components/orvibo/products/mixstation/Mixs
 import { MixstationPhone } from "@/components/orvibo/products/mixstation/MixstationPhone";
 import { MotorDb28Overview } from "@/components/orvibo/products/motor_db28/MotorDb28Overview";
 import { MotorDb28Phone } from "@/components/orvibo/products/motor_db28/MotorDb28Phone";
+import { P20Overview } from "@/components/orvibo/products/p20/P20Overview";
+import { P20Phone } from "@/components/orvibo/products/p20/P20Phone";
 import { PhotoelectricAlarmOverview } from "@/components/orvibo/products/photoelectric_alarm/PhotoelectricAlarmOverview";
 import { PhotoelectricAlarmPhone } from "@/components/orvibo/products/photoelectric_alarm/PhotoelectricAlarmPhone";
 import { SoproQOverview } from "@/components/orvibo/products/q/SoproQOverview";
@@ -651,6 +653,18 @@ const definitions: ProductDefinition[] = [
     tabs: [{ id: "overview", label: "Overview" }],
     View: RoundmirrorOverview,
     PhoneView: RoundmirrorPhone,
+  },
+  {
+    slug: "p20",
+    title: "Smart Lock P20",
+    rootClass: "p20",
+    tabs: [
+      { id: "overview", label: "Overview" },
+      { id: "spec", label: "Specifications", segment: "spec" },
+    ],
+    View: P20Overview,
+    PhoneView: P20Phone,
+    segmentViews: { spec: ProductSpecView },
   },
 ];
 

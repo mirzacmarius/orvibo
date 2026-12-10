@@ -218,5 +218,9 @@
   "roundmirror": {
     "en": "A mirror at rest, a smart screen when awake",
     "ro": "Oglindă în repaus, ecran inteligent când se trezește"
+  },
+  "p20": {
+    "en": "Fully automatic, and it shows who is at the door",
+    "ro": "Complet automată și îți arată cine e la ușă"
   }
 }

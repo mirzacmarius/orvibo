@@ -739,6 +739,14 @@
         "overview": "Overview"
       },
       "sections": {}
+    },
+    "p20": {
+      "title": "Smart Lock P20",
+      "tabs": {
+        "overview": "Overview",
+        "spec": "Specifications"
+      },
+      "sections": {}
     }
   }
 }
