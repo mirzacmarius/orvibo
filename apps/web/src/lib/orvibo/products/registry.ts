@@ -77,6 +77,8 @@ import { Q3Overview } from "@/components/orvibo/products/q3/Q3Overview";
 import { Q3Phone } from "@/components/orvibo/products/q3/Q3Phone";
 import { RobotR2Overview } from "@/components/orvibo/products/robot_r2/RobotR2Overview";
 import { RobotR2Spec } from "@/components/orvibo/products/robot_r2/RobotR2Spec";
+import { RoundmirrorOverview } from "@/components/orvibo/products/roundmirror/RoundmirrorOverview";
+import { RoundmirrorPhone } from "@/components/orvibo/products/roundmirror/RoundmirrorPhone";
 import { SoproSOverview } from "@/components/orvibo/products/s/SoproSOverview";
 import { SoproSPhone } from "@/components/orvibo/products/s/SoproSPhone";
 import { SoproSSpec } from "@/components/orvibo/products/s/SoproSSpec";
@@ -641,6 +643,14 @@ const definitions: ProductDefinition[] = [
     View: Artisbox1Overview,
     PhoneView: Artisbox1Phone,
     segmentViews: { spec: Artisbox1Spec },
+  },
+  {
+    slug: "roundmirror",
+    title: "Smart Round Mirror",
+    rootClass: "roundmirror",
+    tabs: [{ id: "overview", label: "Overview" }],
+    View: RoundmirrorOverview,
+    PhoneView: RoundmirrorPhone,
   },
 ];
 

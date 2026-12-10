@@ -199,6 +199,9 @@ function Run({
  * Without `fit`, the box is the picture's own size (as wide as its parent, height by its ratio). With `fit`, it is
  * the box the className gives it, and the picture fills it as a background would: for a section that had the
  * picture as its background, `fit` with `className="absolute inset-0 -z-10"` and `isolate` on the section.
+ *
+ * `children` go on the picture too, after its words, in the picture's own box (a % of it, or cqw of its width):
+ * a screen that lights up over it, say, stays where the picture puts it however the box crops the picture.
  */
 export function TextImage({
   picture,
@@ -208,6 +211,7 @@ export function TextImage({
   alt = "",
   className,
   style,
+  children,
 }: {
   picture: TextImagePicture;
   locale: Locale;
@@ -217,6 +221,7 @@ export function TextImage({
   alt?: string;
   className?: string;
   style?: CSSProperties;
+  children?: ReactNode;
 }) {
   const box =
     "font-orvibo normal-case tracking-normal [container-type:inline-size]";
@@ -255,6 +260,7 @@ export function TextImage({
           </Fragment>
         );
       })}
+      {children}
     </>
   );
   if (!fit)

@@ -106,6 +106,7 @@
     "robotR2": "Robot aspirator și mop R2",
     "artisbox": "Boxă HiFi ArtisBox Play",
     "artisbox1": "Boxă-tablou ArtisBox 1",
+    "roundmirror": "Oglindă inteligentă rotundă",
     "xiaofang": "Telecomandă inteligentă Xiaofang",
     "s30c": "Priză inteligentă S30c"
   },
@@ -938,6 +939,13 @@
       "tabs": {
         "overview": "Prezentare",
         "spec": "Specificații"
+      },
+      "sections": {}
+    },
+    "roundmirror": {
+      "title": "Oglindă inteligentă rotundă",
+      "tabs": {
+        "overview": "Prezentare"
       },
       "sections": {}
     }

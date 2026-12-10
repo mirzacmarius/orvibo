@@ -106,6 +106,7 @@
     "robotR2": "R2 Robot Vacuum & Mop",
     "artisbox": "ArtisBox Play HiFi Speaker",
     "artisbox1": "ArtisBox 1 Wall Art Speaker",
+    "roundmirror": "Smart Round Mirror",
     "xiaofang": "Xiaofang Smart Remote",
     "s30c": "S30c Smart Plug"
   },
@@ -938,6 +939,13 @@
       "tabs": {
         "overview": "Overview",
         "spec": "Specifications"
+      },
+      "sections": {}
+    },
+    "roundmirror": {
+      "title": "Smart Round Mirror",
+      "tabs": {
+        "overview": "Overview"
       },
       "sections": {}
     }

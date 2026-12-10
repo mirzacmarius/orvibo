@@ -101,6 +101,7 @@ export const PRODUCT_SLUGS = [
   "gas_sensor",
   "photoelectric_alarm",
   "artisbox_1",
+  "roundmirror",
 ] as const;
 
 export type ProductSlug = (typeof PRODUCT_SLUGS)[number];
@@ -464,5 +465,10 @@ export const I18N_SOURCE_ROUTES: I18nSourceRoute[] = [
     scope: "product",
     key: "artisbox_1",
     cn: "https://www.orvibo.com/cn/product/artisbox_1.html",
+  },
+  {
+    scope: "product",
+    key: "roundmirror",
+    cn: "https://www.orvibo.com/cn/product/roundmirror.html",
   },
 ];
