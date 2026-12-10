@@ -105,6 +105,7 @@
     "mixpadMirror": "Oglindă inteligentă de baie MixPad Mirror",
     "robotR2": "Robot aspirator și mop R2",
     "artisbox": "Boxă HiFi ArtisBox Play",
+    "artisbox1": "Boxă-tablou ArtisBox 1",
     "xiaofang": "Telecomandă inteligentă Xiaofang",
     "s30c": "Priză inteligentă S30c"
   },
@@ -929,6 +930,14 @@
       "title": "Detector de fum",
       "tabs": {
         "overview": "Prezentare"
+      },
+      "sections": {}
+    },
+    "artisbox_1": {
+      "title": "Boxă-tablou ArtisBox 1",
+      "tabs": {
+        "overview": "Prezentare",
+        "spec": "Specificații"
       },
       "sections": {}
     }

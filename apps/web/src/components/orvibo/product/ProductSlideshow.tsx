@@ -33,7 +33,8 @@ export interface ProductSlide {
  * the slides. Without `autoplay`, the slides change only when asked.
  * `direction="vertical"` slides them up instead (the AI video intercom's door
  * stations), which needs the height from `className`; `pagination="none"`
- * leaves the pagination out.
+ * leaves the pagination out. `barColors` recolours the bars' track and fill
+ * (`bg-*` classes) for slides on which the default dark track does not show.
  */
 export function ProductSlideshow({
   slides,
@@ -44,6 +45,7 @@ export function ProductSlideshow({
   direction = "horizontal",
   pagination = "dots",
   paginationClassName,
+  barColors = { track: "bg-[#2f2f2f]", fill: "bg-[#cccccc]" },
   children,
 }: {
   slides: ProductSlide[];
@@ -56,6 +58,7 @@ export function ProductSlideshow({
   direction?: "horizontal" | "vertical";
   pagination?: "dots" | "bars" | "swatches" | "none";
   paginationClassName?: string;
+  barColors?: { track: string; fill: string };
   children?: ReactNode;
 }) {
   const [swiper, setSwiper] = useState<SwiperInstance | null>(null);
@@ -124,10 +127,18 @@ export function ProductSlideshow({
                 onClick={() => swiper?.slideToLoop(index)}
                 className="relative h-[10px] w-[50px] cursor-pointer"
               >
-                <span className="absolute inset-x-0 top-[4px] h-[2px] bg-[#2f2f2f]" />
+                <span
+                  className={cn(
+                    "absolute inset-x-0 top-[4px] h-[2px]",
+                    barColors.track,
+                  )}
+                />
                 {index === active && (
                   <span
-                    className="absolute inset-x-0 top-[4px] h-[2px] origin-left animate-bar-fill bg-[#cccccc] motion-reduce:animate-none"
+                    className={cn(
+                      "absolute inset-x-0 top-[4px] h-[2px] origin-left animate-bar-fill motion-reduce:animate-none",
+                      barColors.fill,
+                    )}
                     style={{ animationDuration: `${speed + delay}ms` }}
                   />
                 )}

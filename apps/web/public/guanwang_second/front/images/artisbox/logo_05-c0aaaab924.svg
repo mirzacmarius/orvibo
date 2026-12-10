@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <clipPath id="clip-Logo_05">
+      <rect width="120" height="120"/>
+    </clipPath>
+  </defs>
+  <g id="Logo_05" clip-path="url(#clip-Logo_05)">
+    <g id="Group_10" data-name="Group 10" transform="translate(35 32)">
+      <path id="矩形" d="M0,20.693,25.378,0,50.756,20.693V53.879H0Z" transform="translate(0 0)" fill="none" stroke="#f8d591" stroke-miterlimit="10" stroke-width="4"/>
+      <path id="Stroke_5" data-name="Stroke 5" d="M0,5.429a18.532,18.532,0,0,1,26.21,0" transform="translate(12.154 24.806)" fill="none" stroke="#f8d591" stroke-miterlimit="10" stroke-width="4"/>
+      <path id="Stroke_7" data-name="Stroke 7" d="M0,3.385a11.477,11.477,0,0,1,16.244,0" transform="translate(17.134 36.191)" fill="none" stroke="#f8d591" stroke-miterlimit="10" stroke-width="4"/>
+      <path id="Stroke_9" data-name="Stroke 9" d="M1.1,0V10.562" transform="translate(24.157 44.874)" fill="none" stroke="#f8d591" stroke-miterlimit="10" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

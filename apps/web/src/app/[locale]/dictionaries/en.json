@@ -105,6 +105,7 @@
     "mixpadMirror": "MixPad Mirror Smart Bathroom Mirror",
     "robotR2": "R2 Robot Vacuum & Mop",
     "artisbox": "ArtisBox Play HiFi Speaker",
+    "artisbox1": "ArtisBox 1 Wall Art Speaker",
     "xiaofang": "Xiaofang Smart Remote",
     "s30c": "S30c Smart Plug"
   },
@@ -929,6 +930,14 @@
       "title": "Smoke Alarm",
       "tabs": {
         "overview": "Overview"
+      },
+      "sections": {}
+    },
+    "artisbox_1": {
+      "title": "ArtisBox 1 Wall Art Speaker",
+      "tabs": {
+        "overview": "Overview",
+        "spec": "Specifications"
       },
       "sections": {}
     }

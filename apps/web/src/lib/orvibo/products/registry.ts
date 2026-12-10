@@ -1,4 +1,7 @@
 import { ProductSpecView } from "@/components/orvibo/product/ProductSpecView";
+import { Artisbox1Overview } from "@/components/orvibo/products/artisbox_1/Artisbox1Overview";
+import { Artisbox1Phone } from "@/components/orvibo/products/artisbox_1/Artisbox1Phone";
+import { Artisbox1Spec } from "@/components/orvibo/products/artisbox_1/Artisbox1Spec";
 import { ArtisboxPlayOverview } from "@/components/orvibo/products/artisbox_play/ArtisboxPlayOverview";
 import { ArtisboxPlaySpec } from "@/components/orvibo/products/artisbox_play/ArtisboxPlaySpec";
 import { BachOverview } from "@/components/orvibo/products/bach/BachOverview";
@@ -626,6 +629,18 @@ const definitions: ProductDefinition[] = [
     tabs: [{ id: "overview", label: "Overview" }],
     View: PhotoelectricAlarmOverview,
     PhoneView: PhotoelectricAlarmPhone,
+  },
+  {
+    slug: "artisbox_1",
+    title: "ArtisBox 1 Wall Art Speaker",
+    rootClass: "artisbox_1",
+    tabs: [
+      { id: "overview", label: "Overview" },
+      { id: "spec", label: "Specifications", segment: "spec" },
+    ],
+    View: Artisbox1Overview,
+    PhoneView: Artisbox1Phone,
+    segmentViews: { spec: Artisbox1Spec },
   },
 ];
 

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <clipPath id="clip-Logo_02">
+      <rect width="120" height="120"/>
+    </clipPath>
+  </defs>
+  <g id="Logo_02" clip-path="url(#clip-Logo_02)">
+    <g id="组_4658" data-name="组 4658" transform="translate(-913 -1272)">
+      <text id="Hi-Fi" transform="translate(973 1345)" fill="#f8d591" font-size="36" font-family="PingFang SC Heavy, PingFang SC, Helvetica Neue, Arial, sans-serif" text-anchor="middle"><tspan x="0" y="0">Hi-Fi</tspan></text>
+    </g>
+  </g>
+</svg>
