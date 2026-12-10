@@ -1,5 +1,73 @@
 import baseConfig from "@v1/ui/tailwind.config";
 import type { Config } from "tailwindcss";
+import plugin from "tailwindcss/plugin";
+
+/**
+ * The site's type roles and container, in the look of ORVIBO's global site
+ * (global.orvibo.com). Sizes are in px and vw, never rem: the root font size
+ * follows orvibo.com's rem layout (75–133px, see orvibo.css).
+ */
+const orviboSite = plugin(({ addComponents }) => {
+  const heading = {
+    fontWeight: "450",
+    textWrap: "balance",
+  };
+  addComponents({
+    ".ov-wrap": {
+      width: "100%",
+      maxWidth: "calc(1280px + 2 * var(--ov-pad))",
+      marginInline: "auto",
+      paddingInline: "var(--ov-pad)",
+    },
+    ".ov-display": {
+      ...heading,
+      fontSize: "clamp(40px, 5.4vw, 84px)",
+      letterSpacing: "-0.038em",
+      lineHeight: "1.02",
+    },
+    ".ov-h1": {
+      ...heading,
+      fontSize: "clamp(38px, 4.6vw, 68px)",
+      letterSpacing: "-0.036em",
+      lineHeight: "1.04",
+    },
+    ".ov-h2": {
+      ...heading,
+      fontSize: "clamp(32px, 3.6vw, 54px)",
+      letterSpacing: "-0.032em",
+      lineHeight: "1.06",
+    },
+    ".ov-h3": {
+      fontSize: "clamp(22px, 2vw, 28px)",
+      fontWeight: "500",
+      letterSpacing: "-0.022em",
+      lineHeight: "1.18",
+      textWrap: "balance",
+    },
+    ".ov-lead": {
+      fontSize: "clamp(17px, 1.45vw, 19.5px)",
+      lineHeight: "1.6",
+      textWrap: "pretty",
+    },
+    ".ov-eyebrow": {
+      display: "inline-flex",
+      alignItems: "center",
+      gap: "12px",
+      fontSize: "12px",
+      fontWeight: "600",
+      letterSpacing: "0.24em",
+      lineHeight: "1.4",
+      textTransform: "uppercase",
+      "&::before": {
+        content: '""',
+        flex: "none",
+        width: "28px",
+        height: "1px",
+        background: "#b8996a",
+      },
+    },
+  });
+});
 
 export default {
   content: ["./src/**/*.{ts,tsx}", "../../packages/ui/src/**/*.{ts,tsx}"],
@@ -7,6 +75,7 @@ export default {
   theme: {
     extend: {
       animation: {
+        "ov-settle": "ov-settle 10s cubic-bezier(0.2, 0.65, 0.2, 1) both",
         "mixpad-marquee": "mixpad-marquee 24s linear infinite",
         "bubble-ripple": "bubble-ripple 4s linear infinite",
         "bubble-ripple-wide": "bubble-ripple-wide 4s linear infinite",
@@ -32,8 +101,38 @@ export default {
           "link-active": "#005ec9",
           header: "#000000",
         },
+        // global.orvibo.com's palette (its site.css :root).
+        ov: {
+          ink: "#101214",
+          "ink-2": "#2a2e33",
+          muted: "#5f646a",
+          line: "#e2ded5",
+          "line-2": "#cfc9bd",
+          paper: "#f4f2ed",
+          card: "#fbfaf7",
+          soft: "#ebe8e1",
+          mist: "#f2f2f4",
+          tile: "#f5f5f7",
+          dark: "#0b0c0e",
+          "dark-2": "#141619",
+          "dark-3": "#1d2024",
+          on: "#f3f1ec",
+          "on-2": "#a4a9af",
+          gold: "#b8996a",
+          "gold-2": "#d9c39b",
+          "gold-ink": "#8a6d36",
+        },
       },
       fontFamily: {
+        ov: [
+          "var(--font-instrument)",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "Arial",
+          "sans-serif",
+        ],
         orvibo: [
           "var(--font-inter)",
           "PingFang SC",
@@ -130,13 +229,32 @@ export default {
           "0%": { opacity: "1", transform: "scale(0)" },
           "100%": { opacity: "0", transform: "scale(1)" },
         },
+        // A hero picture easing back from a slight zoom (global.orvibo.com's
+        // settle and hxkb).
+        "ov-settle": {
+          "0%": { transform: "scale(1.08)" },
+          "100%": { transform: "scale(1)" },
+        },
       },
       maxWidth: {
         orvibo: "1760px",
+        ov: "1280px",
+      },
+      borderRadius: {
+        ov: "14px",
+        "ov-lg": "22px",
+      },
+      boxShadow: {
+        "ov-lift": "0 18px 50px rgba(16, 18, 20, 0.09)",
+        "ov-panel": "0 30px 80px rgba(0, 0, 0, 0.28)",
+      },
+      transitionTimingFunction: {
+        ov: "cubic-bezier(0.2, 0.65, 0.2, 1)",
       },
       spacing: {
         "orvibo-header": "130px",
       },
     },
   },
+  plugins: [orviboSite],
 } satisfies Config;

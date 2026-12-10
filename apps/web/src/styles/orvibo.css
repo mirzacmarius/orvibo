@@ -33,6 +33,9 @@
 .orvibo-site {
   --orvibo-header-height: 130px;
   --orvibo-rem-scale: 75px;
+  /* The new look (global.orvibo.com): page gutter and header height. */
+  --ov-pad: clamp(20px, 4.4vw, 56px);
+  --ov-hdr: 76px;
   font-family: var(--font-inter), "PingFang SC", Helvetica, "Microsoft YaHei",
     sans-serif;
   font-weight: 500;
@@ -66,7 +69,8 @@
   }
 }
 
-.orvibo-site a {
+/* Links take their parent's colour unless a class gives them one (`:where` keeps this rule as weak as a tag). */
+:where(.orvibo-site) a {
   color: inherit;
   text-decoration: none;
 }
