@@ -107,11 +107,14 @@ function VideoPlate({
   className,
   videoClassName,
   src,
+  poster,
   title,
 }: {
   className: string;
   videoClassName?: string;
   src: string;
+  /** First frame, shown (and counted as the page's largest paint) while the film loads. */
+  poster?: string;
   title: string;
 }) {
   return (
@@ -119,6 +122,7 @@ function VideoPlate({
       <MarketingVideo
         bare
         className={cn("block h-full w-full object-cover", videoClassName)}
+        poster={poster}
         src={src}
         title={title}
       />
@@ -292,6 +296,7 @@ export function Mixpad7Overview({ copy, locale }: ProductViewProps) {
     <div id="overview" className="w-full bg-black">
       <VideoPlate
         className="h-[10rem]"
+        poster="/site/v/p/mixpad7-banner.webp"
         src={mixpad7Videos.hero}
         title={productTitle}
       />

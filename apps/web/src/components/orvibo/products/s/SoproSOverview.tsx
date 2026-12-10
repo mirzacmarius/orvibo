@@ -132,7 +132,8 @@ export function SoproSOverview({
         <div className="bg-black overflow-hidden relative w-full">
           <MarketingVideo
             bare
-            src="/orvibo/videos/s_banner.mp4"
+            poster="/site/v/p/s-banner.webp"
+            src="/site/v/p/s-banner.mp4"
             className="w-full aspect-[1920/900]"
           />
           <div className="pb-[0.96rem] absolute left-0 top-0 z-[10] flex flex-col justify-center items-center w-full h-full bg-black/20 text-white">

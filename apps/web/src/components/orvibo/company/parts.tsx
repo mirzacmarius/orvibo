@@ -500,7 +500,7 @@ export function Steps({
           className="flex flex-col gap-[8px] border-t border-ov-line-2 pt-[24px]"
           key={item.title}
         >
-          <span className="text-[14px] font-bold text-ov-gold">
+          <span className="text-[14px] font-bold text-ov-gold-ink">
             {String(index + 1).padStart(2, "0")}
           </span>
           <b className="text-[18px] font-semibold leading-[1.35]">

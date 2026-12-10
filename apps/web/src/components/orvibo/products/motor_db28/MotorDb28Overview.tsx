@@ -156,7 +156,7 @@ export function MotorDb28Overview({ locale, text, common }: ProductViewProps) {
           <div className="relative w-full">
             <MarketingVideo
               bare
-              src="/orvibo/videos/orvibo_db28_banner.mp4"
+              src="/site/v/p/db28-banner.mp4"
               className="relative w-full aspect-[1920/1080]"
             />
             <div className="absolute top-0 right-0 bottom-0 left-0 flex justify-center items-center bg-black/20">
