@@ -288,7 +288,7 @@ export function MixpadElfPhone({ locale, text, common }: ProductViewProps) {
           <div
             className="bg-center bg-no-repeat bg-cover absolute bottom-0 left-0 w-full h-[11.07rem]"
             style={bg(
-              "/guanwang_second/front/mobile/images/new/product/mixpad_elf/sec5-70965cd75e.gif",
+              "/guanwang_second/front/mobile/images/new/product/mixpad_elf/sec5-70965cd75e.webp",
             )}
           />
           <div className="absolute top-[5.53rem] left-0 z-[2] w-full">

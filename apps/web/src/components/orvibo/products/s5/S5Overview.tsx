@@ -224,7 +224,7 @@ export function S5Overview({ locale, text, common }: ProductViewProps) {
           <div
             className="bg-center mx-auto bg-no-repeat bg-cover w-[11.66rem] h-[10.8rem]"
             style={bg(
-              "/guanwang_second/front/images/products/s5/sec4-9f747998d3.gif",
+              "/guanwang_second/front/images/products/s5/sec4-9f747998d3.webp",
             )}
           />
           <ProductReveal className="mt-[-0.4rem] text-[0.3rem] leading-[0.55rem] text-white text-center font-normal">
