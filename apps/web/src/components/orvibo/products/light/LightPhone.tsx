@@ -140,9 +140,9 @@ export function LightPhone({ locale, text }: ProductViewProps) {
         <PhonePicture {...pic("p01")}>
           <div className="absolute top-[1.98rem] inset-x-[0.3rem] flex flex-col items-center">
             <div className="flex flex-wrap items-center justify-center gap-x-[0.16rem] gap-y-[0.1rem]">
-              <h1 className="text-[0.42rem] leading-[0.6rem] font-semibold text-white">
+              <h2 className="text-[0.42rem] leading-[0.6rem] font-semibold text-white">
                 {ts("sec1.title").replace("\n", " ")}
-              </h1>
+              </h2>
               <span className="rounded-full bg-[#9d8569] px-[0.2rem] text-[0.24rem] leading-[0.46rem] font-medium text-[#fffbed]">
                 {t("sec1.desc")}
               </span>

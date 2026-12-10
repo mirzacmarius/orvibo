@@ -317,7 +317,7 @@ export function Mixpad7Overview({ copy, locale }: ProductViewProps) {
             <div className="absolute top-0 right-[-2.65rem] h-[2.65rem] w-[5.3rem]">
               <Image
                 src={assetUrl(
-                  `${mixpad7ImageBase}/sec1_light_2-43fd6988bb.png`,
+                  `${mixpad7ImageBase}/sec1_light_2-43fd6988bb.webp`,
                 )}
                 alt=""
                 fill
@@ -377,7 +377,7 @@ export function Mixpad7Overview({ copy, locale }: ProductViewProps) {
 
       <section
         className="relative h-[10.8rem] w-full bg-cover bg-center bg-no-repeat"
-        style={bg("sec5-5e2a040615.png", locale)}
+        style={bg("sec5-5e2a040615.webp", locale)}
       >
         <InfoBlock
           className="absolute top-[2.14rem] left-[1.62rem] overflow-hidden"
@@ -427,7 +427,7 @@ export function Mixpad7Overview({ copy, locale }: ProductViewProps) {
 
       <section
         className="relative h-[11rem] w-full overflow-hidden bg-cover bg-center bg-no-repeat"
-        style={bg("sec7-6f6c0ffb5f.png", locale)}
+        style={bg("sec7-6f6c0ffb5f.webp", locale)}
       >
         <InfoBlock
           className="absolute top-[1.36rem] left-0 z-50 w-full overflow-hidden"
@@ -485,7 +485,7 @@ export function Mixpad7Overview({ copy, locale }: ProductViewProps) {
 
       <section
         className="relative h-[10rem] w-full bg-cover bg-center bg-no-repeat"
-        style={bg("sec9-ec5f114629.png", locale)}
+        style={bg("sec9-ec5f114629.webp", locale)}
       >
         <InfoBlock
           className="absolute top-[3.14rem] left-1/2 -translate-x-1/2 overflow-hidden"
@@ -564,7 +564,7 @@ export function Mixpad7Overview({ copy, locale }: ProductViewProps) {
               className="h-[4.21rem] w-full"
               label={extra.items?.product}
               locale={locale}
-              path="sec11_5-9898d3ddee.png"
+              path="sec11_5-9898d3ddee.webp"
             />
             <div className="mt-[0.15rem] flex justify-between">
               <RevealCard

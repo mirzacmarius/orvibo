@@ -20,6 +20,8 @@ import projectsEn from "@/app/[locale]/dictionaries/company/projects.en.json";
 import projectsRo from "@/app/[locale]/dictionaries/company/projects.ro.json";
 import solutionsEn from "@/app/[locale]/dictionaries/company/solutions.en.json";
 import solutionsRo from "@/app/[locale]/dictionaries/company/solutions.ro.json";
+import storeEn from "@/app/[locale]/dictionaries/company/store.en.json";
+import storeRo from "@/app/[locale]/dictionaries/company/store.ro.json";
 import supportEn from "@/app/[locale]/dictionaries/company/support.en.json";
 import supportRo from "@/app/[locale]/dictionaries/company/support.ro.json";
 import type { Locale } from "../i18n";
@@ -47,6 +49,7 @@ const COPY = {
   privacy: { en: privacyEn, ro: privacyRo satisfies typeof privacyEn },
   projects: { en: projectsEn, ro: projectsRo satisfies typeof projectsEn },
   solutions: { en: solutionsEn, ro: solutionsRo satisfies typeof solutionsEn },
+  store: { en: storeEn, ro: storeRo satisfies typeof storeEn },
   support: { en: supportEn, ro: supportRo satisfies typeof supportEn },
 } as const;
 

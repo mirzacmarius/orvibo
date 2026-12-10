@@ -73,9 +73,9 @@ export function CoAlarmPhone({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/images/products/sp20/bg_01-62cfceacad.webp",
           )}
         >
-          <h1 className="text-balance text-[0.44rem] leading-[1.3] font-medium">
+          <h2 className="text-balance text-[0.44rem] leading-[1.3] font-medium">
             {t("sec1.title")}
-          </h1>
+          </h2>
         </section>
         {/* the four questions, one photo band each */}
         <section>

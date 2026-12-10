@@ -24,9 +24,9 @@ export function SafepackagePhone({
             "/guanwang_second/front/mobile/images/details/safety/safety_bg_01-6a14241230.webp",
           )}
         >
-          <h1 className="px-[5%] mb-[0.5rem] pt-[0.8rem] font-semibold text-[0.384rem] text-balance">
+          <h2 className="px-[5%] mb-[0.5rem] pt-[0.8rem] font-semibold text-[0.384rem] text-balance">
             {t("suit_page.sf_title")}
-          </h1>
+          </h2>
           <div className="mx-auto w-full before:content-[''] before:table after:content-[''] after:table after:clear-both">
             <div className="float-left w-[33.3333%]">
               <div

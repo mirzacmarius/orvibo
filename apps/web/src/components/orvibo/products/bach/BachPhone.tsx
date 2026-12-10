@@ -112,9 +112,9 @@ export function BachPhone({ locale, text, common }: ProductViewProps) {
           <p className="absolute top-[1.93rem] inset-x-0 text-center text-[0.3rem] leading-[0.4rem] font-normal text-[#b9b9b9]">
             {t("m.subtitle")}
           </p>
-          <h1 className="absolute top-[2.58rem] inset-x-[0.5rem] text-center text-[0.42rem] leading-[0.62rem] font-normal text-balance text-[#beb4a1]">
+          <h2 className="absolute top-[2.58rem] inset-x-[0.5rem] text-center text-[0.42rem] leading-[0.62rem] font-normal text-balance text-[#beb4a1]">
             {t("banner.slogan")}
-          </h1>
+          </h2>
         </PhonePicture>
         {/* the seven tiles (Zigbee 3.0 keeps its words in the picture) */}
         <PhonePicture {...pic("p02")}>

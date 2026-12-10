@@ -17,9 +17,9 @@ export function WaterAlarmPhone({ locale, text, common }: ProductViewProps) {
               "/guanwang_second/front/mobile/images/details/sw20/bg_01-826463e082.webp",
             )}
           >
-            <h1 className="mb-[0.57rem] font-medium text-[0.384rem] text-[#333333]">
+            <h2 className="mb-[0.57rem] font-medium text-[0.384rem] text-[#333333]">
               {t("im_sec_1.im_sec_1")}
-            </h1>
+            </h2>
           </section>
           <section className="block text-[0.192rem]">
             <div

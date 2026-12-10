@@ -110,7 +110,7 @@ export async function HomesSolution({ locale }: { locale: Locale }) {
         />
         <ProductGrid
           detailsLabel={common.productDetails}
-          inquiryHref={inquiry}
+          inquiryHref={routes.quote}
           inquiryLabel={common.productInquiry}
           products={productCards(dict, locale, routes, pickProducts(PRODUCTS))}
         />

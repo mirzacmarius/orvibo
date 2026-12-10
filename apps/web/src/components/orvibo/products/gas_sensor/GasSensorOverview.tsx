@@ -53,9 +53,9 @@ export function GasSensorOverview({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/images/products/sg20/bg_01-82a2cfac19.webp",
           )}
         >
-          <h1 className="pt-[172px] text-center text-[42px] text-[#333333]">
+          <h2 className="pt-[172px] text-center text-[42px] text-[#333333]">
             {t("sec1.title")}
-          </h1>
+          </h2>
         </div>
         {/* sg20_sec2 */}
         <div

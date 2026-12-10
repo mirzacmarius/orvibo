@@ -93,13 +93,13 @@ export function CangqiongPhone({ locale, text }: ProductViewProps) {
         {/* hero: the name and its line over the ceiling */}
         <PhonePicture {...pic("p01")}>
           <div className="absolute top-[1.98rem] inset-x-[0.3rem] text-center text-white">
-            <h1 className="text-[0.46rem] leading-[0.66rem] font-semibold text-balance">
+            <h2 className="text-[0.46rem] leading-[0.66rem] font-semibold text-balance">
               {t("m.hero.name")}{" "}
               <span className="inline-block rounded-[0.1rem] border-[0.025rem] border-white px-[0.08rem] align-[0.06rem] text-[0.3rem] leading-[0.4rem] font-normal">
                 Pro
               </span>{" "}
               {t("m.hero.title")}
-            </h1>
+            </h2>
             <p className="mt-[0.16rem] text-[0.3rem] leading-[0.44rem] font-normal">
               {t("m.hero.desc")}
             </p>

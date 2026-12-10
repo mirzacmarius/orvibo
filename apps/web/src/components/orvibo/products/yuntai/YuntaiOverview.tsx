@@ -53,12 +53,12 @@ export function YuntaiOverview({ locale, text, common }: ProductViewProps) {
           )}
         >
           <div className="absolute top-[3.34rem] left-[2.98rem]">
-            <h1 className="flex items-center text-[0.48rem] leading-[1em] text-[#111111]">
+            <h2 className="flex items-center text-[0.48rem] leading-[1em] text-[#111111]">
               {t("w.title")}
               <span className="mx-[0.14rem] rounded-[0.08rem] border-[0.02rem] border-[#111111] px-[0.16rem] text-[0.33rem] tracking-[0.01rem]">
                 C1
               </span>
-            </h1>
+            </h2>
             <p className="mt-[0.11rem] ml-[0.02rem] text-[0.28rem] leading-[1em] text-[#2f2f2f]">
               {t("w.subtitle")}
             </p>

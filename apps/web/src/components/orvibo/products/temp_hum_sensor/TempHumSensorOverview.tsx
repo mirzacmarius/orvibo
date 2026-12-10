@@ -45,9 +45,9 @@ export function TempHumSensorOverview({
           )}
         >
           <div className="absolute top-[330px] left-[19.2708%] w-[600px]">
-            <h1 className="mb-[20px] text-[44px] text-[#333333]">
+            <h2 className="mb-[20px] text-[44px] text-[#333333]">
               {t("temp_sec_1.tit")}
-            </h1>
+            </h2>
             <p className="text-[18px] text-[#888888]">
               {t("temp_sec_1.fp_content")}
             </p>

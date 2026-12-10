@@ -57,7 +57,7 @@ export function Curtain3dOverview({ locale, text, common }: ProductViewProps) {
                 </div>
                 <Image
                   src={img(
-                    "/guanwang_second/front/images/new/products/curtain_3d/product-bb5952f1a2.png",
+                    "/guanwang_second/front/images/new/products/curtain_3d/product-bb5952f1a2.webp",
                   )}
                   alt=""
                   width={800}

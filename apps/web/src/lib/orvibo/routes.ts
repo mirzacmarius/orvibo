@@ -21,7 +21,10 @@ export interface OrviboRoutes {
   privacy: string;
   solutions: string;
   solution: (slug: SolutionPage) => string;
+  /** Where to buy: the quote list. */
   store: string;
+  /** The quote list with one product already in it. */
+  quote: (slug: string) => string;
   /** @deprecated orvibo.com/cn page; use aboutUs or contact. */
   about: (slug: string) => string;
   /** @deprecated orvibo.com/cn page; use partners. */
@@ -56,6 +59,8 @@ export function orviboRoutes(base: string): OrviboRoutes {
     solutions: `${base}/solutions`,
     solution: (slug) => `${base}/solutions/${slug}`,
     store: `${base}/store`,
+    quote: (slug) =>
+      `${base}/store?add=${encodeURIComponent(normalizeProductSlug(slug))}#lista`,
     about: (slug) => moved(`/about/${slug}`),
     cooperation: moved("/cooperation"),
     estateCooperation: moved("/cooperation/estate"),

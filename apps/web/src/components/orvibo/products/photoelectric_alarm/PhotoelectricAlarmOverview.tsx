@@ -61,9 +61,9 @@ export function PhotoelectricAlarmOverview({
             "/guanwang_second/front/images/products/sf20/bg_01-ffd5645af7.webp",
           )}
         >
-          <h1 className="pt-[215px] text-center text-[42px] text-[#333333]">
+          <h2 className="pt-[215px] text-center text-[42px] text-[#333333]">
             {t("sec1.title")}
-          </h1>
+          </h2>
         </div>
         {/* sf20_sec_2 */}
         <div

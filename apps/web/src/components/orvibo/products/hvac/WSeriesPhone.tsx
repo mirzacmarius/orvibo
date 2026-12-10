@@ -265,10 +265,10 @@ export function WSeriesPhone({
               <p className="text-[0.26rem] leading-[0.32rem] font-normal text-white">
                 {t("s1.name")}
               </p>
-              <h1 className="mt-[0.42rem] text-[0.5rem] leading-[0.72rem] font-medium tracking-[0.03em] text-balance text-[#e1e1e1]">
+              <h2 className="mt-[0.42rem] text-[0.5rem] leading-[0.72rem] font-medium tracking-[0.03em] text-balance text-[#e1e1e1]">
                 <span className="block">{t("s1.title1")}</span>
                 <span className="block">{t("s1.title2")}</span>
-              </h1>
+              </h2>
               <p className="mt-[0.36rem] flex flex-wrap justify-center gap-x-[0.16rem] text-[0.24rem] leading-[0.34rem] font-normal text-[#fbfbfb]">
                 <span>{t("s1.summer")}</span>
                 <span>

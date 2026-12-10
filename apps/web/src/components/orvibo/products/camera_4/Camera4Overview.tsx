@@ -42,14 +42,14 @@ export function Camera4Overview({ locale, text, common }: ProductViewProps) {
           )}
         >
           <div className="absolute top-[2.02rem] left-[2.7rem]">
-            <h1 className="w-fit text-[0.68rem] leading-[0.78rem] font-extrabold">
+            <h2 className="w-fit text-[0.68rem] leading-[0.78rem] font-extrabold">
               <span className={`block ${SHINE}`}>
                 {t("camera_banner.text")}
               </span>
               <span className={`block ${SHINE}`}>
                 {t("camera_banner.text2")}
               </span>
-            </h1>
+            </h2>
             <p className="mt-[0.29rem] text-[0.4rem] leading-[0.4rem] tracking-[0.02em] text-white">
               {t("camera_banner.banner_subtitle")}
               <span className="ml-[0.3rem]">{t("camera_banner.last")}</span>

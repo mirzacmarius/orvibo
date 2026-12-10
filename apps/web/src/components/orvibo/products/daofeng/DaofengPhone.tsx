@@ -110,9 +110,9 @@ export function DaofengPhone({ locale, text }: ProductViewProps) {
             {t("m.badge")}
           </span>
           <div className="absolute top-[1.84rem] inset-x-[0.4rem] flex flex-col items-center text-center">
-            <h1 className="bg-[image:linear-gradient(180deg,#d8c8bd,#8f786d)] bg-clip-text text-[0.66rem] leading-[0.96rem] font-semibold text-transparent">
+            <h2 className="bg-[image:linear-gradient(180deg,#d8c8bd,#8f786d)] bg-clip-text text-[0.66rem] leading-[0.96rem] font-semibold text-transparent">
               {t("m.name")}
-            </h1>
+            </h2>
             <p className="mt-[0.08rem] bg-[image:linear-gradient(180deg,#d2c3b9,#a08d82)] bg-clip-text text-[0.3rem] leading-[0.44rem] font-medium tracking-[0.02em] text-balance text-transparent">
               {t("daofeng_banner.banner_desc")}
             </p>

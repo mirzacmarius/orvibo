@@ -113,6 +113,7 @@ export function SiteShell({
               { href: routes.aboutUs, label: copy.footer.aboutOrvibo },
               { href: routes.news, label: copy.header.news },
               { href: routes.partners, label: copy.header.partner },
+              { href: routes.store, label: copy.footer.whereToBuy },
               { href: routes.contact, label: copy.footer.contact },
             ],
           },

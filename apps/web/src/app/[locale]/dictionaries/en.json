@@ -87,14 +87,6 @@
       },
       "title": "Products",
       "lead": "Smart panels, switches, lighting, curtains, security and whole-home automation from ORVIBO."
-    },
-    "store": {
-      "meta": {
-        "title": "Offline stores",
-        "description": "Find ORVIBO smart home experience stores and book a visit near you."
-      },
-      "title": "Offline stores",
-      "lead": "Visit an ORVIBO experience store to explore whole-home smart living."
     }
   },
   "products": {

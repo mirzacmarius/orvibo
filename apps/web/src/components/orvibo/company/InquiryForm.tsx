@@ -50,6 +50,13 @@ interface InquiryFormProps {
   defaultRemarks?: string;
   /** A level picker above the fields (the partner form). */
   extra?: { label: string; options: string[] };
+  /**
+   * Lines written into the message under `label` (the store's product
+   * list). While it has lines, "What do you need?" may stay empty.
+   */
+  attachment?: { label: string; lines: string[] };
+  /** Placeholder of "What do you need?" instead of the copy's. */
+  remarksPlaceholder?: string;
   className?: string;
 }
 
@@ -66,8 +73,13 @@ export function InquiryForm({
   defaultType = 0,
   defaultRemarks = "",
   extra,
+  attachment,
+  remarksPlaceholder,
   className,
 }: InquiryFormProps) {
+  const attached = attachment?.lines.length ? attachment : undefined;
+  const isRequired = (key: FieldKey, required: boolean) =>
+    required && !(key === "remarks" && attached);
   const id = useId();
   const formRef = useRef<HTMLFormElement>(null);
   const [errors, setErrors] = useState<Partial<Record<FieldKey, boolean>>>({});
@@ -96,7 +108,15 @@ export function InquiryForm({
         lines.push(`${copy.fields[key].label}: ${v[key].trim()}`);
     }
     if (type) lines.push(`${copy.fields.bussiness.label}: ${type}`);
-    lines.push("", v.remarks.trim(), "", fillCopy(copy.fromPage, { page }));
+    if (attached) {
+      lines.push(
+        "",
+        `${attached.label}:`,
+        ...attached.lines.map((l) => `- ${l}`),
+      );
+    }
+    if (v.remarks.trim()) lines.push("", v.remarks.trim());
+    lines.push("", fillCopy(copy.fromPage, { page }));
     return {
       subject: fillCopy(copy.mailSubject, { type: type || copy.title }),
       body: lines.join("\n"),
@@ -110,7 +130,8 @@ export function InquiryForm({
       if (!keys.includes(field.key)) continue;
       const value =
         field.key === "bussiness" && v.bussiness === "0" ? "" : v[field.key];
-      if (invalid(field.key, value, field.required)) next[field.key] = true;
+      if (invalid(field.key, value, isRequired(field.key, field.required)))
+        next[field.key] = true;
     }
     setErrors(next);
     const first = FIELDS.find((field) => next[field.key]);
@@ -207,7 +228,8 @@ export function InquiryForm({
         ) : null}
         <p className="mb-[20px] text-[14.5px] text-ov-muted">{copy.note}</p>
         <div className="grid grid-cols-2 gap-[14px] max-[760px]:grid-cols-1">
-          {FIELDS.map(({ key, required, full }) => {
+          {FIELDS.map(({ key, required: requiredByDefault, full }) => {
+            const required = isRequired(key, requiredByDefault);
             const field = copy.fields[key];
             const fieldId = `${id}-${key}`;
             const bad = Boolean(errors[key]);
@@ -221,7 +243,11 @@ export function InquiryForm({
               onInput: () =>
                 bad && setErrors((prev) => ({ ...prev, [key]: false })),
               placeholder:
-                "placeholder" in field ? field.placeholder : undefined,
+                key === "remarks" && remarksPlaceholder
+                  ? remarksPlaceholder
+                  : "placeholder" in field
+                    ? field.placeholder
+                    : undefined,
             };
             return (
               <div

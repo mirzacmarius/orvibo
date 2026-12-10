@@ -51,9 +51,9 @@ export function GasSensorPhone({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/images/products/sg20/bg_01-82a2cfac19.webp",
           )}
         >
-          <h1 className="text-balance text-[0.44rem] leading-[1.3] font-medium">
+          <h2 className="text-balance text-[0.44rem] leading-[1.3] font-medium">
             {t("sec1.title")}
-          </h1>
+          </h2>
         </section>
         {/* the gas explosion: words on a dark band, then the photo */}
         <section className="bg-[#352d24] pt-[0.8rem] text-center text-white">

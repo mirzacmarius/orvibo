@@ -158,9 +158,9 @@ export function SoproSPhone({ locale, text, base, common }: ProductViewProps) {
           style={bg(`${PIC}/banner-09d458eaa4.webp`)}
         >
           <div className="absolute left-0 bottom-[1.6rem] w-full px-[0.4rem] text-center text-white">
-            <h1 className="text-[0.5rem] leading-[0.64rem] font-normal text-balance">
+            <h2 className="text-[0.5rem] leading-[0.64rem] font-normal text-balance">
               {t("m.banner.title")}
-            </h1>
+            </h2>
             <p className="mt-[0.2rem] text-[0.28rem] leading-[0.4rem] font-light opacity-[0.59] tracking-[0.03rem] text-balance">
               {t("s_banner.video_title")}
             </p>

@@ -48,13 +48,13 @@ export function Artisbox1Phone({ locale, text, common }: ProductViewProps) {
             >
               {t("banner.slogan")}
             </p>
-            <h1 className="mt-[0.2rem] flex flex-wrap items-center justify-center text-[0.3rem] leading-[0.42rem] font-medium text-[#d9b675]">
+            <h2 className="mt-[0.2rem] flex flex-wrap items-center justify-center text-[0.3rem] leading-[0.42rem] font-medium text-[#d9b675]">
               ArtisBox
               <span className="mr-[0.1rem] ml-[0.08rem] inline-flex size-[0.3rem] items-center justify-center rounded-[0.05rem] border-[0.025rem] border-current text-[0.2rem] leading-none font-semibold">
                 1
               </span>
               {t("banner.name")}
-            </h1>
+            </h2>
           </div>
           <div
             role="img"

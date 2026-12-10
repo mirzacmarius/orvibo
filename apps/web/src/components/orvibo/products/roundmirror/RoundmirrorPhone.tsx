@@ -84,9 +84,9 @@ export function RoundmirrorPhone({ locale, text, common }: ProductViewProps) {
             aria-label={ts("alt.banner")}
             className="absolute inset-0"
           />
-          <h1 className="relative text-[0.56rem] leading-[0.7rem] font-bold">
+          <h2 className="relative text-[0.56rem] leading-[0.7rem] font-bold">
             {t("rm_sec1.rm1_text")}
-          </h1>
+          </h2>
           <p className="relative mt-[0.16rem] text-[0.24rem] leading-[0.38rem] font-normal">
             {t("rm_sec1.rm1_text2")}
           </p>

@@ -205,12 +205,12 @@ export function CurtainMotorPhone({ locale, text }: ProductViewProps) {
         {/* hero: the name and its Wi-Fi badge, the line, the voice caption and the phone's screen */}
         <PhonePicture {...pic("p01")}>
           <div className="absolute top-[2.12rem] inset-x-[0.3rem] text-center">
-            <h1 className="text-[0.42rem] leading-[0.6rem] font-semibold text-balance text-black">
+            <h2 className="text-[0.42rem] leading-[0.6rem] font-semibold text-balance text-black">
               {ts("motor_banner.banner_title")}{" "}
               <span className="ml-[0.04rem] inline-block rounded-full bg-black px-[0.13rem] align-[0.05rem] text-[0.22rem] leading-[0.36rem] font-semibold text-white">
                 {t("motor_banner.title_desc")}
               </span>
-            </h1>
+            </h2>
             <p className="mt-[0.18rem] text-[0.27rem] leading-[0.4rem] font-normal text-[#252d36]">
               {t("motor_banner.banner_desc")}
             </p>

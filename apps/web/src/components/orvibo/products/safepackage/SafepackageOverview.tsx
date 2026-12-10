@@ -88,9 +88,9 @@ export function SafepackageOverview({
           className="h-[897px] bg-center bg-no-repeat pt-[158px] text-center"
           style={bg("/html/images/products/suite/bg7.webp")}
         >
-          <h1 className="mb-[56px] text-[30px] text-white">
+          <h2 className="mb-[56px] text-[30px] text-white">
             {t("suit_page.sf_title")}
-          </h1>
+          </h2>
           <ul className="mx-auto flex w-[750px]">
             {KIT.map(([key, icon]) => (
               <li key={key} className="w-1/3">

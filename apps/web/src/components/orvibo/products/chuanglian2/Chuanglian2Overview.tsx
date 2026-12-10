@@ -23,9 +23,9 @@ export function Chuanglian2Overview({
           "/guanwang_second/front/images/new/products/chuanglian/2/bg1-8023289d8a.webp",
         )}
       >
-        <h1 className="pt-[210px] text-[#2f2f2f] font-normal text-[48px]">
+        <h2 className="pt-[210px] text-[#2f2f2f] font-normal text-[48px]">
           {t("sec1.sec1")}
-        </h1>
+        </h2>
         <h2 className="mt-[10px] text-[#2f2f2f] font-normal text-[30px] px-[20px] text-balance">
           {t("sec1.sec12")}
         </h2>

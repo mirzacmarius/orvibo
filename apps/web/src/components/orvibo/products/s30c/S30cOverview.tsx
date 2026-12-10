@@ -16,9 +16,9 @@ export function S30cOverview({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/images/new/products/s30c/s30c_sec1-58689390fb.webp",
           )}
         >
-          <h1 className="text-[0.36rem] leading-[1.6]">
+          <h2 className="text-[0.36rem] leading-[1.6]">
             {t("s30c_sec1.s30c_sec1")}
-          </h1>
+          </h2>
           <p className="text-[0.6rem] leading-[1.6] font-black">
             {t("s30c_sec1.s30c_sec12")}
           </p>

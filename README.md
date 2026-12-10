@@ -32,7 +32,7 @@ The site needs no environment variables to build or run. Optional ones, set in
 
 | Variable | Purpose |
 | --- | --- |
-| `NEXT_PUBLIC_ORVIBO_ASSETS_URL` | Public URL of the R2 media bucket. When set, images and videos load from it. |
+| `NEXT_PUBLIC_ORVIBO_ASSETS_URL` | Public URL of the R2 media bucket. When set, films (`.mp4`, …) load from it; pictures always come from the site itself. |
 | `ORVIBO_ASSETS_ORIGIN` | Same origin; Next.js rewrites media paths that are missing from `public/` to it. |
 | `NEXT_PUBLIC_OPENPANEL_CLIENT_ID` | OpenPanel client id. Analytics only loads when this is set. |
 
@@ -89,7 +89,12 @@ of its hosts (Marius's Mac and iMac), so each one needs that Bun, with a `bunx` 
 Most images and videos are committed under `apps/web/public` (about 360 MB). The
 same files, plus the videos over GitHub's 100 MB limit, are hosted on the
 Cloudflare R2 bucket `orvibo-assets`. In production `NEXT_PUBLIC_ORVIBO_ASSETS_URL`
-points image URLs at R2.
+points film URLs at R2 (free egress for the big files). Pictures are served by
+Vercel from `public/` on the site's own domain: the r2.dev address is rate
+limited (it answers 429 to bursts of parallel requests), speaks only HTTP/1.1
+and sends no cache headers. `next.config.mjs` gives the media folders a week of
+browser cache, and its rewrites fetch any file that is only on R2 (the films
+too large for git) through the site.
 
 The `orvibo:*` scripts in the root `package.json` manage this:
 

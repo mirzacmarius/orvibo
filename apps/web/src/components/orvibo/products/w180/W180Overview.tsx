@@ -316,9 +316,9 @@ export function W180Overview({ locale, text, common }: ProductViewProps) {
               <p className="rounded-full border border-[#8c8c8c] px-[0.3rem] text-[0.27rem] leading-[0.54rem] font-semibold text-[#b7b7b7]">
                 {t("s1.name")}
               </p>
-              <h1 className="mt-[0.3rem] text-[0.6rem] leading-[0.78rem] font-medium text-[#fcfcfc]">
+              <h2 className="mt-[0.3rem] text-[0.6rem] leading-[0.78rem] font-medium text-[#fcfcfc]">
                 {t("s1.title")}
-              </h1>
+              </h2>
               <p className="mt-[0.28rem] text-[0.25rem] leading-[0.36rem] text-[#b6b6b6]">
                 {t("s1.uses")}
               </p>

@@ -79,9 +79,9 @@ export function XiaofangOverview({ locale, text, common }: ProductViewProps) {
           style={bg("/orvibo/products/xiaofang/hero.webp")}
         >
           <div className="absolute bottom-[759px] left-1/2 ml-[-384px]">
-            <h1 className="max-w-[520px] text-[44px] leading-[1.25] text-white">
+            <h2 className="max-w-[520px] text-[44px] leading-[1.25] text-white">
               {t("xf_page.xf_page")}
-            </h1>
+            </h2>
             <div className="mt-[-2px] flex gap-x-[21px]">
               <Image
                 src={img("/orvibo/products/xiaofang/award-if.webp")}

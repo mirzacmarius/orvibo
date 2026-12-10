@@ -281,9 +281,9 @@ export function JidachengOverview({ locale, text, common }: ProductViewProps) {
             <p className="absolute top-[2.655rem] left-[3.47rem] -translate-y-1/2 whitespace-nowrap text-[0.12rem] leading-[0.16rem] font-medium text-[#848382]">
               {t("s1.by")}
             </p>
-            <h1 className="absolute top-[3.52rem] left-[2.75rem] whitespace-nowrap text-[0.62rem] leading-[0.76rem] font-medium text-[#cc4e01]">
+            <h2 className="absolute top-[3.52rem] left-[2.75rem] whitespace-nowrap text-[0.62rem] leading-[0.76rem] font-medium text-[#cc4e01]">
               {t("s1.title")}
-            </h1>
+            </h2>
             <p className="absolute top-[5.42rem] left-[2.79rem] w-[8.4rem] text-[0.28rem] leading-[0.4rem] font-normal text-[#a07253]">
               {t("s1.desc")}
             </p>

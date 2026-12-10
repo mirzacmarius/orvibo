@@ -240,10 +240,10 @@ export function WSeriesOverview({
               <p className="text-[0.3rem] leading-[0.4rem] font-medium text-[#f6efe9]">
                 {t("s1.name")}
               </p>
-              <h1 className="mt-[0.49rem] flex flex-wrap justify-center gap-x-[0.5rem] text-[0.6rem] leading-[0.76rem] font-semibold text-[#fbf3ec]">
+              <h2 className="mt-[0.49rem] flex flex-wrap justify-center gap-x-[0.5rem] text-[0.6rem] leading-[0.76rem] font-semibold text-[#fbf3ec]">
                 <span>{t("s1.title1")}</span>
                 <span>{t("s1.title2")}</span>
-              </h1>
+              </h2>
               <p className="mt-[0.47rem] flex flex-wrap justify-center gap-x-[0.36rem] text-[0.32rem] leading-[0.46rem] font-medium text-[#fbf3ec]">
                 <span>{t("s1.summer")}</span>
                 <span>{t("s1.winter")}</span>

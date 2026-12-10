@@ -149,14 +149,14 @@ export function ArtisboxPlayOverview({
           )}
         >
           <div className="absolute top-[1.68rem] left-[3.28rem]">
-            <h1
+            <h2
               className={cn("h-[1.58rem] w-[5.45rem]", PHOTO)}
               style={bg(
                 "/guanwang_second/front/images/products/artisbox_play/bg_logo-c358e96256.webp",
               )}
             >
               <span className="sr-only">{t("hero.title")}</span>
-            </h1>
+            </h2>
             <p
               className={cn("mt-[0.28rem] h-[0.78rem] w-[6.24rem]", PHOTO)}
               style={bg(

@@ -114,9 +114,9 @@ export function S3Phone({ locale, text, common }: ProductViewProps) {
         {/* hero: the name and the two lines over the floating spotlights */}
         <PhonePicture {...pic("p01")}>
           <div className="absolute top-[1.3rem] inset-x-[0.5rem] text-center text-[#241004]">
-            <h1 className="text-[0.26rem] leading-[0.36rem] font-medium">
+            <h2 className="text-[0.26rem] leading-[0.36rem] font-medium">
               {t("m.hero.name")}
-            </h1>
+            </h2>
             <p className="mt-[0.36rem] text-[0.42rem] leading-[0.64rem] font-normal">
               <span className="block text-balance font-semibold">
                 {t("m.hero.title")}

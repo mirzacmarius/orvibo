@@ -171,14 +171,14 @@ export function MixpadM2Phone({ locale, text, common }: ProductViewProps) {
       <div id="overview-phone" className="bg-black">
         {/* hero: the name over the panel */}
         <PhonePicture {...pic("p01")}>
-          <h1
+          <h2
             className={cn(
               "absolute top-[2.14rem] inset-x-[0.4rem] text-center text-[0.44rem] leading-[0.6rem] font-medium text-balance bg-[image:linear-gradient(90deg,#9775f8,#ad78f8)]",
               CLIP,
             )}
           >
             {ts("m2_banner.banner_title").replaceAll("\n", " ")}
-          </h1>
+          </h2>
           <p className="absolute top-[3.42rem] inset-x-[0.4rem] text-center text-[0.36rem] leading-[0.5rem] font-normal text-white text-balance">
             {t("m2_banner.banner_desc")}
           </p>

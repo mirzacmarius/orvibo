@@ -41,9 +41,9 @@ export function WaterAlarmOverview({ locale, text, common }: ProductViewProps) {
             "/guanwang_second/front/images/products/water/bg_01-2a90b1ca2a.webp",
           )}
         >
-          <h1 className="pt-[178px] text-center text-[42px] text-[#333333]">
+          <h2 className="pt-[178px] text-center text-[42px] text-[#333333]">
             {t("im_sec_1.im_sec_1")}
-          </h1>
+          </h2>
         </div>
         {/* im_sec2: the panel under the pointer shows in colour, without its veil */}
         <div className="relative flex h-[960px] overflow-hidden">

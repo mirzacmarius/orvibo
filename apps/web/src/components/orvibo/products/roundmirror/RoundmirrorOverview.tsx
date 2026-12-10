@@ -145,9 +145,9 @@ export function RoundmirrorOverview({
             aria-label={ts("alt.banner")}
             className="absolute inset-0"
           />
-          <h1 className="relative text-[0.6rem] leading-[0.72rem] font-bold">
+          <h2 className="relative text-[0.6rem] leading-[0.72rem] font-bold">
             {t("rm_sec1.rm1_text")}
-          </h1>
+          </h2>
           <p className="relative mt-[0.14rem] text-[0.24rem] leading-[0.32rem] font-normal">
             {t("rm_sec1.rm1_text2")}
           </p>

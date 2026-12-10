@@ -198,9 +198,9 @@ export function V5Phone({ locale, text }: ProductViewProps) {
                 V5
               </span>
             </p>
-            <h1 className="mt-[0.3rem] text-[0.58rem] leading-[0.84rem] font-semibold whitespace-pre-line">
+            <h2 className="mt-[0.3rem] text-[0.58rem] leading-[0.84rem] font-semibold whitespace-pre-line">
               <span className={GOLD}>{ts("m.hero.title")}</span>
-            </h1>
+            </h2>
             <p className="mt-[0.3rem] text-[0.19rem] leading-[0.3rem] font-normal text-[#bea78c]">
               {t("m.hero.features")}
             </p>

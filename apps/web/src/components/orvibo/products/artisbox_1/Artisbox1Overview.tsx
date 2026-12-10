@@ -71,13 +71,13 @@ export function Artisbox1Overview({ locale, text, common }: ProductViewProps) {
             >
               {t("banner.slogan")}
             </p>
-            <h1 className="mt-[0.38rem] flex items-center text-[0.3rem] leading-[0.42rem] font-medium text-[#d9b675]">
+            <h2 className="mt-[0.38rem] flex items-center text-[0.3rem] leading-[0.42rem] font-medium text-[#d9b675]">
               ArtisBox
               <span className="mr-[0.1rem] ml-[0.08rem] inline-flex size-[0.28rem] items-center justify-center rounded-[0.05rem] border-[0.025rem] border-current text-[0.19rem] leading-none font-semibold">
                 1
               </span>
               {t("banner.name")}
-            </h1>
+            </h2>
             <div
               role="img"
               aria-label={ts("alt.award_if")}

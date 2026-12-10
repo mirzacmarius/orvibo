@@ -16,7 +16,8 @@ interface ProductGridProps {
   products: ProductCardData[];
   detailsLabel: string;
   inquiryLabel: string;
-  inquiryHref: string;
+  /** One link for every card, or one per product (the store's quote list). */
+  inquiryHref: string | ((slug: string) => string);
 }
 
 /** Product cards: the cut-out on grey, the name, one line, and two buttons. */
@@ -78,7 +79,11 @@ export function ProductGrid({
                 </ButtonLink>
                 <ButtonLink
                   className="max-[760px]:min-h-[38px] max-[760px]:px-[14px] max-[760px]:text-[13.5px]"
-                  href={inquiryHref}
+                  href={
+                    typeof inquiryHref === "string"
+                      ? inquiryHref
+                      : inquiryHref(product.slug)
+                  }
                   size="sm"
                   variant="ink"
                 >

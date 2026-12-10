@@ -108,14 +108,14 @@ export function MixpadSOverview({ locale, text, common }: ProductViewProps) {
             fit={{ size: "cover", x: 50, y: 50 }}
             className="absolute inset-0 -z-10"
           />
-          <h1 className="absolute top-[1.36rem] left-[calc(50%-7rem)] text-left text-white">
+          <h2 className="absolute top-[1.36rem] left-[calc(50%-7rem)] text-left text-white">
             <span className="block text-[0.24rem] leading-[0.36rem] text-white/80">
               {t("sec1.subtitle")}
             </span>
             <span className="mt-[0.14rem] block text-[0.44rem] leading-[0.6rem] font-bold">
               {t("sec1.title")}
             </span>
-          </h1>
+          </h2>
         </section>
         {/* sec2: one switch in place of many devices */}
         <Banner
