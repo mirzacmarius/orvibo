@@ -39,7 +39,9 @@ async function main() {
     }
   }
 
-  console.log(JSON.stringify({ base, ok, failed, total: SAMPLE_PATHS.length }, null, 2));
+  console.log(
+    JSON.stringify({ base, ok, failed, total: SAMPLE_PATHS.length }, null, 2),
+  );
   if (failed > 0) process.exit(1);
 }
 

@@ -1,0 +1,9 @@
+# Bun's own tools. `bun fmt` formats like Prettier, which is also how Biome
+# formatted this repository.
+[fmt]
+ignorePatterns = [
+  # Media, vendor CSS and generated data the site serves as they are
+  "apps/web/public/",
+  # Kept word for word
+  "LICENSE.md",
+]

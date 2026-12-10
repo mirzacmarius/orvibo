@@ -17,9 +17,8 @@ function titleFromSlug(slug: string) {
 }
 
 export async function generateStaticParams() {
-  const { listProductSlugs, getProductDefinition } = await import(
-    "@/lib/orvibo/products/registry"
-  );
+  const { listProductSlugs, getProductDefinition } =
+    await import("@/lib/orvibo/products/registry");
   const params: { locale: string; slug: string; segment: string }[] = [];
 
   for (const locale of LOCALES) {

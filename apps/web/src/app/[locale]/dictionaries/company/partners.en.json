@@ -88,11 +88,7 @@
     "eyebrow": "Compare",
     "title": "What each level gets",
     "hint": "Swipe to compare the three levels",
-    "head": [
-      "Silver",
-      "Gold",
-      "Platinum"
-    ],
+    "head": ["Silver", "Gold", "Platinum"],
     "rows": [
       [
         "Monthly product purchase equivalent",
@@ -118,12 +114,7 @@
         "US$1,000/month, funded and placed by ORVIBO",
         "US$2,000/month, funded and placed by ORVIBO"
       ],
-      [
-        "AI-powered lead generation",
-        "–",
-        "Included",
-        "Included"
-      ],
+      ["AI-powered lead generation", "–", "Included", "Included"],
       [
         "Project and lead priority",
         "Non-exclusive partnership",
@@ -189,28 +180,21 @@
         "title": "Distributors",
         "text": "Carry the full ORVIBO line in your country, supply installers and dealers, and grow with the marketing and lead support of your partner level.",
         "alt": "Distributors",
-        "links": [
-          "Apply as a distributor"
-        ]
+        "links": ["Apply as a distributor"]
       },
       {
         "id": "integrators",
         "title": "Integrators & installers",
         "text": "Design and install complete systems for homes and projects, with datasheets, system design support and training for your team.",
         "alt": "Integrators & installers",
-        "links": [
-          "Apply as an installer or integrator"
-        ]
+        "links": ["Apply as an installer or integrator"]
       },
       {
         "id": "showrooms",
         "title": "Showrooms & dealers",
         "text": "Show the system to homeowners and designers, and hand projects to installers in your network.",
         "alt": "Showrooms & dealers",
-        "links": [
-          "Watch the showroom videos",
-          "Apply now"
-        ]
+        "links": ["Watch the showroom videos", "Apply now"]
       }
     ]
   },
@@ -266,11 +250,6 @@
   "whatsappHello": "Hello ORVIBO, I would like to discuss a partnership in my country.",
   "level": {
     "label": "Partner level",
-    "options": [
-      "No preference yet",
-      "Silver",
-      "Gold",
-      "Platinum"
-    ]
+    "options": ["No preference yet", "Silver", "Gold", "Platinum"]
   }
 }

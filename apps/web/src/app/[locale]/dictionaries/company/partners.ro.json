@@ -88,11 +88,7 @@
     "eyebrow": "Comparație",
     "title": "Ce primește fiecare nivel",
     "hint": "Glisează ca să compari cele trei niveluri",
-    "head": [
-      "Silver",
-      "Gold",
-      "Platinum"
-    ],
+    "head": ["Silver", "Gold", "Platinum"],
     "rows": [
       [
         "Echivalent lunar în achiziții de produse",
@@ -118,12 +114,7 @@
         "1.000 USD pe lună, finanțați și administrați de ORVIBO",
         "2.000 USD pe lună, finanțați și administrați de ORVIBO"
       ],
-      [
-        "Generare de clienți cu AI",
-        "–",
-        "Inclusă",
-        "Inclusă"
-      ],
+      ["Generare de clienți cu AI", "–", "Inclusă", "Inclusă"],
       [
         "Prioritate la proiecte și clienți",
         "Parteneriat fără exclusivitate",
@@ -189,28 +180,21 @@
         "title": "Distribuitori",
         "text": "Aduci toată gama ORVIBO în țara ta, aprovizionezi instalatori și dealeri și crești cu sprijinul de marketing și de clienți al nivelului tău de parteneriat.",
         "alt": "Distribuitori",
-        "links": [
-          "Aplică ca distribuitor"
-        ]
+        "links": ["Aplică ca distribuitor"]
       },
       {
         "id": "integrators",
         "title": "Integratori și instalatori",
         "text": "Proiectezi și instalezi sisteme complete pentru locuințe și proiecte, cu fișe tehnice, sprijin la proiectarea sistemului și instruire pentru echipa ta.",
         "alt": "Integratori și instalatori",
-        "links": [
-          "Aplică ca instalator sau integrator"
-        ]
+        "links": ["Aplică ca instalator sau integrator"]
       },
       {
         "id": "showrooms",
         "title": "Showroomuri și dealeri",
         "text": "Arăți sistemul proprietarilor de locuințe și designerilor și predai proiectele instalatorilor din rețeaua ta.",
         "alt": "Showroomuri și dealeri",
-        "links": [
-          "Vezi videoclipurile din showroomuri",
-          "Aplică acum"
-        ]
+        "links": ["Vezi videoclipurile din showroomuri", "Aplică acum"]
       }
     ]
   },
@@ -266,11 +250,6 @@
   "whatsappHello": "Bună ziua, echipa ORVIBO, aș vrea să discutăm despre un parteneriat în țara mea.",
   "level": {
     "label": "Nivel de parteneriat",
-    "options": [
-      "Încă nu știu",
-      "Silver",
-      "Gold",
-      "Platinum"
-    ]
+    "options": ["Încă nu știu", "Silver", "Gold", "Platinum"]
   }
 }

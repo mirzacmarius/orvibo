@@ -1,7 +1,12 @@
 import { readdir, stat } from "node:fs/promises";
 import path from "node:path";
 
-const PREFIXES = ["guanwang_second", "html", "orvibo", "8f4239b1vodgzp1251222210"];
+const PREFIXES = [
+  "guanwang_second",
+  "html",
+  "orvibo",
+  "8f4239b1vodgzp1251222210",
+];
 
 async function walkFiles(dir: string): Promise<string[]> {
   const entries = await readdir(dir, { withFileTypes: true });
@@ -37,7 +42,10 @@ async function main() {
     }
   }
 
-  const totalBytes = Object.values(prefixStats).reduce((s, p) => s + p.bytes, 0);
+  const totalBytes = Object.values(prefixStats).reduce(
+    (s, p) => s + p.bytes,
+    0,
+  );
 
   const report = {
     env: {

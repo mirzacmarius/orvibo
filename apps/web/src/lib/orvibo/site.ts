@@ -39,7 +39,10 @@ export function localeAlternateUrls(
 ): Record<string, string> {
   return {
     ...Object.fromEntries(
-      LOCALES.map((locale) => [LOCALE_LANG[locale], `${origin}/${locale}${path}`]),
+      LOCALES.map((locale) => [
+        LOCALE_LANG[locale],
+        `${origin}/${locale}${path}`,
+      ]),
     ),
     "x-default": `${origin}/${DEFAULT_LOCALE}${path}`,
   };
