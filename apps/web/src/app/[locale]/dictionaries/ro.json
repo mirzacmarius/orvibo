@@ -747,6 +747,14 @@
         "spec": "Specificații"
       },
       "sections": {}
+    },
+    "mixpad_s": {
+      "title": "Panou de control inteligent MixPad S",
+      "tabs": {
+        "overview": "Prezentare",
+        "spec": "Specificații"
+      },
+      "sections": {}
     }
   }
 }

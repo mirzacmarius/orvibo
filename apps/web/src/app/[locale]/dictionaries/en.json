@@ -747,6 +747,14 @@
         "spec": "Specifications"
       },
       "sections": {}
+    },
+    "mixpad_s": {
+      "title": "MixPad S Smart Control Panel",
+      "tabs": {
+        "overview": "Overview",
+        "spec": "Specifications"
+      },
+      "sections": {}
     }
   }
 }

@@ -40,6 +40,7 @@ const FAMILIES: Record<FamilyId, FamilyDefinition> = {
       "mixpad_x",
       "mixpad_m2",
       "mixpad_s_flagship",
+      "mixpad_s",
     ],
     thumb: "mixpad_7",
     scene: scene("b-mixpad10", "50% 42%"),

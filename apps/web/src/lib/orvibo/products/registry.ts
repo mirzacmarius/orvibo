@@ -56,6 +56,8 @@ import { MixpadM2Overview } from "@/components/orvibo/products/mixpad_m2/MixpadM
 import { MixpadM2Phone } from "@/components/orvibo/products/mixpad_m2/MixpadM2Phone";
 import { MixpadMirrorOverview } from "@/components/orvibo/products/mixpad_mirror/MixpadMirrorOverview";
 import { MixpadPlusOverview } from "@/components/orvibo/products/mixpad_plus/MixpadPlusOverview";
+import { MixpadSOverview } from "@/components/orvibo/products/mixpad_s/MixpadSOverview";
+import { MixpadSPhone } from "@/components/orvibo/products/mixpad_s/MixpadSPhone";
 import { MixpadS2Overview } from "@/components/orvibo/products/mixpad_s2/MixpadS2Overview";
 import { MixpadS2Spec } from "@/components/orvibo/products/mixpad_s2/MixpadS2Spec";
 import { MixpadSFlagshipOverview } from "@/components/orvibo/products/mixpad_s_flagship/MixpadSFlagshipOverview";
@@ -664,6 +666,18 @@ const definitions: ProductDefinition[] = [
     ],
     View: P20Overview,
     PhoneView: P20Phone,
+    segmentViews: { spec: ProductSpecView },
+  },
+  {
+    slug: "mixpad_s",
+    title: "MixPad S Smart Control Panel",
+    rootClass: "mixpad_s",
+    tabs: [
+      { id: "overview", label: "Overview" },
+      { id: "spec", label: "Specifications", segment: "spec" },
+    ],
+    View: MixpadSOverview,
+    PhoneView: MixpadSPhone,
     segmentViews: { spec: ProductSpecView },
   },
 ];

@@ -66,6 +66,7 @@ export const PRODUCT_SLUGS = [
   "artisbox_1",
   "roundmirror",
   "p20",
+  "mixpad_s",
 ] as const;
 
 export type ProductSlug = (typeof PRODUCT_SLUGS)[number];
