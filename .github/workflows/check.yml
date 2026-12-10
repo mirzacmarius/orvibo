@@ -5,12 +5,7 @@ on:
       - '**'
 jobs:
   check:
-    # The repository variable CI_RUNNER picks the machine (Settings > Secrets
-    # and variables > Actions > Variables), for example jog-8vcpu for an
-    # 8 vCPU Jog runner. Without it the job runs on GitHub's ubuntu-latest,
-    # which is free for this public repository. Delete the variable to move
-    # CI back at once if the other runner is down or out of credit.
-    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2

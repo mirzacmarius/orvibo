@@ -50,9 +50,18 @@ bun run typecheck                     # tsc in every package that has a typechec
 bunx turbo run build --filter=@v1/web # production build of the site
 ```
 
-The GitHub Action in `.github/workflows/check.yml` runs all three on every push.
-It runs on the machine named by the repository variable `CI_RUNNER` (for example
-`jog-8vcpu`), or on GitHub's free `ubuntu-latest` when that variable is not set.
+CI is [heavy](https://github.com/pnkfluffy/heavy) on Marius's Mac, as for devize. Every minute it
+tests each open pull request into `main` (merged into `main`) with the checks of `.ci/factory.json`
+(lint, typecheck, build), and posts the commit status `ci-cd/gate` on the PR's head. It runs only the
+PRs that Marius's login opened and pushed, never forks. Running it costs nothing, but it runs only while
+the Mac is awake: a `pending` that lasts means the Mac sleeps or is off.
+
+To make a Mac the CI machine, turn on Remote Login (System Settings → General → Sharing), then run
+`sh .ci/setup-mac.sh` from an up-to-date checkout of `main`. Run it again after `packageManager` in
+`package.json` moves to another Bun, since heavy runs only that exact Bun.
+
+Until the gate has passed on the Mac, the GitHub Action in `.github/workflows/check.yml` still runs the
+same three checks on every push.
 
 ## How the site is put together
 
