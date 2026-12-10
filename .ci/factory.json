@@ -23,11 +23,7 @@
       },
       {
         "id": "build",
-        "run": [
-          "sh",
-          "-c",
-          "bun install --frozen-lockfile && bun run ci:build"
-        ],
+        "run": ["bun", ".ci/build.ts"],
         "when": "always",
         "seconds": 120
       }

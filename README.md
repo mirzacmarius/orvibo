@@ -56,6 +56,12 @@ tests each open pull request into `main` (merged into `main`) with the checks of
 PRs that Marius's login opened and pushed, never forks. Running it costs nothing, but it runs only while
 the Mac is awake: a `pending` that lasts means the Mac sleeps or is off.
 
+The `build` check runs `.ci/build.ts`, which builds in a kept folder per host
+(`~/.cache/orvibo-ci/slot-0` and `slot-1`, about 1.5 GB each) so that Next's webpack cache from the
+previous build is warm. It copies only files whose content changed, and reinstalls `node_modules`
+whenever `bun.lock` or a `package.json` changed. Deleting that folder is always safe: the next build
+is just cold.
+
 To make a Mac the CI machine, turn on Remote Login (System Settings → General → Sharing), then run
 `sh .ci/setup-mac.sh` from an up-to-date checkout of `main`. Run it again after `packageManager` in
 `package.json` moves to another Bun, since heavy runs only that exact Bun. Heavy can send a check to any
