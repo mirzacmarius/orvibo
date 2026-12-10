@@ -1,0 +1,11 @@
+# heavy's PR gate copies a `git archive` of every tree it tests to its hosts,
+# once per check. No check reads these media files, yet they are 99% of the
+# tree (about 400 MB), so the archive leaves them out. Git clones, Vercel
+# deployments and the site still get every file.
+apps/web/public/**/*.mp4 export-ignore
+apps/web/public/**/*.webp export-ignore
+apps/web/public/**/*.gif export-ignore
+apps/web/public/**/*.png export-ignore
+apps/web/public/**/*.jpg export-ignore
+apps/web/public/**/*.jpeg export-ignore
+apps/web/public/**/*.svg export-ignore
