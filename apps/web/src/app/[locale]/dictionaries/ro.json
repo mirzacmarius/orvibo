@@ -820,6 +820,13 @@
         "overview": "Prezentare"
       },
       "sections": {}
+    },
+    "co_alarm": {
+      "title": "Detector de monoxid de carbon",
+      "tabs": {
+        "overview": "Prezentare"
+      },
+      "sections": {}
     }
   }
 }

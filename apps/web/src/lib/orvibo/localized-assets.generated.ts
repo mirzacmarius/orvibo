@@ -190,6 +190,7 @@ export const LOCALIZED_ASSETS: ReadonlySet<string> = new Set<string>([
   "/guanwang_second/front/images/products/s5/pic7-511176a497.webp",
   "/guanwang_second/front/images/products/se20/iphone6-f59b98b5fb.webp",
   "/guanwang_second/front/images/products/se20/iphone6_2-e09f662c85.webp",
+  "/guanwang_second/front/images/products/sp20/bg_09-5ef84f2a42.webp",
   "/guanwang_second/front/images/products/temp/iphone_1-b86a290ef1.webp",
   "/guanwang_second/front/images/products/temp/iphone_2-98670f8e10.webp",
   "/guanwang_second/front/images/products/temp/temp_img-4dfa44bbd5.webp",

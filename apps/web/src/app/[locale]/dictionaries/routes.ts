@@ -75,6 +75,7 @@ export const PRODUCT_SLUGS = [
   "w180",
   "w260",
   "w300",
+  "co_alarm",
 ] as const;
 
 export type ProductSlug = (typeof PRODUCT_SLUGS)[number];
@@ -414,5 +415,10 @@ export const I18N_SOURCE_ROUTES: I18nSourceRoute[] = [
     scope: "product",
     key: "w300",
     cn: "https://www.orvibo.com/cn/product/w300.html",
+  },
+  {
+    scope: "product",
+    key: "co_alarm",
+    cn: "https://www.orvibo.com/cn/product/co_alarm.html",
   },
 ];

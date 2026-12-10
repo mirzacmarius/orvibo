@@ -18,6 +18,8 @@ import { Chuanglian2Spec } from "@/components/orvibo/products/chuanglian2/Chuang
 import { ChuangliansmartOverview } from "@/components/orvibo/products/chuangliansmart/ChuangliansmartOverview";
 import { ChuangliansmartPhone } from "@/components/orvibo/products/chuangliansmart/ChuangliansmartPhone";
 import { ChuangliansmartSpec } from "@/components/orvibo/products/chuangliansmart/ChuangliansmartSpec";
+import { CoAlarmOverview } from "@/components/orvibo/products/co_alarm/CoAlarmOverview";
+import { CoAlarmPhone } from "@/components/orvibo/products/co_alarm/CoAlarmPhone";
 import { Curtain3dOverview } from "@/components/orvibo/products/curtain_3d/Curtain3dOverview";
 import { Curtain3dPhone } from "@/components/orvibo/products/curtain_3d/Curtain3dPhone";
 import { CurtainMotorOverview } from "@/components/orvibo/products/curtain_motor/CurtainMotorOverview";
@@ -596,6 +598,14 @@ const definitions: ProductDefinition[] = [
     tabs: [{ id: "overview", label: "Overview" }],
     View: W300Overview,
     PhoneView: W300Phone,
+  },
+  {
+    slug: "co_alarm",
+    title: "Carbon Monoxide Alarm",
+    rootClass: "co_alarm",
+    tabs: [{ id: "overview", label: "Overview" }],
+    View: CoAlarmOverview,
+    PhoneView: CoAlarmPhone,
   },
 ];
 
