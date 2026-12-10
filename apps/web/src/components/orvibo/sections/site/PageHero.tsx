@@ -82,7 +82,7 @@ export function PageHero({
         "pt-[clamp(56px,8vw,112px)]",
         image ? "pb-0" : "pb-[clamp(40px,5vw,72px)]",
         dark
-          ? "bg-[radial-gradient(70%_110%_at_88%_-10%,rgba(184,153,106,0.16)_0%,rgba(184,153,106,0)_60%),#0b0c0e] text-white"
+          ? "bg-ov-dark bg-[radial-gradient(70%_110%_at_88%_-10%,rgba(184,153,106,0.16)_0%,rgba(184,153,106,0)_60%)] text-white"
           : "text-ov-ink",
         className,
       )}
