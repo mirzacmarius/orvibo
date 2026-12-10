@@ -55,8 +55,8 @@ Git hooks come from `hk.pkl`, run by [hk](https://hk.jdx.dev): `brew install hk`
 commit stages and stages the fixes; the pre-push hook runs `bun run ci:checks`. Both take about a
 second. `hk check` and `hk fix` run the same steps by hand.
 
-CI is [heavy](https://github.com/pnkfluffy/heavy) on Marius's Mac, as for devize. Every minute it
-tests each open pull request into `main` (merged into `main`) with the checks of `.ci/factory.json`
+CI is [heavy](https://github.com/pnkfluffy/heavy) on Marius's Mac, as for devize. Every 20 s (as
+`.ci/setup-mac.sh` sets it up) it tests each open pull request into `main` (merged into `main`) with the checks of `.ci/factory.json`
 (`checks`: lint, typecheck and format; `build`), and posts the commit status `ci-cd/gate` on the PR's head. It runs only the
 PRs that Marius's login opened and pushed, never forks. Running it costs nothing, but it runs only while
 the Mac is awake: a `pending` that lasts means the Mac sleeps or is off.
