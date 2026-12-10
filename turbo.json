@@ -10,7 +10,8 @@
       "env": [
         "OPENPANEL_SECRET_KEY",
         "NEXT_PUBLIC_ORVIBO_ASSETS_URL",
-        "ORVIBO_ASSETS_ORIGIN"
+        "ORVIBO_ASSETS_ORIGIN",
+        "ORVIBO_TYPES_CHECKED"
       ],
       "inputs": ["$TURBO_DEFAULT$", ".env"],
       "dependsOn": ["^build"],

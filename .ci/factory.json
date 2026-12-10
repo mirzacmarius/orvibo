@@ -12,28 +12,14 @@
     "budgetSeconds": 300,
     "checks": [
       {
-        "id": "lint",
-        "run": ["sh", "-c", "bun install --frozen-lockfile && bun run lint"],
+        "id": "checks",
+        "run": ["sh", "-c", "bun install --frozen-lockfile && bun run ci:checks"],
         "when": "always",
-        "seconds": 40
-      },
-      {
-        "id": "typecheck",
-        "run": [
-          "sh",
-          "-c",
-          "bun install --frozen-lockfile && bun run typecheck"
-        ],
-        "when": "always",
-        "seconds": 60
+        "seconds": 30
       },
       {
         "id": "build",
-        "run": [
-          "sh",
-          "-c",
-          "bun install --frozen-lockfile && bunx turbo run build --filter=@v1/web"
-        ],
+        "run": ["sh", "-c", "bun install --frozen-lockfile && bun run ci:build"],
         "when": "always",
         "seconds": 120
       }

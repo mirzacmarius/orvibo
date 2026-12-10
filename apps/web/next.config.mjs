@@ -30,6 +30,12 @@ const SECURITY_HEADERS = [
 
 const nextConfig = {
   poweredByHeader: false,
+  typescript: {
+    // CI's build check runs `bun check` on the app right after `next build`,
+    // with the route types the build generates, so it sets this to skip
+    // next build's own, slower pass over the same files. Vercel still runs it.
+    ignoreBuildErrors: process.env.ORVIBO_TYPES_CHECKED === "1",
+  },
   images: {
     remotePatterns: assetsOrigin
       ? [

@@ -19,6 +19,8 @@
     "lint:repo": "bunx sherif@latest",
     "lint:repo:fix": "bunx sherif@latest --fix",
     "typecheck": "turbo typecheck",
+    "ci:checks": "bun run --parallel --no-exit-on-error lint typecheck",
+    "ci:build": "ORVIBO_TYPES_CHECKED=1 turbo run build --filter=@v1/web && bun run --cwd apps/web typecheck",
     "orvibo:upload-r2": "bun run --cwd apps/web orvibo:upload-r2",
     "orvibo:upload-r2:dry": "bun run --cwd apps/web orvibo:upload-r2:dry",
     "orvibo:r2-preflight": "bun run --cwd apps/web orvibo:r2-preflight",
