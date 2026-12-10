@@ -10,12 +10,14 @@ deploys. This file adds what an agent needs on top of that.
 - The other workspaces serve the site: `packages/ui` (shadcn/ui components and
   the Tailwind preset), `packages/analytics` with `packages/logger` (OpenPanel)
   and `tooling/typescript` (shared TypeScript configs).
-- Bun 1.3.14 is the package manager (`packageManager` in `package.json`). Do not use
-  npm, yarn or pnpm, and keep `bun.lock` in sync (`bun install`).
+- Bun 1.4.5 is the package manager (`packageManager` in `package.json`; the
+  `installCommand` in `apps/web/vercel.json` and `.github/workflows/check.yml` pin the
+  same version, and heavy's hosts need it installed). Do not use npm, yarn or pnpm,
+  and keep `bun.lock` in sync (`bun install`).
 
 ## Before you push
 
-Run the same checks as CI (`.github/workflows/check.yml`):
+Run the same checks as CI (`.ci/factory.json`):
 
 ```bash
 bun install --frozen-lockfile
@@ -23,6 +25,11 @@ bun run lint
 bun run typecheck
 bunx turbo run build --filter=@v1/web
 ```
+
+CI is heavy on Marius's Mac (see README, "Checks"): it runs the checks of `.ci/factory.json` on each
+open PR into `main` and posts the commit status `ci-cd/gate`. Read it with
+`gh api repos/mirzacmarius/orvibo/commits/<sha>/status`. A new check goes in `.ci/factory.json`. A
+`pending` that lasts means the Mac is asleep or off: say so instead of waiting.
 
 The web build needs no environment variables. If `tsc` reports missing modules
 under `apps/web/.next/types` after you delete a route, remove `apps/web/.next`

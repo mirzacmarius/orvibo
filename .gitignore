@@ -43,6 +43,9 @@ yarn-error.log*
 # turbo
 .turbo
 
+# heavy's notes in its CI copies of the repository (.ci/factory.json)
+.heavy
+
 # Storybook
 storybook-static
 tailwind.css
