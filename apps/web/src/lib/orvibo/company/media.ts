@@ -1,4 +1,4 @@
-import type { SiteImage } from "@/lib/orvibo/siteMedia";
+import { type SceneName, type SiteImage, scene } from "@/lib/orvibo/siteMedia";
 
 /**
  * Photographs of the company pages (About, Solutions, Projects, News…), from
@@ -68,6 +68,31 @@ const IMAGES = {
 >;
 
 export type CompanyImageName = keyof typeof IMAGES;
+
+/** Photographs of the new look (`public/site/s/`) that the company copy names as `s/<name>`. */
+const SCENE_NAMES = [
+  "dev-tower",
+  "hotel-room",
+  "living-panel",
+  "panels-wall",
+] as const satisfies readonly SceneName[];
+
+function isCompanyImage(name: string): name is CompanyImageName {
+  return name in IMAGES;
+}
+
+/**
+ * A photograph named in the company copy (`cases/…`, `p/…` or `s/…`), from
+ * `public/site/c/` or, for the shared scenes, `public/site/s/`.
+ */
+export function copyImage(name: string, position?: string): SiteImage {
+  if (isCompanyImage(name)) return companyImage(name, position);
+  const scn = name.replace(/^s\//, "");
+  if ((SCENE_NAMES as readonly string[]).includes(scn)) {
+    return scene(scn as SceneName, position);
+  }
+  throw new Error(`Unknown company image: ${name}`);
+}
 
 /** A company-page photograph (`public/site/c/<name>.webp`) with its `srcSet`. */
 export function companyImage(

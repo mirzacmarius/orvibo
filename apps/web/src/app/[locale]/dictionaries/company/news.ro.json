@@ -1,0 +1,655 @@
+{
+  "meta": {
+    "title": "Știri ORVIBO și ghiduri pentru casa inteligentă",
+    "description": "Știri ORVIBO și ghiduri practice despre sistemele smart home pentru distribuitori, instalatori, dezvoltatori imobiliari și hoteluri."
+  },
+  "hero": {
+    "eyebrow": "Noutăți",
+    "title": "Știri și ghiduri",
+    "lead": "Știri ORVIBO și ghiduri practice pentru distribuitori, instalatori, dezvoltatori și hoteluri."
+  },
+  "more": "Citește articolul",
+  "items": [
+    {
+      "alt": "Noul site ORVIBO pe un laptop și două telefoane, în engleză și spaniolă",
+      "kind": "Știri despre companie",
+      "title": "ORVIBO lansează un nou site global, în patru limbi",
+      "summary": "global.orvibo.com prezintă acum sistemele smart home ORVIBO, proiectele instalate și Programul global de parteneriat în engleză, spaniolă, portugheză și arabă.",
+      "slug": "new-global-website",
+      "image": "s/news-site",
+      "datetime": "2026-11-25"
+    },
+    {
+      "alt": "Panouri și întrerupătoare ORVIBO",
+      "kind": "Știri despre companie",
+      "title": "Programul global de parteneriat ORVIBO: niveluri, sprijin și cum aplici",
+      "summary": "Distribuitorii, integratorii și instalatorii pot aplica online la Programul global de parteneriat ORVIBO. Ce primesc partenerii Silver, Gold și Platinum.",
+      "slug": "global-partner-program",
+      "image": "s/panels-wall",
+      "datetime": "2026-11-25"
+    },
+    {
+      "alt": "Cameră de hotel cu iluminat și draperii inteligente",
+      "kind": "Ghid",
+      "title": "Controlul camerelor de hotel: ce planifici înainte să alegi un sistem",
+      "summary": "Controlul camerelor pentru hoteluri și apartamente în regim hotelier: scene, draperii, aer condiționat, economie de energie în camerele goale, legătura cu PMS și camera de probă.",
+      "slug": "hotel-guest-room-control",
+      "image": "s/hotel-room",
+      "datetime": "2026-11-25"
+    },
+    {
+      "alt": "Turnuri rezidențiale la apus",
+      "kind": "Ghid",
+      "title": "Apartamente inteligente: ghid de planificare pentru dezvoltatori imobiliari",
+      "summary": "Cum planifică dezvoltatorii sisteme smart home pentru sute de apartamente: un pachet pe tip de apartament, cablarea din faza de proiect, un apartament de prezentare, predarea și service‑ul.",
+      "slug": "smart-apartments-developer-guide",
+      "image": "s/dev-tower",
+      "datetime": "2026-11-25"
+    },
+    {
+      "alt": "Interfața MixPad cu vremea, luminile, draperiile și aerul condiționat",
+      "kind": "Ghid",
+      "title": "Cum alegi un panou de control pentru casa inteligentă",
+      "summary": "Dimensiunea ecranului, circuitele de iluminat, capacitatea hubului și vocea: ce verifici când alegi un panou de control smart home, cu gama ORVIBO MixPad ca exemplu.",
+      "slug": "how-to-choose-a-smart-home-control-panel",
+      "image": "s/panels-navy",
+      "datetime": "2026-11-25"
+    },
+    {
+      "alt": "Machetă a unei case cu toate camerele conectate",
+      "kind": "Ghid",
+      "title": "Zigbee, Wi‑Fi sau cablat: cum alegi rețeaua unei case inteligente",
+      "summary": "Cum se compară Zigbee, Wi‑Fi și sistemele cablate pe magistrală pentru o instalație în toată casa și cum folosește ORVIBO Zigbee 3.0, cu hubul în panoul MixPad.",
+      "slug": "zigbee-vs-wifi-smart-home",
+      "image": "s/house-model-c",
+      "datetime": "2026-11-25"
+    }
+  ],
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Planifici un proiect?",
+    "lead": "Spune‑ne la ce lucrezi și îți răspundem în cel mult o zi lucrătoare.",
+    "cta": "Vorbește cu echipa noastră"
+  },
+  "tocLabel": "În acest articol",
+  "cta": {
+    "title": "Vorbește cu echipa noastră",
+    "text": "Spune‑ne numărul de camere sau de apartamente, termenul sau întrebarea ta. Dacă ai planuri, echipa noastră revine prin e‑mail. Răspundem în cel mult o zi lucrătoare.",
+    "button": "Trimite o cerere"
+  },
+  "related": {
+    "eyebrow": "Știri și ghiduri",
+    "title": "Mai multe de la ORVIBO",
+    "link": "Toate știrile"
+  },
+  "articles": {
+    "new-global-website": {
+      "meta": {
+        "title": "ORVIBO lansează un nou site global, în patru limbi",
+        "description": "global.orvibo.com prezintă acum sistemele smart home ORVIBO, proiectele instalate și Programul global de parteneriat în engleză, spaniolă, portugheză și arabă."
+      },
+      "title": "ORVIBO lansează un nou site global, în patru limbi",
+      "lead": "Pe 24 noiembrie 2026, ORVIBO a mutat global.orvibo.com pe un site nou. Este scris pentru oamenii cu care ORVIBO lucrează în afara Chinei: distribuitori, instalatori, dezvoltatori imobiliari, hoteluri și proprietarii de locuințe pe care îi servesc.",
+      "cover": {
+        "alt": "Noul site ORVIBO pe un laptop și două telefoane, în engleză și spaniolă",
+        "caption": "",
+        "image": "s/news-site"
+      },
+      "body": [
+        {
+          "h2": "Ce cuprinde site‑ul",
+          "id": "ce-cuprinde-site-ul"
+        },
+        {
+          "p": "Site‑ul e organizat în jurul celor trei locuri în care se instalează sistemele ORVIBO: [case și vile](/solutions/homes/), [ansambluri de apartamente](/solutions/developers/) și [hoteluri și apartamente în regim hotelier](/solutions/hospitality/). Fiecare pagină de soluție explică ce intră într‑un proiect, cum decurge de la plan la predare și ce produse se folosesc."
+        },
+        {
+          "ul": [
+            "[Produse](/products/): 36 de produse în șapte familii, de la panourile de control MixPad și întrerupătoarele inteligente la iluminat, motoare pentru draperii, încuietori, senzori și climatizare, fiecare cu specificațiile principale.",
+            "[Proiecte](/projects/): proiecte instalate, cu orașul și amploarea lor, precum PiCity High Park din Ho Chi Minh City (900 de apartamente), The Harmony din Dubai (113 apartamente) și Trembesi Hotel din BSD City, Indonezia.",
+            "[Programul de parteneriat](/partners/): nivelurile Silver, Gold și Platinum pentru distribuitori, integratori și instalatori, ce include fiecare nivel și un formular de aplicare.",
+            "[Suport](/support/): întrebări frecvente, aplicația ORVIBO Home pentru iOS și Android și un traseu către service‑ul post‑vânzare."
+          ]
+        },
+        {
+          "h2": "Patru limbi",
+          "id": "patru-limbi"
+        },
+        {
+          "p": "Site‑ul principal și lista de știri sunt disponibile în engleză, [spaniolă](/es/), [portugheză](/pt/) și [arabă](/ar/), cu o așezare de la dreapta la stânga pentru arabă. Articolele se publică în engleză; dintr‑un articol, alegerea altei limbi deschide lista de știri în limba respectivă."
+        },
+        {
+          "h2": "Cererile ajung la echipa potrivită",
+          "id": "cererile-ajung-la-echipa-potrivita"
+        },
+        {
+          "p": "Cererile trimise de pe site ajung la echipa internațională ORVIBO, care răspunde în cel mult o zi lucrătoare. Proprietarii de locuințe sunt puși în legătură cu un partener local care instalează și întreține sistemul în orașul lor. Firmele care vor să vândă sau să instaleze ORVIBO pot aplica pe [pagina programului de parteneriat](/partners/#apply)."
+        },
+        {
+          "h2": "Linkurile vechi funcționează în continuare",
+          "id": "linkurile-vechi-functioneaza-in-continuare"
+        },
+        {
+          "p": "Adresele de pe vechiul site internațional, de pildă vechile pagini de produs și de contact, deschid acum pagina corespunzătoare de pe site‑ul nou."
+        },
+        {
+          "p": "Pentru întrebări despre un proiect sau despre site, scrie la [sales@orvibo.com](mailto:sales@orvibo.com)."
+        }
+      ]
+    },
+    "global-partner-program": {
+      "meta": {
+        "title": "Programul global de parteneriat ORVIBO: niveluri și cum aplici",
+        "description": "Distribuitorii, integratorii și instalatorii pot aplica online la Programul global de parteneriat ORVIBO. Ce primesc partenerii Silver, Gold și Platinum."
+      },
+      "title": "Programul global de parteneriat ORVIBO: niveluri, sprijin și cum aplici",
+      "lead": "În afara Chinei, sistemele ORVIBO sunt vândute și instalate de parteneri locali. Programul global de parteneriat stabilește ce primește un partener la fiecare nivel și cum se poate alătura o firmă.",
+      "cover": {
+        "alt": "Panouri și întrerupătoare ORVIBO",
+        "caption": "",
+        "image": "s/panels-wall"
+      },
+      "body": [
+        {
+          "h2": "Cui se adresează",
+          "id": "cui-se-adreseaza"
+        },
+        {
+          "p": "Distribuitorilor, integratorilor de sisteme, instalatorilor și showroomurilor care vând sau instalează proiecte smart home, electrice, de securitate sau de amenajare interioară. Partenerii aduc gama ORVIBO pe piața lor, proiectează și instalează sisteme pentru locuințe și proiecte și asigură service la fața locului."
+        },
+        {
+          "h2": "Trei niveluri",
+          "id": "trei-niveluri"
+        },
+        {
+          "p": "Nivelurile urmează achizițiile lunare de produse, socotite în dolari americani și evaluate pe trimestru calendaristic. Niciun nivel nu oferă exclusivitate."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Silver",
+              "Gold",
+              "Platinum"
+            ],
+            "rows": [
+              [
+                "Echivalent lunar în achiziții",
+                "De la 10.000 USD",
+                "De la 30.000 USD",
+                "De la 60.000 USD"
+              ],
+              [
+                "Site local",
+                "Site din șablon",
+                "Site făcut pentru afacerea locală",
+                "Site făcut pentru afacerea regională"
+              ],
+              [
+                "Publicitate finanțată și administrată de ORVIBO",
+                "Fără buget lunar fix",
+                "1.000 USD pe lună",
+                "2.000 USD pe lună"
+              ],
+              [
+                "Proiecte și clienți",
+                "Contacte de clienți transmise de ORVIBO",
+                "Prioritate în orașul convenit",
+                "Prioritate în regiunea convenită"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Comparația completă, cu condițiile de preț și stimulentele de creștere, se află în secțiunea [niveluri de parteneriat](/partners/#levels) a paginii programului. Sprijinul, limbile site‑ului, calendarul publicității și repartizarea clienților urmează contractul scris; numărul de clienți potențiali și vânzările nu sunt garantate."
+        },
+        {
+          "h2": "Inclus la fiecare nivel",
+          "id": "inclus-la-fiecare-nivel"
+        },
+        {
+          "ul": [
+            "Instruire despre produse, vânzare și instalare pentru echipa partenerului și ingineri la care poate apela în timpul unui proiect.",
+            "Proiectarea sistemului pentru proiecte: de la planul locuinței la o listă de dispozitive pe care partenerul o poate oferta.",
+            "Materiale de marketing ale brandului și resurse pentru campanii.",
+            "Comenzi, livrări, documentație tehnică și tichete de service post‑vânzare în [ORVIBO Partner Hub](https://orvibopartner.com/)."
+          ]
+        },
+        {
+          "h2": "Cum aplici",
+          "id": "cum-aplici"
+        },
+        {
+          "ol": [
+            "Trimite [formularul de aplicare](/partners/#apply), cu țara ta, clienții pe care îi servești și produsele pe care le vinzi azi.",
+            "O discuție cu echipa internațională ORVIBO, ca să analizăm piața ta și să stabilim un plan de parteneriat.",
+            "Mostre și instruire, ca echipa ta să încerce produsele și să învețe să le vândă și să le instaleze.",
+            "Lansarea: prima comandă, site‑ul local și campaniile, în funcție de nivelul de parteneriat."
+          ]
+        },
+        {
+          "p": "Întrebările despre program pot ajunge și la [sales@orvibo.com](mailto:sales@orvibo.com)."
+        }
+      ]
+    },
+    "hotel-guest-room-control": {
+      "meta": {
+        "title": "Controlul camerelor de hotel: ce planifici | ORVIBO",
+        "description": "Controlul camerelor pentru hoteluri și apartamente în regim hotelier: scene, draperii, aer condiționat, economie de energie în camerele goale, legătura cu PMS și camera de probă."
+      },
+      "title": "Controlul camerelor de hotel: ce planifici înainte să alegi un sistem",
+      "lead": "O cameră de hotel trebuie să fie limpede pentru un oaspete care o vede prima dată, târziu în noapte, și ușor de administrat pentru personalul care are grijă de sute de camere. Controlul camerelor, numit adesea sistem de management al camerelor (GRMS), trebuie să le servească pe amândouă.",
+      "cover": {
+        "alt": "Cameră de hotel cu iluminat și draperii inteligente",
+        "caption": "",
+        "image": "s/hotel-room"
+      },
+      "body": [
+        {
+          "h2": "De ce are nevoie oaspetele",
+          "id": "de-ce-are-nevoie-oaspetele"
+        },
+        {
+          "ul": [
+            "Un panou lângă ușă și unul lângă pat, cu aceeași așezare în fiecare cameră.",
+            "Câteva scene clare, precum Bun venit, Somn și Lectură, plus o comandă care stinge toate luminile.",
+            "Draperiile și aerul condiționat la îndemână din pat.",
+            "Etichete în limbile pe care le citesc oaspeții hotelului."
+          ]
+        },
+        {
+          "p": "[Panourile MixPad](/products/#panels) ORVIBO comandă scene, lumini, [motoare pentru draperii](/products/g1-curtain-motor/) și aerul condiționat de pe un singur ecran. Pe întrerupătoarele [MixSwitch](/products/mixswitch-gauss-ii/), fiecare tastă poate comanda o singură lumină, un grup sau o scenă întreagă."
+        },
+        {
+          "h2": "De ce are nevoie hotelul",
+          "id": "de-ce-are-nevoie-hotelul"
+        },
+        {
+          "p": "Pentru proiectele hoteliere confirmate, ORVIBO dezvoltă împreună cu echipa hotelului funcțiile de care are nevoie proprietatea:"
+        },
+        {
+          "ul": [
+            "Integrare cu PMS‑ul hotelului pentru check‑in, check‑out și starea camerei.",
+            "Starea Nu deranjați și Curățenie, direct de pe panoul din cameră.",
+            "Economie de energie când camera e goală: luminile și aerul condiționat se opresc.",
+            "Un panou de bord pentru personal, cu camerele, dispozitivele și alertele.",
+            "Ecrane și scene ale panourilor cu brandul hotelului.",
+            "Legături cu sistemele existente de climatizare, control acces și management al clădirii."
+          ]
+        },
+        {
+          "h2": "Construcție nouă sau renovare",
+          "id": "constructie-noua-sau-renovare"
+        },
+        {
+          "p": "Într‑o clădire nouă, marchează pe planurile electrice pozițiile panourilor, nulul și prizele de la casetele draperiilor. La o renovare, dispozitivele wireless te scutesc de spart pereți: întrerupătoarele și panourile intră în dozele obișnuite și comunică prin Zigbee, iar încuietorile și senzorii nu au nevoie de cabluri noi. Motoarele de draperii au nevoie de o priză la caseta draperiei, așa că verifică instalația și casetele existente înainte să alegi dispozitivele."
+        },
+        {
+          "h2": "Începe cu o cameră de probă",
+          "id": "incepe-cu-o-camera-de-proba"
+        },
+        {
+          "p": "Echipează mai întâi o singură cameră și las‑o o săptămână personalului și câtorva oaspeți. Ajustează numele scenelor, etichetele butoanelor și temperaturile implicite, apoi extinde etaj cu etaj. Tot în camera de probă învață sistemul personalul de curățenie și cel de întreținere."
+        },
+        {
+          "h2": "Apartamente în regim hotelier",
+          "id": "apartamente-in-regim-hotelier"
+        },
+        {
+          "p": "Apartamentele în regim hotelier sunt la jumătatea drumului dintre hotel și casă. Oaspeții stau mai mult și folosesc mai mult din sistem, așa că echipamentul din apartament seamănă mai mult cu un pachet de apartament, în timp ce operatorul are în continuare nevoie de starea camerei și de economie de energie între sejururi. Pagina [ansambluri de apartamente](/solutions/developers/) descrie pachetul pe tip de apartament."
+        },
+        {
+          "h2": "O referință hotelieră",
+          "id": "o-referinta-hoteliera"
+        },
+        {
+          "p": "[Trembesi Hotel](/projects/#trembesi) din BSD City, Indonezia, folosește panouri MixPad, draperii motorizate și iluminat inteligent în camere și în spațiile comune."
+        },
+        {
+          "figure": {
+            "alt": "Cameră la Trembesi Hotel, BSD City, Indonezia",
+            "caption": "Cameră la Trembesi Hotel, BSD City, Indonezia",
+            "image": "cases/caso-trembesi-1"
+          }
+        },
+        {
+          "p": "Ca să discuți un proiect de hotel sau de apartamente în regim hotelier, folosește [pagina soluțiilor pentru hoteluri](/solutions/hospitality/) sau trimite numărul de camere și planurile la [sales@orvibo.com](mailto:sales@orvibo.com)."
+        }
+      ]
+    },
+    "smart-apartments-developer-guide": {
+      "meta": {
+        "title": "Apartamente inteligente: ghid pentru dezvoltatori | ORVIBO",
+        "description": "Cum planifică dezvoltatorii sisteme smart home pentru sute de apartamente: un pachet pe tip de apartament, cablarea din faza de proiect, un apartament de prezentare, predarea și service-ul."
+      },
+      "title": "Apartamente inteligente: ghid de planificare pentru dezvoltatori imobiliari",
+      "lead": "Pentru un dezvoltator, casa inteligentă e un rând din caietul de sarcini care trebuie să funcționeze în fiecare apartament, să se încadreze în graficul constructorului și să meargă și după predarea cheilor. Planificată din timp, ține costul pe apartament previzibil și predarea simplă.",
+      "cover": {
+        "alt": "Turnuri rezidențiale la apus",
+        "caption": "",
+        "image": "s/dev-tower"
+      },
+      "body": [
+        {
+          "h2": "Pornește de la un pachet pentru fiecare tip de apartament",
+          "id": "porneste-de-la-un-pachet-pentru-fiecare-tip-de-apartament"
+        },
+        {
+          "p": "Definește un pachet standard pentru fiecare tip de apartament, în loc să proiectezi fiecare locuință în parte. Cumpărătorii compară ce e inclus, așa că pachetul trebuie să se descrie ușor într‑o broșură de vânzare. O structură obișnuită:"
+        },
+        {
+          "table": {
+            "head": [
+              "Tip de apartament",
+              "Exemplu de pachet"
+            ],
+            "rows": [
+              [
+                "Garsonieră și apartament cu un dormitor",
+                "Încuietoare inteligentă, un panou MixPad în living, întrerupătoare inteligente în celelalte camere și un senzor de ușă"
+              ],
+              [
+                "Două și trei dormitoare",
+                "La fel, plus un MixPad 4 în dormitorul principal, un motor de draperie în living și un senzor de inundație în bucătărie"
+              ],
+              [
+                "Penthouse‑uri și vile",
+                "Un MixPad 12 în living, scene de iluminat în fiecare cameră, draperii motorizate peste tot și climatizare"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Cumpărătorii pot adăuga senzori sau motoare de draperii după predare, iar acestea intră în același sistem. Prevede o priză la fiecare casetă de draperie unde s‑ar putea monta mai târziu un motor."
+        },
+        {
+          "h2": "Stabilește cablarea din faza de proiect",
+          "id": "stabileste-cablarea-din-faza-de-proiect"
+        },
+        {
+          "ul": [
+            "Dozele: confirmă dimensiunea locală a dozelor (tip 86 sau tip 120) și dacă ajunge nulul în fiecare doză. Întrerupătoarele ORVIBO există în variante cu și fără nul.",
+            "Panourile: un MixPad înlocuiește un întrerupător și are nevoie de alimentare de la rețea în acel loc, așa că marchează pozițiile panourilor pe planurile electrice.",
+            "Draperiile: o priză la caseta fiecărei draperii motorizate.",
+            "Rețeaua: acoperire Wi‑Fi în fiecare apartament pentru panou și pentru aplicația ORVIBO Home."
+          ]
+        },
+        {
+          "h2": "Construiește mai întâi un apartament de prezentare",
+          "id": "construieste-mai-intai-un-apartament-de-prezentare"
+        },
+        {
+          "p": "Instalează pachetul complet în apartamentul de prezentare înainte de comanda principală. Echipa de vânzări învață să‑l demonstreze, constructorul învață ordinea instalării, iar orice schimbare de poziție a întrerupătoarelor sau a scenelor se face o singură dată, nu în sute de apartamente."
+        },
+        {
+          "h2": "Instalare și punere în funcțiune",
+          "id": "instalare-si-punere-in-functiune"
+        },
+        {
+          "p": "Un partener ORVIBO local instalează și pune în funcțiune sistemul alături de electrician. ORVIBO sprijină proiectul cu proiectarea sistemului, de la plan la lista de dispozitive pe tip de apartament, și cu ingineri în timpul instalării. O listă de verificare pentru punerea în funcțiune a fiecărui apartament, cu fiecare circuit, draperie, senzor și încuietoare, scurtează recepția finală."
+        },
+        {
+          "h2": "Predare și service",
+          "id": "predare-si-service"
+        },
+        {
+          "p": "Stabilește dinainte cum se predă fiecare locuință: cine creează contul ORVIBO Home al cumpărătorului și cum se șterg din încuietoare codurile și amprentele folosite în timpul construcției. Un ghid de o pagină în fiecare apartament răspunde primelor întrebări. După predare, partenerul local asigură service la fața locului și gestionează comenzile, documentele și tichetele post‑vânzare în ORVIBO Partner Hub."
+        },
+        {
+          "h2": "Proiecte construite așa",
+          "id": "proiecte-construite-asa"
+        },
+        {
+          "ul": [
+            "[PiCity High Park](/projects/#picity), Ho Chi Minh City: panouri MixPad și întrerupătoare MixSwitch în 900 de apartamente.",
+            "[The Harmony](/projects/#harmony), Dubai South: 113 apartamente pe șase etaje, cu panouri MixPad, încuietori inteligente și jaluzele inteligente.",
+            "[The Velaris Residences](/projects/#velaris), Pasig: aproximativ 400 de locuințe cu întrerupătoare MixSwitch, Mini Hub și senzori de mișcare.",
+            "[Guomao Xueyuan](/projects/#guomao), Xiamen: 1.421 de locuințe echipate cu produse ORVIBO."
+          ]
+        },
+        {
+          "figure": {
+            "alt": "PiCity High Park, Ho Chi Minh City",
+            "caption": "PiCity High Park, Ho Chi Minh City",
+            "image": "cases/caso-picity-1"
+          }
+        },
+        {
+          "p": "Ca să planifici un ansamblu, trimite tipurile de apartamente și planurile prin [pagina pentru dezvoltatori](/solutions/developers/)."
+        }
+      ]
+    },
+    "how-to-choose-a-smart-home-control-panel": {
+      "meta": {
+        "title": "Cum alegi un panou de control smart home | ORVIBO",
+        "description": "Dimensiunea ecranului, circuitele de iluminat, capacitatea hubului și vocea: ce verifici când alegi un panou de control smart home, cu gama ORVIBO MixPad ca exemplu."
+      },
+      "title": "Cum alegi un panou de control pentru casa inteligentă",
+      "lead": "Panoul de control e partea casei inteligente pe care oamenii o ating în fiecare zi. Înlocuiește un întrerupător, arată ce e pornit în casă și pornește scene dintr‑o atingere. Alegerea lui se reduce la cinci întrebări.",
+      "cover": {
+        "alt": "Interfața MixPad cu vremea, luminile, draperiile și aerul condiționat",
+        "caption": "",
+        "image": "s/panels-navy"
+      },
+      "body": [
+        {
+          "h2": "1. Unde va sta?",
+          "id": "1-unde-va-sta"
+        },
+        {
+          "p": "Pornește de la cameră. Panoul principal stă de obicei la intrarea în zona de zi, de unde poate arăta starea întregii case. Dormitoarele au nevoie de un panou mai mic lângă ușă sau lângă pat. Spațiile mari, deschise, și pereții decorativi pot primi un ecran mai lat."
+        },
+        {
+          "table": {
+            "head": [
+              "Panou",
+              "Ecran",
+              "Potrivit pentru"
+            ],
+            "rows": [
+              [
+                "[MixPad 4](/products/mixpad-4/)",
+                "4″, 480 × 480",
+                "Dormitoare și camere mai mici"
+              ],
+              [
+                "[MixPad 7](/products/mixpad-7/)",
+                "7″, 1024 × 600",
+                "Livinguri de la 20 m² în sus"
+              ],
+              [
+                "[MixPad 10](/products/mixpad-10/)",
+                "7″, 1024 × 600, unghi de vizualizare de 180°",
+                "Spații de la 30 m² în sus, cu difuzoare integrate"
+              ],
+              [
+                "[MixPad 12](/products/mixpad-12/)",
+                "12,3″, 1920 × 720",
+                "Livinguri și pereți decorativi în case mai mari"
+              ],
+              [
+                "[MixPad M5](/products/mixpad-m5/)",
+                "4″, 480 × 480",
+                "Camere în care contează comanda vocală"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "2. Ce lumini va aprinde?",
+          "id": "2-ce-lumini-va-aprinde"
+        },
+        {
+          "p": "Un panou care înlocuiește un întrerupător trebuie să aprindă chiar el luminile acelea. Compară numărul de circuite de iluminat integrate și sarcina pe circuit cu întrerupătorul pe care îl înlocuiește. MixPad 7 comandă două circuite de până la 400 W fiecare, MixPad 4 are două circuite de iluminat de 400 W, MixPad 12 două circuite de 600 W, iar MixPad 10 patru circuite de până la 800 W în total. MixPad M5 comandă patru taste cu reglaj tactil al intensității, până la 800 W în total."
+        },
+        {
+          "h2": "3. Câte dispozitive va comanda?",
+          "id": "3-cate-dispozitive-va-comanda"
+        },
+        {
+          "p": "În sistemul ORVIBO, panoul este și gateway‑ul Zigbee, așa că de capacitatea lui depinde mărimea sistemului: până la 256 de dispozitive pe MixPad 4 și MixPad M5, 300 pe MixPad 7 și 350 pe MixPad 12. Numără dispozitivele Zigbee care se vor asocia cu panoul și lasă loc pentru ce adaugi mai târziu. Verifică circuitele de iluminat cablate față de valorile releelor panoului și listează separat aparatele de aer condiționat și televizoarele comandate prin infraroșu."
+        },
+        {
+          "h2": "4. Ce altceva ar trebui să comande?",
+          "id": "4-ce-altceva-ar-trebui-sa-comande"
+        },
+        {
+          "ul": [
+            "Aparate de aer condiționat și televizoare care nu sunt inteligente: MixPad 4 și MixPad 7 au un emițător infraroșu pentru peste 9.600 de mărci.",
+            "Draperii, încuietori și senzori din același sistem Zigbee, comandate de pe panou și din aplicația ORVIBO Home.",
+            "Legături cu alte sisteme ale clădirii: MixPad 12 are un port RS485."
+          ]
+        },
+        {
+          "h2": "5. Voce și sunet",
+          "id": "5-voce-si-sunet"
+        },
+        {
+          "p": "MixPad M5 are Alexa integrată. MixPad 10 are difuzoare integrate (4 W + 4 W + 2 W) și microfon dublu, iar MixPad 12 are două difuzoare de 2 W și un microfon dublu omnidirecțional."
+        },
+        {
+          "figure": {
+            "alt": "MixPad 7 într‑un living",
+            "caption": "MixPad 7 într‑un living",
+            "image": "s/b-mixpad7"
+          }
+        },
+        {
+          "h2": "Un exemplu: o casă cu trei dormitoare",
+          "id": "un-exemplu-o-casa-cu-trei-dormitoare"
+        },
+        {
+          "ul": [
+            "Living: MixPad 7 sau MixPad 12 pe un perete decorativ.",
+            "Fiecare dormitor: MixPad 4 lângă ușă sau lângă pat.",
+            "Bucătărie, holuri și băi: întrerupătoare [MixSwitch](/products/mixswitch/) și un panou de scene.",
+            "Draperiile, senzorii, încuietoarea și aparatele de aer condiționat intră în același sistem și se comandă de pe panouri și din aplicație."
+          ]
+        },
+        {
+          "p": "Fișele tehnice ale tuturor modelelor MixPad se pot cere la [sales@orvibo.com](mailto:sales@orvibo.com?subject=Datasheet%20request), iar [partenerii ORVIBO](/partners/) pot pregăti o listă de dispozitive pornind de la planul casei."
+        }
+      ]
+    },
+    "zigbee-vs-wifi-smart-home": {
+      "meta": {
+        "title": "Zigbee, Wi-Fi sau cablat pentru o casă inteligentă | ORVIBO",
+        "description": "Cum se compară Zigbee, Wi-Fi și sistemele cablate pe magistrală pentru o instalație în toată casa și cum folosește ORVIBO Zigbee 3.0, cu hubul în panoul MixPad."
+      },
+      "title": "Zigbee, Wi‑Fi sau cablat: cum alegi rețeaua unei case inteligente",
+      "lead": "Rețeaua decide cum se comportă o casă inteligentă într‑o zi proastă: când routerul repornește, când pică internetul sau când casa are 80 de dispozitive în loc de opt. Iată cum se compară cele trei variante obișnuite pentru o instalație în toată casa.",
+      "cover": {
+        "alt": "Machetă a unei case cu toate camerele conectate",
+        "caption": "",
+        "image": "s/house-model-c"
+      },
+      "body": [
+        {
+          "h2": "Wi‑Fi: simplu pentru câteva dispozitive",
+          "id": "wi-fi-simplu-pentru-cateva-dispozitive"
+        },
+        {
+          "p": "Un dispozitiv Wi‑Fi se conectează direct la routerul casei, așa că o priză, o cameră sau un difuzor funcționează fără hub. Comoditatea asta are limite într‑un sistem pentru toată casa. Fiecare dispozitiv ocupă o conexiune pe router, iar multe routere de casă devin nesigure cu zeci de clienți. Radiourile Wi‑Fi consumă mai mult, așa că senzorii pe baterii sunt rari. Dacă routerul sau conexiunea la internet cad, dispozitivele care depind de cloud nu mai răspund în aplicație."
+        },
+        {
+          "p": "Wi‑Fi rămâne alegerea potrivită pentru dispozitivele care transferă multe date, precum camerele."
+        },
+        {
+          "h2": "Zigbee: o rețea mesh pentru întrerupătoare, panouri și senzori",
+          "id": "zigbee-o-retea-mesh-pentru-intrerupatoare-panouri-si-senzori"
+        },
+        {
+          "p": "Zigbee este un standard wireless cu consum redus, făcut pentru controlul locuințelor și al clădirilor. Dispozitivele formează o rețea mesh: cele alimentate de la rețea, precum întrerupătoarele și panourile, transmit mai departe mesajele vecinilor, așa că acoperirea crește pe măsură ce se instalează mai multe dispozitive. Dispozitivele pe baterii, precum senzorii de ușă și de mișcare, merg mult timp, pentru că radioul consumă foarte puțin."
+        },
+        {
+          "p": "Un sistem Zigbee are nevoie de un gateway, care leagă dispozitivele de aplicație și de internet. Când gateway‑ul rulează și scenele și automatizările, întrerupătoarele, senzorii și scenele funcționează în casă și când pică internetul. În sistemele ORVIBO, panoul MixPad este gateway‑ul: MixPad 4, MixPad M5, MixPad 7 și MixPad 12 au fiecare un gateway Zigbee 3.0 integrat."
+        },
+        {
+          "h2": "Sisteme cablate pe magistrală",
+          "id": "sisteme-cablate-pe-magistrala"
+        },
+        {
+          "p": "În sistemele cablate, precum KNX, fiecare întrerupător, senzor și element de execuție se leagă la un cablu de comandă dedicat. Sunt fiabile și des întâlnite în vilele mari și în clădirile comerciale. Cablarea trebuie planificată din faza de proiect, instalarea și programarea durează mai mult, iar adăugarea de dispozitive mai târziu înseamnă de obicei spart pereți, așa că sistemele cablate se montează greu în clădiri existente."
+        },
+        {
+          "h2": "Față în față",
+          "id": "fata-in-fata"
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Wi‑Fi",
+              "Zigbee",
+              "Cablat pe magistrală"
+            ],
+            "rows": [
+              [
+                "Conexiune",
+                "Fiecare dispozitiv la router",
+                "Rețea mesh printr‑un gateway",
+                "Cablu de comandă la fiecare dispozitiv"
+              ],
+              [
+                "Potrivit pentru",
+                "Camere și media",
+                "Întrerupătoare, panouri, senzori, încuietori, draperii",
+                "Clădiri noi mari"
+              ],
+              [
+                "Dispozitive pe baterii",
+                "Puține",
+                "Frecvente",
+                "Rare"
+              ],
+              [
+                "Fără internet",
+                "Depinde de dispozitiv",
+                "Control local prin gateway",
+                "Control local"
+              ],
+              [
+                "Montaj în clădiri existente",
+                "Ușor",
+                "Ușor, fără cabluri noi",
+                "Dificil"
+              ],
+              [
+                "Planificare",
+                "Acoperirea routerului",
+                "Pozițiile gateway‑ului și ale dispozitivelor",
+                "Cablarea din faza de proiect"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Cum e construit sistemul ORVIBO",
+          "id": "cum-e-construit-sistemul-orvibo"
+        },
+        {
+          "p": "Întrerupătoarele, panourile, senzorii, motoarele de draperii și încuietorile ORVIBO folosesc Zigbee 3.0. Gateway‑ul e integrat în [panourile de control MixPad](/products/#panels), așa că panoul de pe perete este și hubul casei: un MixPad 7 comandă până la 300 de dispozitive Zigbee, un MixPad 12 până la 350, iar un MixPad 4 până la 256. Panourile intră în rețeaua casei prin Wi‑Fi, pentru aplicația ORVIBO Home și accesul de la distanță."
+        },
+        {
+          "p": "Dispozitivele alimentate de la rețea extind rețeaua mesh; fiecare întrerupător [Touch Pro](/products/touch-pro/), de pildă, repetă și semnalul sistemului. Întrerupătoarele și panourile de perete comandă luminile și când pică internetul, iar încuietorile inteligente ORVIBO se deschid cu amprentă, cod, card sau cheie fără conexiune. Aparatele de aer condiționat și televizoarele care nu sunt inteligente se pot comanda prin emițătorul infraroșu al panoului, care acoperă peste 9.600 de mărci."
+        },
+        {
+          "h2": "Înainte de instalare",
+          "id": "inainte-de-instalare"
+        },
+        {
+          "ul": [
+            "Numără dispozitivele cameră cu cameră, inclusiv luminile, draperiile, senzorii și aparatele de aer condiționat, ca să dimensionezi sistemul.",
+            "Alege unde stau panourile MixPad: de obicei unul în zona de zi principală și panouri mai mici în dormitoare.",
+            "Verifică dozele: dacă există nul și ce dimensiune de doză e standard local. Întrerupătoarele [MixSwitch](/products/mixswitch/) există în variante cu și fără nul.",
+            "Planifică acoperirea Wi‑Fi pentru panouri și pentru eventualele camere Wi‑Fi. Pentru camera de exterior S3, prevede un cablu Ethernet până la locul de montaj, pentru PoE.",
+            "În casele mai mari, asigură‑te că fiecare etaj are dispozitive Zigbee alimentate de la rețea care să ducă semnalul mai departe."
+          ]
+        },
+        {
+          "p": "Partenerii ORVIBO pot transforma planul casei într‑o listă de dispozitive și un proiect de sistem. [Trimite o cerere](/contact/) cu planul și camerele pe care vrei să le comanzi."
+        }
+      ]
+    }
+  }
+}

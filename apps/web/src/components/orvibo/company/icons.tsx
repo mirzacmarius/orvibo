@@ -126,3 +126,14 @@ export function TelIcon(props: IconProps) {
     </Icon>
   );
 }
+
+export function KeypadIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path
+        d="M7 6h.01M12 6h.01M17 6h.01M7 11h.01M12 11h.01M17 11h.01M7 16h.01M12 16h.01M17 16h.01M12 20.5h.01"
+        strokeWidth={2.4}
+      />
+    </Icon>
+  );
+}

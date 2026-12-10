@@ -85,3 +85,11 @@ under `apps/web/.next/types` after you delete a route, remove `apps/web/.next`
   `public/site/` (films `v/`, photographs `s/` with 800 and 1200 px copies in
   `s/r/`, product pictures `p/`); Vercel serves them and `assetUrl()` leaves
   `/site/` paths alone, so they need no upload.
+- **Company pages** (About, Contact, Partners, Projects, News, Support, Privacy,
+  Solutions) follow global.orvibo.com. Their copy lives in
+  `dictionaries/company/<page>.<locale>.json` (read by
+  `src/lib/orvibo/company/copy.ts`), their parts in
+  `src/components/orvibo/company/` and their photographs in `public/site/c/`.
+  Links in that copy are written as on global.orvibo.com (`/partners/#apply`)
+  and mapped to orvibo.ro by `globalHref()`. The inquiry forms have no backend:
+  they open a filled-in e-mail or WhatsApp message.

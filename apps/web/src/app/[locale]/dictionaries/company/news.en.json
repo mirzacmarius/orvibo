@@ -1,0 +1,655 @@
+{
+  "meta": {
+    "title": "ORVIBO News and Insights",
+    "description": "Company news from ORVIBO and practical guides on smart home systems for distributors, installers, property developers and hotels."
+  },
+  "hero": {
+    "eyebrow": "News",
+    "title": "News and insights",
+    "lead": "Company news from ORVIBO and practical guides for distributors, installers, developers and hotels."
+  },
+  "more": "Read the article",
+  "items": [
+    {
+      "slug": "new-global-website",
+      "image": "s/news-site",
+      "alt": "The new ORVIBO website on a laptop and two phones, in English and Spanish",
+      "kind": "Company news",
+      "datetime": "2026-11-25",
+      "title": "ORVIBO launches a new global website in four languages",
+      "summary": "global.orvibo.com now presents ORVIBO smart home systems, installed projects and the Global Partner Program in English, Spanish, Portuguese and Arabic."
+    },
+    {
+      "slug": "global-partner-program",
+      "image": "s/panels-wall",
+      "alt": "ORVIBO panels and switches",
+      "kind": "Company news",
+      "datetime": "2026-11-25",
+      "title": "ORVIBO Global Partner Program: levels, support and how to apply",
+      "summary": "Distributors, integrators and installers can apply online to the ORVIBO Global Partner Program. What Silver, Gold and Platinum partners receive."
+    },
+    {
+      "slug": "hotel-guest-room-control",
+      "image": "s/hotel-room",
+      "alt": "Hotel guest room with smart lighting and curtains",
+      "kind": "Guide",
+      "datetime": "2026-11-25",
+      "title": "Guest room control for hotels: what to plan before choosing a system",
+      "summary": "Guest room control for hotels and serviced apartments: scenes, curtains, air conditioning, empty-room energy saving, PMS links and a sample room."
+    },
+    {
+      "slug": "smart-apartments-developer-guide",
+      "image": "s/dev-tower",
+      "alt": "Residential towers at dusk",
+      "kind": "Guide",
+      "datetime": "2026-11-25",
+      "title": "Smart apartments: a planning guide for property developers",
+      "summary": "How developers plan smart home systems across hundreds of units: a package per unit type, wiring at design stage, a sample unit, handover and service."
+    },
+    {
+      "slug": "how-to-choose-a-smart-home-control-panel",
+      "image": "s/panels-navy",
+      "alt": "MixPad interface with weather, lights, curtains and air conditioning",
+      "kind": "Guide",
+      "datetime": "2026-11-25",
+      "title": "How to choose a smart home control panel",
+      "summary": "Screen size, lighting circuits, hub capacity and voice: what to check when choosing a smart home control panel, with the ORVIBO MixPad range as an example."
+    },
+    {
+      "slug": "zigbee-vs-wifi-smart-home",
+      "image": "s/house-model-c",
+      "alt": "Model of a home with every room connected",
+      "kind": "Guide",
+      "datetime": "2026-11-25",
+      "title": "Zigbee, Wi-Fi or wired: choosing the network for a smart home",
+      "summary": "How Zigbee, Wi-Fi and wired bus systems compare for a whole-home installation, and how ORVIBO uses Zigbee 3.0 with the hub inside the MixPad panel."
+    }
+  ],
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Planning a project?",
+    "lead": "Tell us what you're working on, and we'll reply within one business day.",
+    "cta": "Talk to our team"
+  },
+  "tocLabel": "In this article",
+  "cta": {
+    "title": "Talk to our team",
+    "text": "Share the room or unit count, the timeline or your question. If you have floor plans, our team follows up by email. We reply within one business day.",
+    "button": "Send Inquiry"
+  },
+  "related": {
+    "eyebrow": "News and insights",
+    "title": "More from ORVIBO",
+    "link": "All news"
+  },
+  "articles": {
+    "new-global-website": {
+      "meta": {
+        "title": "ORVIBO launches a new global website in four languages",
+        "description": "global.orvibo.com now presents ORVIBO smart home systems, installed projects and the Global Partner Program in English, Spanish, Portuguese and Arabic."
+      },
+      "title": "ORVIBO launches a new global website in four languages",
+      "lead": "On 24 November 2026 ORVIBO moved global.orvibo.com to a new website. It is written for the people ORVIBO works with outside China: distributors, installers, property developers, hotels, and the homeowners they serve.",
+      "cover": {
+        "image": "s/news-site",
+        "alt": "The new ORVIBO website on a laptop and two phones, in English and Spanish",
+        "caption": ""
+      },
+      "body": [
+        {
+          "h2": "What the site covers",
+          "id": "what-the-site-covers"
+        },
+        {
+          "p": "The site is organised around the three places where ORVIBO systems are installed: [homes and villas](/solutions/homes/), [apartment developments](/solutions/developers/) and [hotels and serviced apartments](/solutions/hospitality/). Each solution page explains what goes into a project, how it runs from floor plan to handover and which products are used."
+        },
+        {
+          "ul": [
+            "[Products](/products/): 36 products in seven families, from MixPad control panels and smart switches to lighting, curtain motors, door locks, sensors and climate control, each with its main specifications.",
+            "[Projects](/projects/): installed projects named with their city and scope, such as PiCity High Park in Ho Chi Minh City (900 apartments), The Harmony in Dubai (113 apartments) and Trembesi Hotel in BSD City, Indonesia.",
+            "[Partner program](/partners/): Silver, Gold and Platinum levels for distributors, integrators and installers, what each level includes, and an application form.",
+            "[Support](/support/): common questions, the ORVIBO Home app for iOS and Android, and a route to after-sales help."
+          ]
+        },
+        {
+          "h2": "Four languages",
+          "id": "four-languages"
+        },
+        {
+          "p": "The main site and the news listing are available in English, [Spanish](/es/), [Portuguese](/pt/) and [Arabic](/ar/), with a right-to-left layout for Arabic. Articles are published in English; from an article, choosing another language opens the news listing in that language."
+        },
+        {
+          "h2": "Inquiries reach the right team",
+          "id": "inquiries-reach-the-right-team"
+        },
+        {
+          "p": "Inquiries sent from the site go to ORVIBO’s international team, which replies within one business day. Homeowners are put in touch with a local partner who installs and services the system in their city. Companies that want to sell or install ORVIBO can apply on the [partner program page](/partners/#apply)."
+        },
+        {
+          "h2": "Earlier links still work",
+          "id": "earlier-links-still-work"
+        },
+        {
+          "p": "Addresses from the previous international site, such as old product and contact pages, now open the matching page on the new site."
+        },
+        {
+          "p": "For questions about a project or the site, write to [sales@orvibo.com](mailto:sales@orvibo.com)."
+        }
+      ]
+    },
+    "global-partner-program": {
+      "meta": {
+        "title": "ORVIBO Global Partner Program: levels and how to apply",
+        "description": "Distributors, integrators and installers can apply online to the ORVIBO Global Partner Program. What Silver, Gold and Platinum partners receive."
+      },
+      "title": "ORVIBO Global Partner Program: levels, support and how to apply",
+      "lead": "Outside China, ORVIBO systems are sold and installed by local partners. The Global Partner Program sets out what a partner receives at each level and how a company can join.",
+      "cover": {
+        "image": "s/panels-wall",
+        "alt": "ORVIBO panels and switches",
+        "caption": ""
+      },
+      "body": [
+        {
+          "h2": "Who it is for",
+          "id": "who-it-is-for"
+        },
+        {
+          "p": "Distributors, system integrators, installers and showrooms that sell or install smart home, electrical, security or interior projects. Partners carry the ORVIBO range in their market, design and install systems for homes and projects, and provide on-site service."
+        },
+        {
+          "h2": "Three levels",
+          "id": "three-levels"
+        },
+        {
+          "p": "Levels follow monthly product purchases, counted in US dollars and assessed by calendar quarter. All levels are non-exclusive."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Silver",
+              "Gold",
+              "Platinum"
+            ],
+            "rows": [
+              [
+                "Monthly purchase equivalent",
+                "From US$10,000",
+                "From US$30,000",
+                "From US$60,000"
+              ],
+              [
+                "Local website",
+                "Template website",
+                "Custom website for the local business",
+                "Custom website for the regional business"
+              ],
+              [
+                "Advertising funded and placed by ORVIBO",
+                "No fixed monthly budget",
+                "US$1,000 a month",
+                "US$2,000 a month"
+              ],
+              [
+                "Projects and leads",
+                "Contact leads shared by ORVIBO",
+                "Priority in the agreed city",
+                "Priority in the agreed region"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The full comparison, including pricing terms and growth incentives, is in the [partner levels](/partners/#levels) section of the program page. Support scope, website languages, advertising schedules and lead allocation follow the written agreement; lead volume and sales are not guaranteed."
+        },
+        {
+          "h2": "Included at every level",
+          "id": "included-at-every-level"
+        },
+        {
+          "ul": [
+            "Product, sales and installation training for the partner’s team, and engineers to call during a project.",
+            "System design for projects: from a floor plan to a device list the partner can quote.",
+            "Brand marketing assets and campaign resources.",
+            "Orders, shipments, technical documents and after-sales tickets in the [ORVIBO Partner Hub](https://orvibopartner.com/)."
+          ]
+        },
+        {
+          "h2": "How to apply",
+          "id": "how-to-apply"
+        },
+        {
+          "ol": [
+            "Send the [application form](/partners/#apply) with your country, the customers you serve and the products you sell today.",
+            "A call with ORVIBO’s international team to look at your market and agree a partner plan.",
+            "Samples and training, so your team can try the products and learn to sell and install them.",
+            "Launch: first order, local website and campaigns, depending on the partner level."
+          ]
+        },
+        {
+          "p": "Questions about the program can also go to [sales@orvibo.com](mailto:sales@orvibo.com)."
+        }
+      ]
+    },
+    "hotel-guest-room-control": {
+      "meta": {
+        "title": "Hotel guest room control: what to plan | ORVIBO",
+        "description": "Guest room control for hotels and serviced apartments: scenes, curtains, air conditioning, empty-room energy saving, PMS links and a sample room."
+      },
+      "title": "Guest room control for hotels: what to plan before choosing a system",
+      "lead": "A hotel room has to make sense to a guest who sees it for the first time late at night, and be easy to run for staff who look after hundreds of rooms. Guest room control, often called a guest room management system (GRMS), has to serve both.",
+      "cover": {
+        "image": "s/hotel-room",
+        "alt": "Hotel guest room with smart lighting and curtains",
+        "caption": ""
+      },
+      "body": [
+        {
+          "h2": "What the guest needs",
+          "id": "what-the-guest-needs"
+        },
+        {
+          "ul": [
+            "A panel by the door and one by the bed, with the same layout in every room.",
+            "A few clear scenes, such as Welcome, Sleep and Reading, plus one control that turns every light off.",
+            "Curtains and the air conditioner within reach of the bed.",
+            "Labels in the languages the hotel’s guests read."
+          ]
+        },
+        {
+          "p": "ORVIBO [MixPad panels](/products/#panels) run scenes, lights, [curtain motors](/products/g1-curtain-motor/) and air conditioning from one screen. On [MixSwitch](/products/mixswitch-gauss-ii/) switches, each key can run a single light, a group or a whole scene."
+        },
+        {
+          "h2": "What the hotel needs",
+          "id": "what-the-hotel-needs"
+        },
+        {
+          "p": "For confirmed hotel projects, ORVIBO develops the functions a property needs together with the hotel’s team:"
+        },
+        {
+          "ul": [
+            "Integration with the hotel PMS for check-in, check-out and room status.",
+            "Do-not-disturb and make-up-room status from the room panel.",
+            "Energy saving when the room is empty: lights and air conditioning switch off.",
+            "A dashboard for staff to see rooms, devices and alerts.",
+            "Panel screens and scenes with the hotel brand.",
+            "Links to the existing air-conditioning, access-control and building systems."
+          ]
+        },
+        {
+          "h2": "New build or renovation",
+          "id": "new-build-or-renovation"
+        },
+        {
+          "p": "In a new building, mark panel positions, neutral wires and curtain power points on the electrical drawings. In a renovation, wireless devices avoid opening walls: switches and panels fit common wall boxes and communicate over Zigbee, and locks and sensors need no new wiring. Curtain motors need a power point at the curtain box, so check the existing wiring and curtain boxes before choosing devices."
+        },
+        {
+          "h2": "Start with a sample room",
+          "id": "start-with-a-sample-room"
+        },
+        {
+          "p": "Fit out one room first and let staff and a few guests use it for a week. Adjust scene names, button labels and default temperatures, then roll out floor by floor. The sample room is also where housekeeping and maintenance staff learn the system."
+        },
+        {
+          "h2": "Serviced apartments",
+          "id": "serviced-apartments"
+        },
+        {
+          "p": "Serviced apartments sit between a hotel and a home. Guests stay longer and use more of the system, so the setup inside the unit is closer to an apartment package, while the operator still needs room status and energy saving between stays. The [apartment developments](/solutions/developers/) page describes the package per unit type."
+        },
+        {
+          "h2": "A hotel reference",
+          "id": "a-hotel-reference"
+        },
+        {
+          "p": "[Trembesi Hotel](/projects/#trembesi) in BSD City, Indonesia, uses MixPad panels, motorized curtains and smart lighting in its guest rooms and shared spaces."
+        },
+        {
+          "figure": {
+            "image": "cases/caso-trembesi-1",
+            "alt": "Trembesi Hotel guest room, BSD City, Indonesia",
+            "caption": "Trembesi Hotel guest room, BSD City, Indonesia"
+          }
+        },
+        {
+          "p": "To discuss a hotel or serviced-apartment project, use the [hotel solutions page](/solutions/hospitality/) or send the room count and floor plans to [sales@orvibo.com](mailto:sales@orvibo.com)."
+        }
+      ]
+    },
+    "smart-apartments-developer-guide": {
+      "meta": {
+        "title": "Smart apartments: a guide for developers | ORVIBO",
+        "description": "How developers plan smart home systems across hundreds of units: a package per unit type, wiring at design stage, a sample unit, handover and service."
+      },
+      "title": "Smart apartments: a planning guide for property developers",
+      "lead": "For a developer, a smart home is a line in the specification that has to work in every unit, fit the contractor’s schedule and keep working after the keys are handed over. Planning it early keeps the cost per unit predictable and the handover simple.",
+      "cover": {
+        "image": "s/dev-tower",
+        "alt": "Residential towers at dusk",
+        "caption": ""
+      },
+      "body": [
+        {
+          "h2": "Start with a package for each unit type",
+          "id": "start-with-a-package-for-each-unit-type"
+        },
+        {
+          "p": "Define one standard package per unit type rather than designing every apartment. Buyers compare what is included, so the package should be easy to describe in a sales brochure. A typical structure:"
+        },
+        {
+          "table": {
+            "head": [
+              "Unit type",
+              "Example package"
+            ],
+            "rows": [
+              [
+                "Studio and one bedroom",
+                "Smart door lock, a MixPad panel in the living area, smart switches in the other rooms and a door sensor"
+              ],
+              [
+                "Two and three bedrooms",
+                "The same, plus a MixPad 4 in the main bedroom, a curtain motor in the living room and a water leak sensor in the kitchen"
+              ],
+              [
+                "Penthouses and villas",
+                "A MixPad 12 in the living room, lighting scenes in every room, motorized curtains throughout and climate control"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Buyers can add sensors or curtain motors after handover and they join the same system. Plan a power point at each curtain box where a motor may be fitted later."
+        },
+        {
+          "h2": "Decide the wiring at design stage",
+          "id": "decide-the-wiring-at-design-stage"
+        },
+        {
+          "ul": [
+            "Switch boxes: confirm the local box size (86-type or 120-type) and whether a neutral wire reaches each box. ORVIBO switches come in versions with and without a neutral wire.",
+            "Panels: a MixPad replaces a light switch and needs mains power at that position, so mark panel positions on the electrical drawings.",
+            "Curtains: a power point at the curtain box for each motorized curtain.",
+            "Network: Wi-Fi coverage in every unit for the panel and the ORVIBO Home app."
+          ]
+        },
+        {
+          "h2": "Build a sample unit first",
+          "id": "build-a-sample-unit-first"
+        },
+        {
+          "p": "Install the full package in the show unit before placing the main order. The sales team learns to demonstrate it, the contractor learns the installation sequence, and any change to switch positions or scenes is made once instead of in hundreds of units."
+        },
+        {
+          "h2": "Installation and commissioning",
+          "id": "installation-and-commissioning"
+        },
+        {
+          "p": "A local ORVIBO partner installs and commissions the system alongside the electrical contractor. ORVIBO supports the project with system design, from the floor plan to a device list per unit type, and with engineers during installation. A commissioning checklist per unit, covering every circuit, curtain, sensor and the lock, keeps the final inspection short."
+        },
+        {
+          "h2": "Handover and service",
+          "id": "handover-and-service"
+        },
+        {
+          "p": "Agree in advance how each home is handed over: who sets up the buyer’s ORVIBO Home account, and how codes and fingerprints used during construction are removed from the lock. A one-page guide in each unit answers the first questions. After handover, the local partner provides on-site service and manages orders, documents and after-sales tickets in the ORVIBO Partner Hub."
+        },
+        {
+          "h2": "Projects built this way",
+          "id": "projects-built-this-way"
+        },
+        {
+          "ul": [
+            "[PiCity High Park](/projects/#picity), Ho Chi Minh City: MixPad panels and MixSwitch switches in 900 apartments.",
+            "[The Harmony](/projects/#harmony), Dubai South: 113 apartments on six floors with MixPad panels, smart locks and smart shading.",
+            "[The Velaris Residences](/projects/#velaris), Pasig: about 400 residences with MixSwitch switches, Mini Hub and motion sensors.",
+            "[Guomao Xueyuan](/projects/#guomao), Xiamen: 1,421 homes fitted with ORVIBO products."
+          ]
+        },
+        {
+          "figure": {
+            "image": "cases/caso-picity-1",
+            "alt": "PiCity High Park, Ho Chi Minh City",
+            "caption": "PiCity High Park, Ho Chi Minh City"
+          }
+        },
+        {
+          "p": "To plan a development, send the unit types and floor plans through the [developers page](/solutions/developers/)."
+        }
+      ]
+    },
+    "how-to-choose-a-smart-home-control-panel": {
+      "meta": {
+        "title": "How to choose a smart home control panel | ORVIBO",
+        "description": "Screen size, lighting circuits, hub capacity and voice: what to check when choosing a smart home control panel, with the ORVIBO MixPad range as an example."
+      },
+      "title": "How to choose a smart home control panel",
+      "lead": "A control panel is the part of a smart home that people touch every day. It replaces a light switch, shows what is on in the home and runs scenes with one tap. Choosing one comes down to five questions.",
+      "cover": {
+        "image": "s/panels-navy",
+        "alt": "MixPad interface with weather, lights, curtains and air conditioning",
+        "caption": ""
+      },
+      "body": [
+        {
+          "h2": "1. Where will it go?",
+          "id": "1-where-will-it-go"
+        },
+        {
+          "p": "Start with the room. The main panel usually sits at the entrance to the living area, where it can show the state of the whole home. Bedrooms need a smaller panel by the door or the bed. Large open-plan spaces and feature walls can take a wider screen."
+        },
+        {
+          "table": {
+            "head": [
+              "Panel",
+              "Screen",
+              "Suited to"
+            ],
+            "rows": [
+              [
+                "[MixPad 4](/products/mixpad-4/)",
+                "4″, 480 × 480",
+                "Bedrooms and smaller rooms"
+              ],
+              [
+                "[MixPad 7](/products/mixpad-7/)",
+                "7″, 1024 × 600",
+                "Living rooms of 20 m² and up"
+              ],
+              [
+                "[MixPad 10](/products/mixpad-10/)",
+                "7″, 1024 × 600, 180° viewing angle",
+                "Spaces of 30 m² and up, with built-in speakers"
+              ],
+              [
+                "[MixPad 12](/products/mixpad-12/)",
+                "12.3″, 1920 × 720",
+                "Living rooms and feature walls in larger homes"
+              ],
+              [
+                "[MixPad M5](/products/mixpad-m5/)",
+                "4″, 480 × 480",
+                "Rooms where voice control matters"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "2. Which lights will it switch?",
+          "id": "2-which-lights-will-it-switch"
+        },
+        {
+          "p": "A panel that replaces a light switch has to switch those lights itself. Compare the number of built-in lighting circuits and the load per circuit with the switch it replaces. MixPad 7 switches two circuits of up to 400 W each, MixPad 4 has two lighting circuits at 400 W, MixPad 12 two circuits at 600 W, and MixPad 10 four circuits of up to 800 W in total. MixPad M5 switches four gangs with touch dimming, up to 800 W in total."
+        },
+        {
+          "h2": "3. How many devices will it run?",
+          "id": "3-how-many-devices-will-it-run"
+        },
+        {
+          "p": "In the ORVIBO system the panel is also the Zigbee gateway, so its capacity sets the size of the system: up to 256 devices on MixPad 4 and MixPad M5, 300 on MixPad 7 and 350 on MixPad 12. Count the Zigbee devices that will pair with the panel and leave room for later additions. Check wired lighting circuits against the panel’s relay ratings, and list infrared-controlled air conditioners and TVs separately."
+        },
+        {
+          "h2": "4. What else should it control?",
+          "id": "4-what-else-should-it-control"
+        },
+        {
+          "ul": [
+            "Air conditioners and TVs that are not smart: MixPad 4 and MixPad 7 include an infrared transmitter for more than 9,600 brands.",
+            "Curtains, locks and sensors on the same Zigbee system, controlled from the panel and from the ORVIBO Home app.",
+            "Connections to other building systems: MixPad 12 has an RS485 port."
+          ]
+        },
+        {
+          "h2": "5. Voice and sound",
+          "id": "5-voice-and-sound"
+        },
+        {
+          "p": "MixPad M5 has Alexa built in. MixPad 10 has built-in speakers (4 W + 4 W + 2 W) and a dual microphone, and MixPad 12 has two 2 W speakers and an omnidirectional dual microphone."
+        },
+        {
+          "figure": {
+            "image": "s/b-mixpad7",
+            "alt": "MixPad 7 in a living room",
+            "caption": "MixPad 7 in a living room"
+          }
+        },
+        {
+          "h2": "An example: a three-bedroom home",
+          "id": "an-example-a-three-bedroom-home"
+        },
+        {
+          "ul": [
+            "Living room: MixPad 7, or MixPad 12 on a feature wall.",
+            "Each bedroom: MixPad 4 by the door or the bed.",
+            "Kitchen, corridors and bathrooms: [MixSwitch](/products/mixswitch/) switches and a scene panel.",
+            "Curtains, sensors, the door lock and the air conditioners join the same system and are controlled from the panels and the app."
+          ]
+        },
+        {
+          "p": "Datasheets for every MixPad model are available on request from [sales@orvibo.com](mailto:sales@orvibo.com?subject=Datasheet%20request), and [ORVIBO partners](/partners/) can prepare a device list from a floor plan."
+        }
+      ]
+    },
+    "zigbee-vs-wifi-smart-home": {
+      "meta": {
+        "title": "Zigbee vs Wi-Fi vs wired for a smart home | ORVIBO",
+        "description": "How Zigbee, Wi-Fi and wired bus systems compare for a whole-home installation, and how ORVIBO uses Zigbee 3.0 with the hub inside the MixPad panel."
+      },
+      "title": "Zigbee, Wi-Fi or wired: choosing the network for a smart home",
+      "lead": "The network decides how a smart home behaves on a bad day: when the router restarts, when the internet is down, or when the home has 80 devices instead of eight. This is how the three common options compare for a whole-home installation.",
+      "cover": {
+        "image": "s/house-model-c",
+        "alt": "Model of a home with every room connected",
+        "caption": ""
+      },
+      "body": [
+        {
+          "h2": "Wi-Fi: simple for a few devices",
+          "id": "wi-fi-simple-for-a-few-devices"
+        },
+        {
+          "p": "A Wi-Fi device connects straight to the home router, so a plug, a camera or a speaker works without a hub. That convenience has limits in a whole-home system. Every device takes a connection on the router, and many home routers become unreliable with dozens of clients. Wi-Fi radios use more power, so battery sensors are rare. If the router or the internet connection fails, devices that depend on the cloud stop responding to the app."
+        },
+        {
+          "p": "Wi-Fi remains the right choice for devices that move a lot of data, such as cameras."
+        },
+        {
+          "h2": "Zigbee: a mesh for switches, panels and sensors",
+          "id": "zigbee-a-mesh-for-switches-panels-and-sensors"
+        },
+        {
+          "p": "Zigbee is a low-power wireless standard made for home and building control. The devices form a mesh: mains-powered devices such as switches and panels pass messages on for their neighbours, so coverage grows as more devices are installed. Battery devices such as door and motion sensors run for a long time because the radio uses very little power."
+        },
+        {
+          "p": "A Zigbee system needs a gateway, which connects the devices to the app and to the internet. When the gateway also runs the scenes and automations, switches, sensors and scenes keep working inside the home while the internet is down. In ORVIBO systems the MixPad panel is the gateway: MixPad 4, MixPad M5, MixPad 7 and MixPad 12 each have a built-in Zigbee 3.0 gateway."
+        },
+        {
+          "h2": "Wired bus systems",
+          "id": "wired-bus-systems"
+        },
+        {
+          "p": "In wired systems such as KNX, every switch, sensor and actuator connects to a dedicated control cable. They are dependable and common in large villas and commercial buildings. The cabling has to be planned during design, installation and programming take longer, and adding devices later usually means opening walls, so wired systems are hard to retrofit."
+        },
+        {
+          "h2": "Side by side",
+          "id": "side-by-side"
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Wi-Fi",
+              "Zigbee",
+              "Wired bus"
+            ],
+            "rows": [
+              [
+                "Connection",
+                "Each device to the router",
+                "Mesh through a gateway",
+                "Control cable to every device"
+              ],
+              [
+                "Suited to",
+                "Cameras and media",
+                "Switches, panels, sensors, locks, curtains",
+                "Large new buildings"
+              ],
+              [
+                "Battery devices",
+                "Few",
+                "Common",
+                "Rare"
+              ],
+              [
+                "Without internet",
+                "Depends on the device",
+                "Local control through the gateway",
+                "Local control"
+              ],
+              [
+                "Retrofit",
+                "Easy",
+                "Easy, no new cables",
+                "Difficult"
+              ],
+              [
+                "Planning",
+                "Router coverage",
+                "Gateway and device positions",
+                "Cabling at design stage"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How the ORVIBO system is built",
+          "id": "how-the-orvibo-system-is-built"
+        },
+        {
+          "p": "ORVIBO switches, panels, sensors, curtain motors and locks use Zigbee 3.0. The gateway is built into the [MixPad control panels](/products/#panels), so the panel on the wall is also the hub of the home: a MixPad 7 runs up to 300 Zigbee devices, a MixPad 12 up to 350 and a MixPad 4 up to 256. The panels join the home network over Wi-Fi for the ORVIBO Home app and remote access."
+        },
+        {
+          "p": "Mains-powered devices extend the mesh; each [Touch Pro](/products/touch-pro/) switch, for example, also repeats the system signal. Wall switches and panels keep controlling the lights when the internet is down, and ORVIBO smart locks open with fingerprint, code, card or key without a connection. Air conditioners and TVs that are not smart can be controlled through the panel’s infrared transmitter, which covers more than 9,600 brands."
+        },
+        {
+          "h2": "Before installation",
+          "id": "before-installation"
+        },
+        {
+          "ul": [
+            "Count the devices room by room, including lights, curtains, sensors and air conditioners, to size the system.",
+            "Choose where the MixPad panels go: usually one in the main living area, with smaller panels in the bedrooms.",
+            "Check the switch boxes: whether a neutral wire is available and which box size is standard locally. [MixSwitch](/products/mixswitch/) switches come in versions with and without a neutral wire.",
+            "Plan Wi-Fi coverage for the panels and any Wi-Fi cameras. For the S3 outdoor camera, plan an Ethernet cable to the mounting point for PoE.",
+            "In larger homes, make sure every floor has mains-powered Zigbee devices to carry the signal."
+          ]
+        },
+        {
+          "p": "ORVIBO partners can turn a floor plan into a device list and a system design. [Send an inquiry](/contact/) with the plan and the rooms you want to control."
+        }
+      ]
+    }
+  }
+}

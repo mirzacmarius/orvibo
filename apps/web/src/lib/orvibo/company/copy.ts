@@ -10,6 +10,10 @@ import homesEn from "@/app/[locale]/dictionaries/company/homes.en.json";
 import homesRo from "@/app/[locale]/dictionaries/company/homes.ro.json";
 import hospitalityEn from "@/app/[locale]/dictionaries/company/hospitality.en.json";
 import hospitalityRo from "@/app/[locale]/dictionaries/company/hospitality.ro.json";
+import newsEn from "@/app/[locale]/dictionaries/company/news.en.json";
+import newsRo from "@/app/[locale]/dictionaries/company/news.ro.json";
+import partnersEn from "@/app/[locale]/dictionaries/company/partners.en.json";
+import partnersRo from "@/app/[locale]/dictionaries/company/partners.ro.json";
 import privacyEn from "@/app/[locale]/dictionaries/company/privacy.en.json";
 import privacyRo from "@/app/[locale]/dictionaries/company/privacy.ro.json";
 import projectsEn from "@/app/[locale]/dictionaries/company/projects.en.json";
@@ -38,6 +42,8 @@ const COPY = {
     en: hospitalityEn,
     ro: hospitalityRo satisfies typeof hospitalityEn,
   },
+  news: { en: newsEn, ro: newsRo satisfies typeof newsEn },
+  partners: { en: partnersEn, ro: partnersRo satisfies typeof partnersEn },
   privacy: { en: privacyEn, ro: privacyRo satisfies typeof privacyEn },
   projects: { en: projectsEn, ro: projectsRo satisfies typeof projectsEn },
   solutions: { en: solutionsEn, ro: solutionsRo satisfies typeof solutionsEn },
