@@ -1,18 +1,8 @@
 import "server-only";
 
 import { type Locale, isLocale } from "@/lib/orvibo/i18n";
-import type {
-  AboutSlug,
-  CompanySlug,
-  PageKey,
-  ProductSlug,
-  ServiceSlug,
-} from "./dictionaries/routes";
-import {
-  isAboutSlug,
-  isProductSlug,
-  isServiceSlug,
-} from "./dictionaries/routes";
+import type { PageKey, ProductSlug } from "./dictionaries/routes";
+import { isProductSlug } from "./dictionaries/routes";
 
 export interface PageMetaCopy {
   title: string;
@@ -67,14 +57,7 @@ export type Dictionary = {
   navProducts: Record<string, string>;
   pages: {
     product: PageCopy;
-    cooperation: PageCopy;
-    estate: PageCopy;
     store: PageCopy;
-    app: PageCopy;
-    exploreConference: PageCopy;
-    about: Record<AboutSlug, PageCopy>;
-    services: Record<ServiceSlug, PageCopy>;
-    company: Record<CompanySlug, PageCopy>;
   };
   products: Record<ProductSlug, ProductCopy>;
 };
@@ -98,29 +81,6 @@ export function getPageCopy(dict: Dictionary, key: PageKey): PageCopy {
   return dict.pages[key];
 }
 
-export function getAboutPageCopy(
-  dict: Dictionary,
-  slug: string,
-): PageCopy | undefined {
-  if (!isAboutSlug(slug)) return undefined;
-  return dict.pages.about[slug];
-}
-
-export function getServicePageCopy(
-  dict: Dictionary,
-  slug: string,
-): PageCopy | undefined {
-  if (!isServiceSlug(slug)) return undefined;
-  return dict.pages.services[slug];
-}
-
-export function getCompanyPageCopy(
-  dict: Dictionary,
-  slug: CompanySlug,
-): PageCopy {
-  return dict.pages.company[slug];
-}
-
 export function getProductCopy(
   dict: Dictionary,
   slug: string,
@@ -135,11 +95,4 @@ export function formatPageTitle(pageTitle: string): string {
 }
 
 export { isLocale };
-export type {
-  AboutSlug,
-  CompanySlug,
-  Locale,
-  PageKey,
-  ProductSlug,
-  ServiceSlug,
-};
+export type { Locale, PageKey, ProductSlug };

@@ -1,0 +1,95 @@
+{
+  "crumbs": {
+    "home": "Acasă",
+    "label": "Fir de navigare"
+  },
+  "whatsapp": "WhatsApp",
+  "whatsappHello": "Bună ziua, ORVIBO! V-am găsit pe orvibo.ro.",
+  "productDetails": "Detalii",
+  "productInquiry": "Cere o ofertă",
+  "allProducts": "Toate produsele",
+  "form": {
+    "title": "Spune‑ne despre proiectul tău",
+    "note": "Echipa noastră internațională răspunde în cel mult o zi lucrătoare.",
+    "fields": {
+      "bussiness": {
+        "label": "Sunt",
+        "error": "Alege tipul de activitate.",
+        "options": [
+          "Alege o variantă",
+          "Distribuitor",
+          "Instalator / integrator",
+          "Constructor / dezvoltator imobiliar",
+          "Hotel / ospitalitate",
+          "Designer / arhitect",
+          "Vânzător online",
+          "Operator de telecomunicații",
+          "Proprietar de locuință",
+          "Altceva"
+        ]
+      },
+      "name": {
+        "label": "Nume",
+        "error": "Scrie‑ți numele."
+      },
+      "company": {
+        "label": "Companie",
+        "error": "Verifică acest câmp."
+      },
+      "email": {
+        "label": "E‑mail",
+        "error": "Scrie‑ți adresa de e‑mail."
+      },
+      "phone": {
+        "label": "Telefon",
+        "error": "Scrie un număr de telefon, cu prefixul țării."
+      },
+      "country": {
+        "label": "Țară / oraș",
+        "error": "Scrie țara sau orașul."
+      },
+      "app": {
+        "label": "WhatsApp",
+        "error": "Verifică acest câmp.",
+        "placeholder": "Dacă diferă de telefon"
+      },
+      "remarks": {
+        "label": "De ce ai nevoie?",
+        "error": "Spune‑ne pe scurt de ce ai nevoie.",
+        "placeholder": "Tipul proiectului, produse, cantități sau întrebări"
+      }
+    },
+    "consent": "Trimițând formularul, ești de acord ca ORVIBO să‑ți folosească datele pentru a‑ți răspunde.",
+    "privacy": "Politica de confidențialitate",
+    "send": "TRIMITE",
+    "success": {
+      "title": "Mulțumim!",
+      "desc": "Formularul a fost trimis.",
+      "text": "Echipa noastră internațională te contactează în cel mult o zi lucrătoare. Pentru un răspuns mai rapid, scrie‑ne pe WhatsApp."
+    },
+    "sendWhatsapp": "Trimite pe WhatsApp",
+    "required": "obligatoriu",
+    "mailSubject": "Cerere de pe orvibo.ro: {type}",
+    "mailIntro": "Bună ziua, echipa ORVIBO,",
+    "fromPage": "Trimis de pe: {page}",
+    "opened": {
+      "title": "Mesajul tău e gata",
+      "desc": "L‑am deschis în aplicația ta de e‑mail.",
+      "text": "Apasă Trimite acolo ca să ajungă la echipa noastră internațională, care răspunde în cel mult o zi lucrătoare. Dacă nu s‑a deschis nicio aplicație de e‑mail, scrie‑ne la {email} sau pe WhatsApp.",
+      "again": "Modifică mesajul"
+    }
+  },
+  "productPage": {
+    "specs": "Specificații",
+    "family": "Familie",
+    "model": "Model",
+    "app": "Aplicație",
+    "appValue": "ORVIBO Home (iOS, Android)",
+    "datasheet": "Fișă tehnică",
+    "datasheetLink": "Cere fișa tehnică",
+    "datasheetSubject": "Cerere fișă tehnică: {name}",
+    "partnerNote": "Ești deja partener ORVIBO? Documentele tehnice și cazurile de service trec prin Partner Hub.",
+    "partnerLink": "Intră în Partner Hub",
+    "whatsappHello": "Bună ziua, ORVIBO! Mă interesează {name}."
+  }
+}

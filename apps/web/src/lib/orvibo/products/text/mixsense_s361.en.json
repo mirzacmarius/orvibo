@@ -1,0 +1,7 @@
+{
+  "meta.description": "Ceiling presence sensor that combines 24 GHz millimetre-wave radar with infrared, so lighting and climate scenes respond to people in the room.",
+  "lead": "Ceiling presence sensor that combines 24 GHz millimetre-wave radar with infrared, so lighting and climate scenes respond to people in the room.",
+  "ks.1": "24 GHz millimetre-wave radar + infrared",
+  "ks.2": "70° detection angle, ceiling height up to 3 m",
+  "ks.3": "Zigbee, AC 100–240 V, Φ70 mm cut-out"
+}

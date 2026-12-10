@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "title": "Devino partener sau distribuitor ORVIBO pentru casa inteligentă",
+    "description": "Programul de parteneriat ORVIBO pentru distribuitori, integratori și instalatori: niveluri Silver, Gold și Platinum, site-uri, publicitate, clienți potențiali și instruire."
+  },
+  "hero": {
+    "eyebrow": "Programul global de parteneriat ORVIBO",
+    "title": "Devino partener ORVIBO pentru casa inteligentă",
+    "lead": "Construiește‑ți afacerea locală cu sisteme smart home, cu o gamă completă de produse, sprijin de marketing și expertiză tehnică.",
+    "cta": "Aplică acum",
+    "alt": "Panouri și întrerupătoare ORVIBO"
+  },
+  "stats": [
+    {
+      "value": "4,5 mil.+",
+      "label": "locuințe deservite în toată lumea"
+    },
+    {
+      "value": "100+",
+      "label": "țări și regiuni"
+    },
+    {
+      "value": "500+",
+      "label": "brevete"
+    },
+    {
+      "value": "1.600+",
+      "label": "magazine smart home"
+    }
+  ],
+  "levels": {
+    "eyebrow": "Niveluri de parteneriat",
+    "title": "Alege‑ți nivelul",
+    "lead": "Stabilim împreună condițiile parteneriatului, după ce discutăm planul tău de afaceri.",
+    "items": [
+      {
+        "name": "Silver",
+        "slogan": "Pornești cu brandul în spatele tău",
+        "revenueLabel": "Venit lunar orientativ",
+        "revenue": "30–90 mii USD",
+        "revenueNote": "ca partener ORVIBO Silver",
+        "purchaseLabel": "Echivalent lunar în achiziții de produse",
+        "purchase": "De la 10.000 USD",
+        "items": [
+          "Propriul site din șablon, ca să te găsească clienții din zonă",
+          "Contacte de clienți transmise de ORVIBO",
+          "Materiale de campanie și de instruire pentru echipa ta"
+        ],
+        "cta": "Aplică acum"
+      },
+      {
+        "name": "Gold",
+        "slogan": "Pune investiția în marketing la treabă",
+        "revenueLabel": "Venit lunar orientativ",
+        "revenue": "90–180 mii USD",
+        "revenueNote": "ca partener ORVIBO Gold",
+        "purchaseLabel": "Echivalent lunar în achiziții de produse",
+        "purchase": "De la 30.000 USD",
+        "items": [
+          "Un site făcut pe măsura afacerii tale locale",
+          "1.000 USD pe lună în publicitate, finanțată și administrată de ORVIBO",
+          "Generare de clienți potențiali cu ajutorul AI",
+          "Prioritate la proiectele și clienții noi disponibili în orașul convenit"
+        ],
+        "cta": "Aplică acum"
+      },
+      {
+        "name": "Platinum",
+        "slogan": "Construiește o prezență regională mai puternică",
+        "revenueLabel": "Venit lunar orientativ",
+        "revenue": "Peste 180 mii USD",
+        "revenueNote": "ca partener ORVIBO Platinum",
+        "purchaseLabel": "Echivalent lunar în achiziții de produse",
+        "purchase": "De la 60.000 USD",
+        "items": [
+          "2.000 USD pe lună în publicitate, finanțată și administrată de ORVIBO",
+          "Administrarea rețelelor sociale, pentru vizibilitate locală",
+          "Generare de clienți potențiali cu ajutorul AI",
+          "Prioritate la proiectele și clienții noi disponibili în regiunea convenită"
+        ],
+        "cta": "Aplică acum"
+      }
+    ],
+    "note": "Fiecare nivel include materiale de marketing ale brandului, resurse pentru campanii, materiale de instruire și coordonarea comenzilor și a service‑ului post‑vânzare.",
+    "disclaimer": "Intervalele de venit sunt orientative, pentru planificarea afacerii, nu profit și nici venit garantat. Rezultatele depind de piața ta, de prețuri și de volumul vânzărilor."
+  },
+  "compare": {
+    "eyebrow": "Comparație",
+    "title": "Ce primește fiecare nivel",
+    "hint": "Glisează ca să compari cele trei niveluri",
+    "head": [
+      "Silver",
+      "Gold",
+      "Platinum"
+    ],
+    "rows": [
+      [
+        "Echivalent lunar în achiziții de produse",
+        "De la 10.000 USD",
+        "De la 30.000 USD",
+        "De la 60.000 USD"
+      ],
+      [
+        "Site local",
+        "Site din șablon",
+        "Site făcut pentru afacerea ta locală",
+        "Site făcut pentru afacerea ta regională"
+      ],
+      [
+        "Oportunități de clienți",
+        "Contacte de clienți transmise de ORVIBO",
+        "Clienți recomandați de ORVIBO și cereri din campaniile publicitare din teritoriul tău",
+        "Prioritate la proiectele și clienții disponibili în regiunea convenită, inclusiv cererile din campaniile publicitare"
+      ],
+      [
+        "Investiție în publicitatea brandului",
+        "Fără buget lunar fix",
+        "1.000 USD pe lună, finanțați și administrați de ORVIBO",
+        "2.000 USD pe lună, finanțați și administrați de ORVIBO"
+      ],
+      [
+        "Generare de clienți cu AI",
+        "–",
+        "Inclusă",
+        "Inclusă"
+      ],
+      [
+        "Prioritate la proiecte și clienți",
+        "Parteneriat fără exclusivitate",
+        "Prioritate în orașul convenit",
+        "Prioritate în regiunea convenită"
+      ],
+      [
+        "Prețuri pentru parteneri",
+        "Lista de prețuri pentru distribuitori",
+        "Listă de prețuri convenită, cu protecție a prețului timp de 12 luni*",
+        "Prețuri negociate, cu protecție a prețului timp de 12 luni*"
+      ],
+      [
+        "Stimulente de creștere",
+        "–",
+        "Bonusuri de performanță stabilite la semnare",
+        "Bonusuri de performanță stabilite la semnare"
+      ],
+      [
+        "Rețele sociale",
+        "Materiale de marketing ale brandului",
+        "Materiale de marketing ale brandului",
+        "Administrarea rețelelor sociale"
+      ]
+    ],
+    "notes": [
+      "Achizițiile sunt în USD și se evaluează pe trimestru calendaristic, lunile compensându‑se în cadrul trimestrului. Niciun nivel nu oferă exclusivitate. Sprijinul, limbile site‑ului, calendarul publicității și repartizarea oportunităților urmează contractul scris; numărul de clienți potențiali și vânzările nu sunt garantate.",
+      "*Protecția prețului urmează contractul: variațiile de curs valutar sau de taxe vamale de peste 5% pot duce la o ajustare documentată a costului, cu o notificare scrisă de cel puțin 60 de zile."
+    ]
+  },
+  "support": {
+    "eyebrow": "Sprijin",
+    "title": "Cum îi sprijinim pe parteneri",
+    "items": [
+      {
+        "title": "Marketing și clienți",
+        "text": "Campanii Google Search și Meta pentru piața ta, pagini de prezentare și un traseu al cererilor către echipa ta, în funcție de nivelul de parteneriat."
+      },
+      {
+        "title": "Soluții și proiecte",
+        "text": "De la planul unei locuințe la o listă de dispozitive și un proiect de sistem pe care le poți oferta, cu referințe din proiecte din alte țări."
+      },
+      {
+        "title": "Showroom și experiență",
+        "text": "Sprijin pentru showroom și mostre, ca clienții să încerce sistemul înainte să cumpere."
+      },
+      {
+        "title": "Instruire și livrare",
+        "text": "Instruire despre produse, vânzare și instalare pentru echipa ta și ingineri la care poți apela în timpul unui proiect."
+      },
+      {
+        "title": "Service și continuitate",
+        "text": "Comenzi, livrări, documentație tehnică și tichete de service post‑vânzare în ORVIBO Partner Hub."
+      }
+    ]
+  },
+  "audiences": {
+    "eyebrow": "Cu cine lucrăm",
+    "title": "Parteneri în fiecare segment al pieței",
+    "cards": [
+      {
+        "id": "distributors",
+        "title": "Distribuitori",
+        "text": "Aduci toată gama ORVIBO în țara ta, aprovizionezi instalatori și dealeri și crești cu sprijinul de marketing și de clienți al nivelului tău de parteneriat.",
+        "alt": "Distribuitori",
+        "links": [
+          "Aplică ca distribuitor"
+        ]
+      },
+      {
+        "id": "integrators",
+        "title": "Integratori și instalatori",
+        "text": "Proiectezi și instalezi sisteme complete pentru locuințe și proiecte, cu fișe tehnice, sprijin la proiectarea sistemului și instruire pentru echipa ta.",
+        "alt": "Integratori și instalatori",
+        "links": [
+          "Aplică ca instalator sau integrator"
+        ]
+      },
+      {
+        "id": "showrooms",
+        "title": "Showroomuri și dealeri",
+        "text": "Arăți sistemul proprietarilor de locuințe și designerilor și predai proiectele instalatorilor din rețeaua ta.",
+        "alt": "Showroomuri și dealeri",
+        "links": [
+          "Vezi videoclipurile din showroomuri",
+          "Aplică acum"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Cum începi",
+    "title": "De la prima discuție la primul proiect",
+    "items": [
+      {
+        "title": "Spune‑ne despre afacerea ta",
+        "text": "Spune‑ne în ce țară lucrezi, ce clienți ai și ce produse vinzi azi."
+      },
+      {
+        "title": "O discuție cu echipa noastră",
+        "text": "Analizăm împreună piața ta și îți propunem un plan de parteneriat."
+      },
+      {
+        "title": "Mostre și instruire",
+        "text": "Echipa ta încearcă produsele și învață să le vândă și să le instaleze."
+      },
+      {
+        "title": "Lansare",
+        "text": "Prima comandă, site‑ul local și campaniile, în funcție de nivelul de parteneriat."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Întrebări",
+    "title": "Întrebări despre parteneriat",
+    "items": [
+      {
+        "q": "Cine poate deveni partener ORVIBO?",
+        "a": "Distribuitori, integratori de sisteme, instalatori și showroomuri care vând sau instalează proiecte smart home, electrice, de securitate sau de amenajare interioară."
+      },
+      {
+        "q": "Oferiți exclusivitate?",
+        "a": "Niciun nivel de parteneriat nu oferă exclusivitate. Partenerii Gold și Platinum au prioritate la proiectele și clienții noi disponibili în orașul sau regiunea convenită."
+      },
+      {
+        "q": "Ce sprijin primesc partenerii?",
+        "a": "Instruire despre produse și instalare, fișe tehnice și proiectarea sistemului pentru proiecte, sprijin de marketing și un traseu pentru service‑ul post‑vânzare prin Partner Hub. Detaliile depind de nivelul de parteneriat."
+      },
+      {
+        "q": "Puteți face produse pentru piața noastră locală?",
+        "a": "Da, pentru volume potrivite. Lanțul nostru de aprovizionare din China poate adapta produsele la nevoile locale, în loturi mici și cu mostre rapide."
+      }
+    ]
+  },
+  "apply": {
+    "eyebrow": "Contact",
+    "title": "Aplică pentru a deveni partener",
+    "lead": "Distribuitor, instalator, dezvoltator sau hotel: spune‑ne la ce lucrezi. Răspundem în cel mult o zi lucrătoare, iar proprietarilor de locuințe le recomandăm un partener local."
+  },
+  "whatsappHello": "Bună ziua, echipa ORVIBO, aș vrea să discutăm despre un parteneriat în țara mea.",
+  "level": {
+    "label": "Nivel de parteneriat",
+    "options": [
+      "Încă nu știu",
+      "Silver",
+      "Gold",
+      "Platinum"
+    ]
+  }
+}

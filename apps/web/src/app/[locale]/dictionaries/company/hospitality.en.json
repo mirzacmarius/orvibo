@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "Smart Hotel Room Control | ORVIBO",
+    "description": "ORVIBO guest-room control for hotels and serviced apartments: MixPad panels, curtain motors, lighting and air-conditioning control with simple scenes."
+  },
+  "hero": {
+    "eyebrow": "Hotels and serviced apartments",
+    "title": "Guest rooms that are simple to use",
+    "lead": "Lights, curtains and air conditioning on one panel by the bed and one by the door, with scenes for arrival and sleep.",
+    "buttons": ["Send Inquiry", "See the hotel project"]
+  },
+  "types": {
+    "eyebrow": "By type of property",
+    "title": "From boutique hotels to serviced apartments",
+    "items": [
+      {
+        "title": "Boutique hotels and resorts",
+        "text": "Panels by the bed and the door, Welcome and Sleep scenes, and curtains that open with the morning scene."
+      },
+      {
+        "title": "Serviced apartments and co-living",
+        "text": "Smart locks with temporary codes and cards for each stay, and room control that guests understand without instructions."
+      },
+      {
+        "title": "Retrofit of existing rooms",
+        "text": "Wireless Zigbee devices, panels for standard wall boxes and IR control of the existing air conditioners keep building work small."
+      }
+    ]
+  },
+  "room": {
+    "eyebrow": "In the room",
+    "title": "What a guest room includes",
+    "items": [
+      {
+        "title": "Bedside and door panels",
+        "text": "MixPad panels control the room lights, curtains and air conditioning from one screen, with clear icons for every guest."
+      },
+      {
+        "title": "Scenes for every moment",
+        "text": "Welcome, Sleep, Reading and Leave scenes switch several devices with one tap."
+      },
+      {
+        "title": "Curtains and lighting",
+        "text": "Curtain motors at 28 dB and dimmable lighting for a calm room."
+      },
+      {
+        "title": "Climate that follows the room",
+        "text": "Thermostats and IR control for existing air conditioners, with door sensors that can stop cooling when a window or balcony door is open."
+      },
+      {
+        "title": "Smart locks",
+        "text": "Card, code and app access for serviced apartments and boutique hotels."
+      },
+      {
+        "title": "One system to maintain",
+        "text": "Devices from one manufacturer, with support from the local ORVIBO partner."
+      }
+    ]
+  },
+  "develop": {
+    "eyebrow": "Project development",
+    "title": "Developed for your hotel",
+    "lead": "For confirmed hotel projects, our engineering team scopes and develops the functions the property needs, together with you and the local partner.",
+    "cta": "Talk about a hotel project",
+    "items": [
+      "Integration with the hotel PMS for check-in, check-out and room status",
+      "Do-not-disturb and make-up-room status from the room panel",
+      "Energy saving when the room is empty: lights and air conditioning switch off",
+      "A dashboard for staff to see rooms, devices and alerts",
+      "Panel screens and scenes with the hotel brand",
+      "Links to the existing air-conditioning, access-control and building systems"
+    ]
+  },
+  "steps": {
+    "eyebrow": "How a hotel project runs",
+    "title": "From room types to the last floor",
+    "items": [
+      {
+        "title": "Share the room types",
+        "text": "Send the floor plans, list the room types and tell us which air-conditioning and access-control systems the hotel already uses."
+      },
+      {
+        "title": "Device list and quote",
+        "text": "We propose the devices per room type and the local partner quotes them."
+      },
+      {
+        "title": "Sample room",
+        "text": "We fit out one sample room so your team can test the controls before the other floors are installed."
+      },
+      {
+        "title": "Roll-out and support",
+        "text": "Installation floor by floor, staff training and after-sales support from the partner."
+      }
+    ]
+  },
+  "project": {
+    "eyebrow": "Hotel project",
+    "title": "Trembesi Hotel",
+    "lead": "BSD City, Indonesia",
+    "link": "See the project",
+    "text": "Trembesi Hotel in BSD City uses MixPad panels, motorized curtains and smart lighting in its rooms and shared spaces."
+  },
+  "products": {
+    "eyebrow": "Products",
+    "title": "Used in guest rooms"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Planning a project?",
+    "lead": "Planning a new hotel or a retrofit? Share your room count, room types and existing HVAC or access-control systems so we can review the scope with you.",
+    "cta": "Talk to our team"
+  }
+}

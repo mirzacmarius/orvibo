@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Smart Apartments for Real Estate Developers | ORVIBO",
+    "description": "Smart home packages for residential developments: locks, MixPad panels, switches and sensors per unit type, a sample apartment and support to handover."
+  },
+  "hero": {
+    "eyebrow": "Apartments and developments",
+    "title": "Smart apartments, delivered at project scale",
+    "lead": "A package for each unit type, a sample apartment before roll-out and one supplier for locks, panels, switches and sensors.",
+    "buttons": ["Send Inquiry", "See projects"],
+    "caption": "The Velaris Residences, Pasig, Philippines, an ORVIBO project (architectural illustration)"
+  },
+  "packages": {
+    "eyebrow": "Packages",
+    "title": "Three ways to equip a unit",
+    "lead": "Packages are adapted per project and per unit type. Your local partner quotes them.",
+    "tiers": [
+      {
+        "unit": "For every apartment door",
+        "title": "Access",
+        "items": [
+          "C1 smart lock: fingerprint, code, card, NFC and app",
+          "Temporary codes for agents, cleaners and guests",
+          "Battery life of 400+ days, mechanical key as backup"
+        ],
+        "note": "Fits buildings where the smart lock is the main selling point."
+      },
+      {
+        "unit": "For mid-range apartments",
+        "title": "Access + control",
+        "items": [
+          "C1 or V5 smart lock",
+          "MixPad panel in the living room",
+          "Smart switches and a curtain motor",
+          "One app for the owner"
+        ],
+        "note": "Adds a living-room panel, smart switches and a curtain motor to the smart-lock package."
+      },
+      {
+        "unit": "For premium units and villas",
+        "title": "Smart apartment",
+        "items": [
+          "Smart lock with video intercom (V5)",
+          "MixPad panels in living room and bedrooms",
+          "Smart switches, curtains and lighting scenes",
+          "Smoke, water leak and door sensors",
+          "IR control for the TV, and air conditioning by IR or a MixStation system"
+        ],
+        "note": "For projects that sell smart living as part of the unit."
+      }
+    ],
+    "note": "No prices are published: quotes depend on the country, the partner and the volume."
+  },
+  "planner": {
+    "title": "Get a first device list",
+    "text": "Choose a package and enter how many units of each type you are building. Send the list with your inquiry and your local partner confirms it from the floor plans.",
+    "packageLabel": "Package",
+    "unitsLabel": "Units per type",
+    "empty": "Enter the number of units to see the device list.",
+    "send": "Send this list with my inquiry",
+    "note": "Indicative quantities for planning. Your local partner confirms the final list and quotes it from your floor plans.",
+    "products": {
+      "c1": "C1 smart door lock",
+      "v5": "V5 face-recognition smart lock",
+      "mp7": "MixPad 7",
+      "mp10": "MixPad 10",
+      "mp4": "MixPad 4",
+      "tp": "Touch Pro",
+      "ms": "MixSwitch series",
+      "g1": "G1 curtain motor",
+      "smoke": "Smoke sensor",
+      "leak": "Water leak sensor",
+      "door": "Door & window sensor"
+    },
+    "packages": ["Access", "Access + control", "Smart apartment"],
+    "types": [
+      "Studio / 1 bedroom",
+      "2 bedrooms",
+      "3 bedrooms",
+      "4+ bedrooms or villa"
+    ],
+    "per": "{q} per unit",
+    "units": "Total units",
+    "topic": "Device list estimate",
+    "projectTotal": "Project total"
+  },
+  "steps": {
+    "eyebrow": "How a project runs",
+    "title": "From floor plans to handover",
+    "items": [
+      {
+        "title": "Share the plans",
+        "text": "Send floor plans for each unit type and the handover date."
+      },
+      {
+        "title": "Package and quote",
+        "text": "We propose a device list per unit type and the partner quotes it."
+      },
+      {
+        "title": "Sample apartment",
+        "text": "One unit is installed first so your team and buyers can try it."
+      },
+      {
+        "title": "Roll-out and handover",
+        "text": "Installation by unit, owner app set-up and after-sales support."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Developments with ORVIBO",
+    "link": "All projects"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Planning a project?",
+    "lead": "Send the number of units, the unit types and the handover date. If floor plans are ready, we will follow up by email to review them.",
+    "cta": "Talk to our team"
+  }
+}

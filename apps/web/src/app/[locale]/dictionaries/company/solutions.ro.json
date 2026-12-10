@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Soluții smart home pentru case, dezvoltatori și hoteluri | ORVIBO",
+    "description": "Soluții ORVIBO de casă inteligentă pentru vile, ansambluri rezidențiale și hoteluri: panouri, întrerupătoare, iluminat, draperii, încuietori, senzori și climatizare."
+  },
+  "hero": {
+    "title": "Sisteme inteligente pentru orice tip de proiect",
+    "lead": "Aceleași produse ORVIBO, puse împreună pentru o singură casă, un ansamblu rezidențial sau un hotel."
+  },
+  "alt": "Vilă din sticlă la apus, cu iluminat ORVIBO",
+  "cards": [
+    {
+      "tag": "Case și vile",
+      "title": "Control pentru toată casa, în vile și apartamente",
+      "more": "Vezi soluția"
+    },
+    {
+      "tag": "Apartamente și ansambluri",
+      "title": "Apartamente inteligente la scară de proiect",
+      "more": "Vezi soluția"
+    },
+    {
+      "tag": "Hoteluri și apartamente hoteliere",
+      "title": "Camere de oaspeți ușor de folosit",
+      "more": "Vezi soluția"
+    }
+  ],
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Plănuiești un proiect?",
+    "lead": "Spune‑ne la ce lucrezi și îți răspundem în cel mult o zi lucrătoare.",
+    "cta": "Vorbește cu echipa noastră"
+  }
+}

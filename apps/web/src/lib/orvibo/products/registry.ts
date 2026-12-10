@@ -1,4 +1,7 @@
 import { ProductSpecView } from "@/components/orvibo/product/ProductSpecView";
+import { Artisbox1Overview } from "@/components/orvibo/products/artisbox_1/Artisbox1Overview";
+import { Artisbox1Phone } from "@/components/orvibo/products/artisbox_1/Artisbox1Phone";
+import { Artisbox1Spec } from "@/components/orvibo/products/artisbox_1/Artisbox1Spec";
 import { ArtisboxPlayOverview } from "@/components/orvibo/products/artisbox_play/ArtisboxPlayOverview";
 import { ArtisboxPlaySpec } from "@/components/orvibo/products/artisbox_play/ArtisboxPlaySpec";
 import { BachOverview } from "@/components/orvibo/products/bach/BachOverview";
@@ -38,6 +41,11 @@ import { GaosiOverview } from "@/components/orvibo/products/gaosi/GaosiOverview"
 import { GaosiPhone } from "@/components/orvibo/products/gaosi/GaosiPhone";
 import { GasSensorOverview } from "@/components/orvibo/products/gas_sensor/GasSensorOverview";
 import { GasSensorPhone } from "@/components/orvibo/products/gas_sensor/GasSensorPhone";
+import { globalProductView } from "@/components/orvibo/products/global/GlobalProductView";
+import {
+  GLOBAL_PRODUCTS,
+  GLOBAL_PRODUCT_SLUGS,
+} from "@/components/orvibo/products/global/globalProducts";
 import { JidachengOverview } from "@/components/orvibo/products/jidacheng/JidachengOverview";
 import { JidachengPhone } from "@/components/orvibo/products/jidacheng/JidachengPhone";
 import { LightOverview } from "@/components/orvibo/products/light/LightOverview";
@@ -53,6 +61,8 @@ import { MixpadM2Overview } from "@/components/orvibo/products/mixpad_m2/MixpadM
 import { MixpadM2Phone } from "@/components/orvibo/products/mixpad_m2/MixpadM2Phone";
 import { MixpadMirrorOverview } from "@/components/orvibo/products/mixpad_mirror/MixpadMirrorOverview";
 import { MixpadPlusOverview } from "@/components/orvibo/products/mixpad_plus/MixpadPlusOverview";
+import { MixpadSOverview } from "@/components/orvibo/products/mixpad_s/MixpadSOverview";
+import { MixpadSPhone } from "@/components/orvibo/products/mixpad_s/MixpadSPhone";
 import { MixpadS2Overview } from "@/components/orvibo/products/mixpad_s2/MixpadS2Overview";
 import { MixpadS2Spec } from "@/components/orvibo/products/mixpad_s2/MixpadS2Spec";
 import { MixpadSFlagshipOverview } from "@/components/orvibo/products/mixpad_s_flagship/MixpadSFlagshipOverview";
@@ -66,6 +76,8 @@ import { MixstationOverview } from "@/components/orvibo/products/mixstation/Mixs
 import { MixstationPhone } from "@/components/orvibo/products/mixstation/MixstationPhone";
 import { MotorDb28Overview } from "@/components/orvibo/products/motor_db28/MotorDb28Overview";
 import { MotorDb28Phone } from "@/components/orvibo/products/motor_db28/MotorDb28Phone";
+import { P20Overview } from "@/components/orvibo/products/p20/P20Overview";
+import { P20Phone } from "@/components/orvibo/products/p20/P20Phone";
 import { PhotoelectricAlarmOverview } from "@/components/orvibo/products/photoelectric_alarm/PhotoelectricAlarmOverview";
 import { PhotoelectricAlarmPhone } from "@/components/orvibo/products/photoelectric_alarm/PhotoelectricAlarmPhone";
 import { SoproQOverview } from "@/components/orvibo/products/q/SoproQOverview";
@@ -74,6 +86,8 @@ import { Q3Overview } from "@/components/orvibo/products/q3/Q3Overview";
 import { Q3Phone } from "@/components/orvibo/products/q3/Q3Phone";
 import { RobotR2Overview } from "@/components/orvibo/products/robot_r2/RobotR2Overview";
 import { RobotR2Spec } from "@/components/orvibo/products/robot_r2/RobotR2Spec";
+import { RoundmirrorOverview } from "@/components/orvibo/products/roundmirror/RoundmirrorOverview";
+import { RoundmirrorPhone } from "@/components/orvibo/products/roundmirror/RoundmirrorPhone";
 import { SoproSOverview } from "@/components/orvibo/products/s/SoproSOverview";
 import { SoproSPhone } from "@/components/orvibo/products/s/SoproSPhone";
 import { SoproSSpec } from "@/components/orvibo/products/s/SoproSSpec";
@@ -627,6 +641,63 @@ const definitions: ProductDefinition[] = [
     View: PhotoelectricAlarmOverview,
     PhoneView: PhotoelectricAlarmPhone,
   },
+  {
+    slug: "artisbox_1",
+    title: "ArtisBox 1 Wall Art Speaker",
+    rootClass: "artisbox_1",
+    tabs: [
+      { id: "overview", label: "Overview" },
+      { id: "spec", label: "Specifications", segment: "spec" },
+    ],
+    View: Artisbox1Overview,
+    PhoneView: Artisbox1Phone,
+    segmentViews: { spec: Artisbox1Spec },
+  },
+  {
+    slug: "roundmirror",
+    title: "Smart Round Mirror",
+    rootClass: "roundmirror",
+    tabs: [{ id: "overview", label: "Overview" }],
+    View: RoundmirrorOverview,
+    PhoneView: RoundmirrorPhone,
+  },
+  {
+    slug: "p20",
+    title: "Smart Lock P20",
+    rootClass: "p20",
+    tabs: [
+      { id: "overview", label: "Overview" },
+      { id: "spec", label: "Specifications", segment: "spec" },
+    ],
+    View: P20Overview,
+    PhoneView: P20Phone,
+    segmentViews: { spec: ProductSpecView },
+  },
+  {
+    slug: "mixpad_s",
+    title: "MixPad S Smart Control Panel",
+    rootClass: "mixpad_s",
+    tabs: [
+      { id: "overview", label: "Overview" },
+      { id: "spec", label: "Specifications", segment: "spec" },
+    ],
+    View: MixpadSOverview,
+    PhoneView: MixpadSPhone,
+    segmentViews: { spec: ProductSpecView },
+  },
+  // Products only global.orvibo.com shows: one shared page after its layout.
+  ...GLOBAL_PRODUCT_SLUGS.map(
+    (slug): ProductDefinition => ({
+      slug,
+      title: GLOBAL_PRODUCTS[slug].title,
+      rootClass: "global_product",
+      tabs: [
+        { id: "overview", label: "Overview", sectionId: "overview" },
+        { id: "specs", label: "Specifications", sectionId: "specs" },
+      ],
+      View: globalProductView(slug),
+    }),
+  ),
 ];
 
 const bySlug = new Map(definitions.map((product) => [product.slug, product]));

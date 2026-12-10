@@ -1,0 +1,7 @@
+{
+  "meta.description": "Fingerprint, card, NFC, password and app with 400+ days of battery and an STM32 encryption chip.",
+  "lead": "Fingerprint, card, NFC, password and app with 400+ days of battery and an STM32 encryption chip.",
+  "ks.1": "Fingerprint (FAR < 0.0001%), IC card, phone NFC, password, remote authorization and key",
+  "ks.2": "400+ days battery life",
+  "ks.3": "STM32 encryption chip and EMP-Protect technology"
+}

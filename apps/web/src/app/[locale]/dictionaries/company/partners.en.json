@@ -1,0 +1,276 @@
+{
+  "meta": {
+    "title": "Become an ORVIBO Smart Home Partner or Distributor",
+    "description": "ORVIBO partner program for distributors, integrators and installers: Silver, Gold and Platinum levels, websites, advertising, leads and training."
+  },
+  "hero": {
+    "eyebrow": "ORVIBO Global Partner Program",
+    "title": "Become an ORVIBO smart home partner",
+    "lead": "Build your local smart home business with a complete product line, marketing support and technical expertise.",
+    "cta": "Apply now",
+    "alt": "ORVIBO panels and switches"
+  },
+  "stats": [
+    {
+      "value": "4.5M+",
+      "label": "households served worldwide"
+    },
+    {
+      "value": "100+",
+      "label": "countries and regions"
+    },
+    {
+      "value": "500+",
+      "label": "patents"
+    },
+    {
+      "value": "1,600+",
+      "label": "smart home stores"
+    }
+  ],
+  "levels": {
+    "eyebrow": "Partner levels",
+    "title": "Choose your level",
+    "lead": "We agree the partnership terms together after discussing your business plan.",
+    "items": [
+      {
+        "name": "Silver",
+        "slogan": "Start with the brand behind you",
+        "revenueLabel": "Illustrative monthly revenue",
+        "revenue": "US$30k–90k",
+        "revenueNote": "as an ORVIBO Silver partner",
+        "purchaseLabel": "Monthly product purchase equivalent",
+        "purchase": "From US$10,000",
+        "items": [
+          "Your own template website to get discovered locally",
+          "Contact leads shared by ORVIBO",
+          "Campaign and training resources for your team"
+        ],
+        "cta": "Apply now"
+      },
+      {
+        "name": "Gold",
+        "slogan": "Put marketing investment to work",
+        "revenueLabel": "Illustrative monthly revenue",
+        "revenue": "US$90k–180k",
+        "revenueNote": "as an ORVIBO Gold partner",
+        "purchaseLabel": "Monthly product purchase equivalent",
+        "purchase": "From US$30,000",
+        "items": [
+          "A custom website built around your local business",
+          "US$1,000/month in advertising funded and placed by ORVIBO",
+          "AI-powered lead generation support",
+          "Priority for available new projects and leads in your agreed city"
+        ],
+        "cta": "Apply now"
+      },
+      {
+        "name": "Platinum",
+        "slogan": "Build a stronger regional presence",
+        "revenueLabel": "Illustrative monthly revenue",
+        "revenue": "US$180k+",
+        "revenueNote": "as an ORVIBO Platinum partner",
+        "purchaseLabel": "Monthly product purchase equivalent",
+        "purchase": "From US$60,000",
+        "items": [
+          "US$2,000/month in advertising funded and placed by ORVIBO",
+          "Social media management for your local visibility",
+          "AI-powered lead generation support",
+          "Priority for available new projects and leads in your agreed region"
+        ],
+        "cta": "Apply now"
+      }
+    ],
+    "note": "Every level includes brand marketing assets, campaign resources, training materials, and order and after-sales coordination.",
+    "disclaimer": "Revenue ranges are illustrative for business planning, not profit or guaranteed income. Results depend on your market, pricing and sales volume."
+  },
+  "compare": {
+    "eyebrow": "Compare",
+    "title": "What each level gets",
+    "hint": "Swipe to compare the three levels",
+    "head": [
+      "Silver",
+      "Gold",
+      "Platinum"
+    ],
+    "rows": [
+      [
+        "Monthly product purchase equivalent",
+        "From US$10,000",
+        "From US$30,000",
+        "From US$60,000"
+      ],
+      [
+        "Local website",
+        "Template website",
+        "Custom website for your local business",
+        "Custom website for your regional business"
+      ],
+      [
+        "Customer opportunities",
+        "Contact leads shared by ORVIBO",
+        "Leads referred by ORVIBO and inquiries from ad campaigns in your territory",
+        "Priority for available projects and leads in the agreed region, including inquiries from ad campaigns"
+      ],
+      [
+        "Brand advertising investment",
+        "No fixed monthly budget",
+        "US$1,000/month, funded and placed by ORVIBO",
+        "US$2,000/month, funded and placed by ORVIBO"
+      ],
+      [
+        "AI-powered lead generation",
+        "–",
+        "Included",
+        "Included"
+      ],
+      [
+        "Project and lead priority",
+        "Non-exclusive partnership",
+        "Priority in your agreed city",
+        "Priority in your agreed region"
+      ],
+      [
+        "Partner pricing",
+        "Distributor price list",
+        "Agreed partner price list with 12-month price protection*",
+        "Negotiated partner pricing with 12-month price protection*"
+      ],
+      [
+        "Growth incentives",
+        "–",
+        "Performance rebates agreed at signing",
+        "Performance rebates agreed at signing"
+      ],
+      [
+        "Social media",
+        "Brand marketing resources",
+        "Brand marketing resources",
+        "Social media management"
+      ]
+    ],
+    "notes": [
+      "Purchases are in USD and assessed by calendar quarter, with months balancing within that quarter. All levels are non-exclusive. Support scope, website languages, ad schedules and opportunity allocation follow the written agreement; lead volume and sales are not guaranteed.",
+      "*Price protection follows the agreement: exchange-rate or tariff changes over 5% may trigger a documented cost adjustment with at least 60 days written notice."
+    ]
+  },
+  "support": {
+    "eyebrow": "Support",
+    "title": "How we support partners",
+    "items": [
+      {
+        "title": "Marketing and leads",
+        "text": "Google Search and Meta campaigns for your market, landing pages and an inquiry route to your team, depending on the partner level."
+      },
+      {
+        "title": "Solutions and projects",
+        "text": "From a floor plan to a device list and system design you can quote, with references from projects abroad."
+      },
+      {
+        "title": "Showroom and experience",
+        "text": "Showroom and sample support so customers can try the system before they buy."
+      },
+      {
+        "title": "Training and delivery",
+        "text": "Product, sales and installation training for your staff, and engineers to call during a project."
+      },
+      {
+        "title": "Service and continuity",
+        "text": "Orders, shipments, technical documents and after-sales tickets in the ORVIBO Partner Hub."
+      }
+    ]
+  },
+  "audiences": {
+    "eyebrow": "Who we work with",
+    "title": "Partners in every part of the market",
+    "cards": [
+      {
+        "id": "distributors",
+        "title": "Distributors",
+        "text": "Carry the full ORVIBO line in your country, supply installers and dealers, and grow with the marketing and lead support of your partner level.",
+        "alt": "Distributors",
+        "links": [
+          "Apply as a distributor"
+        ]
+      },
+      {
+        "id": "integrators",
+        "title": "Integrators & installers",
+        "text": "Design and install complete systems for homes and projects, with datasheets, system design support and training for your team.",
+        "alt": "Integrators & installers",
+        "links": [
+          "Apply as an installer or integrator"
+        ]
+      },
+      {
+        "id": "showrooms",
+        "title": "Showrooms & dealers",
+        "text": "Show the system to homeowners and designers, and hand projects to installers in your network.",
+        "alt": "Showrooms & dealers",
+        "links": [
+          "Watch the showroom videos",
+          "Apply now"
+        ]
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "How to start",
+    "title": "From first conversation to first project",
+    "items": [
+      {
+        "title": "Tell us about your business",
+        "text": "Tell us the country you work in, the customers you serve and the products you sell today."
+      },
+      {
+        "title": "A call with our team",
+        "text": "We look at your market together and suggest a partner plan."
+      },
+      {
+        "title": "Samples and training",
+        "text": "Your team tries the products and learns to sell and install them."
+      },
+      {
+        "title": "Launch",
+        "text": "First order, local website and campaigns depending on your partner level."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Partner questions",
+    "items": [
+      {
+        "q": "Who can become an ORVIBO partner?",
+        "a": "Distributors, system integrators, installers and showrooms that sell or install smart-home, electrical, security or interior projects."
+      },
+      {
+        "q": "Do you give exclusivity?",
+        "a": "All partner levels are non-exclusive. Gold and Platinum partners get priority for available new projects and leads in their agreed city or region."
+      },
+      {
+        "q": "What support do partners get?",
+        "a": "Product and installation training, datasheets and system design for projects, marketing support and an after-sales route through the Partner Hub. The details depend on the partner level."
+      },
+      {
+        "q": "Can you make products for our local market?",
+        "a": "Yes, for suitable volumes. Our supply chain in China can adapt products for local needs with small batches and fast samples."
+      }
+    ]
+  },
+  "apply": {
+    "eyebrow": "Contact",
+    "title": "Apply to become a partner",
+    "lead": "Distributor, installer, developer or hotel: tell us what you are working on. We reply within one business day, and connect homeowners with a local partner."
+  },
+  "whatsappHello": "Hello ORVIBO, I would like to discuss a partnership in my country.",
+  "level": {
+    "label": "Partner level",
+    "options": [
+      "No preference yet",
+      "Silver",
+      "Gold",
+      "Platinum"
+    ]
+  }
+}

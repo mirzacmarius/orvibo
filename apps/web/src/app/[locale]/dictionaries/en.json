@@ -74,6 +74,8 @@
     "mixpadMirror": "MixPad Mirror Smart Bathroom Mirror",
     "robotR2": "R2 Robot Vacuum & Mop",
     "artisbox": "ArtisBox Play HiFi Speaker",
+    "artisbox1": "ArtisBox 1 Wall Art Speaker",
+    "roundmirror": "Smart Round Mirror",
     "xiaofang": "Xiaofang Smart Remote",
     "s30c": "S30c Smart Plug"
   },
@@ -86,39 +88,6 @@
       "title": "Products",
       "lead": "Smart panels, switches, lighting, curtains, security and whole-home automation from ORVIBO."
     },
-    "cooperation": {
-      "meta": {
-        "title": "Dealer program",
-        "description": "Partner with ORVIBO — dealer incentives, training, and smart-home retail support."
-      },
-      "title": "Dealer program",
-      "lead": "Seize the smart-home opportunity with ORVIBO's dealer and distributor program.",
-      "sections": {
-        "opportunity": "Capture the smart-home growth wave",
-        "homeEconomy": "Home economy rises — elevate the at-home experience",
-        "brand": "Premium whole-home smart brand",
-        "design": "Technology and aesthetics — award-winning product design",
-        "investors": "Strategic investment from Evergrande, Midea Real Estate & Red Star Macalline",
-        "realEstate": "Proven smart real-estate delivery capability",
-        "families": "Premium whole-home intelligence for quality households worldwide",
-        "partners": "Top real-estate and hospitality partners nationwide",
-        "stores": "Mature offline retail operations",
-        "policy": "Comprehensive franchise policy for whole-home intelligence",
-        "subsidy": "Strong subsidies to support new stores",
-        "traffic": "Targeted traffic to drive in-store conversion",
-        "training": "Expert trainers — one-to-one coaching",
-        "zhijiayi": "Zhijiayi — one-stop smart-home marketing platform",
-        "cta": "Become a dealer / distributor"
-      }
-    },
-    "estate": {
-      "meta": {
-        "title": "Real estate projects",
-        "description": "ORVIBO whole-home smart solutions for residential and commercial real-estate developments."
-      },
-      "title": "Real estate projects",
-      "lead": "Deliver premium whole-home intelligence for landmark developments."
-    },
     "store": {
       "meta": {
         "title": "Offline stores",
@@ -126,182 +95,6 @@
       },
       "title": "Offline stores",
       "lead": "Visit an ORVIBO experience store to explore whole-home smart living."
-    },
-    "app": {
-      "meta": {
-        "title": "ORVIBO Home app",
-        "description": "Download the ORVIBO Home app to control devices, scenes, and whole-home automation."
-      },
-      "title": "ORVIBO Home app",
-      "lead": "Control your whole-home smart system from your phone."
-    },
-    "exploreConference": {
-      "meta": {
-        "title": "Product launches",
-        "description": "Watch ORVIBO product launch events and keynote videos."
-      },
-      "title": "Product launches",
-      "lead": "Explore launch events and films from ORVIBO."
-    },
-    "about": {
-      "about_us": {
-        "meta": {
-          "title": "Company profile",
-          "description": "ORVIBO leads whole-home smart living with HomeAI OS, MixPad panels, lighting, security, and integrated HVAC."
-        },
-        "title": "Company profile",
-        "lead": "ORVIBO is a global leader in core smart-home categories.",
-        "hero": "ORVIBO is globally leading in the core categories of the smart home industry",
-        "homeAi": "ORVIBO secure and stable HomeAI OS supports Matter & GPT, whole-house energy management, and infinite OTA upgrades.",
-        "mixpad": "MixPad — the world's first multi-function smart voice switch, nine innovations in four years",
-        "lighting": "Smart lighting — precise dimming across 8 categories and 300+ best-selling fixtures",
-        "lock": "Smart door locks — award-winning design and six convenient unlocking methods",
-        "curtain": "Smart shading — accurate control with ultra-long-range coverage and quick retrofit",
-        "security": "Smart security — cameras, sensors, and emergency products for whole-home protection",
-        "mixstation": "MixStation — integrated central HVAC, hot water, and heating in one energy-saving system",
-        "scale": "ORVIBO has served over 4.5 million households worldwide",
-        "realEstate": "Preferred smart-home brand for real-estate developers and operators",
-        "carriers": "Strategic partner to China's major telecom smart-home platforms",
-        "stores": "More than 1,600 smart home stores in 100+ countries and regions",
-        "design": "World-class product design — winner of major international design awards",
-        "philosophy": "We combine technology and aesthetics to bring delightful intelligent living to the world."
-      },
-      "culture": {
-        "meta": {
-          "title": "Culture",
-          "description": "ORVIBO culture — accelerating the global tech-residential process with technology and aesthetics."
-        },
-        "title": "Culture",
-        "lead": "Accelerating the global tech-residential process with technology and aesthetics.",
-        "mission": "ORVIBO is a global leading whole-house smart home solution provider since 2011.",
-        "exploration": "Continuous exploration — we stay close to users and exceed expectations.",
-        "strivers": "Success comes from strivers — we pursue excellence, not mediocrity."
-      },
-      "join_us": {
-        "meta": {
-          "title": "Careers",
-          "description": "Join ORVIBO — build the future of whole-home intelligence."
-        },
-        "title": "Careers",
-        "lead": "Join us to shape the next era of smart living."
-      },
-      "contact": {
-        "meta": {
-          "title": "Contact us",
-          "description": "Contact ORVIBO for partnerships, support, and business inquiries."
-        },
-        "title": "Contact us",
-        "lead": "Reach our team for partnerships, projects, and customer support.",
-        "cta": "Become a Partner/Distributor"
-      }
-    },
-    "services": {
-      "customization": {
-        "meta": {
-          "title": "Custom solutions",
-          "description": "ORVIBO custom smart-home design — consultation, planning, installation, and after-sales service."
-        },
-        "title": "Custom solutions",
-        "lead": "End-to-end smart-home customization for homes, hotels, and commercial spaces."
-      },
-      "case": {
-        "meta": {
-          "title": "Featured projects",
-          "description": "ORVIBO reference projects — smart homes, hotels, real estate, and offices."
-        },
-        "title": "Featured projects",
-        "lead": "Selected case studies across smart home, hospitality, real estate, and workspace."
-      }
-    },
-    "company": {
-      "about": {
-        "meta": {
-          "title": "About us",
-          "description": "ORVIBO has designed and made smart home systems in Shenzhen since 2011: more than 4.5 million households, 500+ real estate projects, 100+ countries and 17 iF Design Awards."
-        },
-        "title": "About us",
-        "lead": "ORVIBO has designed and made smart home systems in Shenzhen since 2011: more than 4.5 million households, 500+ real estate projects, 100+ countries and 17 iF Design Awards."
-      },
-      "contact": {
-        "meta": {
-          "title": "Contact",
-          "description": "Talk to the ORVIBO international team about distribution, projects and product questions."
-        },
-        "title": "Contact",
-        "lead": "Talk to the ORVIBO international team about distribution, projects and product questions."
-      },
-      "partners": {
-        "meta": {
-          "title": "Become a partner",
-          "description": "The ORVIBO partner program for distributors, integrators and installers: Silver, Gold and Platinum levels, with websites, advertising, leads and training."
-        },
-        "title": "Become a partner",
-        "lead": "The ORVIBO partner program for distributors, integrators and installers: Silver, Gold and Platinum levels, with websites, advertising, leads and training."
-      },
-      "projects": {
-        "meta": {
-          "title": "Projects",
-          "description": "ORVIBO smart home projects in Dubai, Ho Chi Minh City, Bangkok, Indonesia, the Philippines, Australia and China: apartments, residences and hotels."
-        },
-        "title": "Projects",
-        "lead": "ORVIBO smart home projects in Dubai, Ho Chi Minh City, Bangkok, Indonesia, the Philippines, Australia and China: apartments, residences and hotels."
-      },
-      "news": {
-        "meta": {
-          "title": "News and insights",
-          "description": "ORVIBO company news and practical guides to smart home systems for distributors, installers, property developers and hotels."
-        },
-        "title": "News and insights",
-        "lead": "ORVIBO company news and practical guides to smart home systems for distributors, installers, property developers and hotels."
-      },
-      "support": {
-        "meta": {
-          "title": "Support",
-          "description": "Download the ORVIBO Home app, read common questions and get service through your local partner or the ORVIBO international team."
-        },
-        "title": "Support",
-        "lead": "Download the ORVIBO Home app, read common questions and get service through your local partner or the ORVIBO international team."
-      },
-      "privacy": {
-        "meta": {
-          "title": "Privacy policy",
-          "description": "How ORVIBO uses the details you send through this website."
-        },
-        "title": "Privacy policy",
-        "lead": "How ORVIBO uses the details you send through this website."
-      },
-      "solutions": {
-        "meta": {
-          "title": "Solutions",
-          "description": "ORVIBO smart home systems for villas, apartment developments and hotels: panels, switches, lighting, curtains, locks, sensors and climate control."
-        },
-        "title": "Solutions",
-        "lead": "ORVIBO smart home systems for villas, apartment developments and hotels: panels, switches, lighting, curtains, locks, sensors and climate control."
-      },
-      "homes": {
-        "meta": {
-          "title": "Smart homes",
-          "description": "Whole-home control for villas and apartments: MixPad panels, smart switches, lighting, curtains, locks and sensors, installed by local partners."
-        },
-        "title": "Smart homes",
-        "lead": "Whole-home control for villas and apartments: MixPad panels, smart switches, lighting, curtains, locks and sensors, installed by local partners."
-      },
-      "developers": {
-        "meta": {
-          "title": "Real estate developers",
-          "description": "Smart home packages for residential developments: locks, MixPad panels, switches and sensors for each unit type, a sample apartment and support through to handover."
-        },
-        "title": "Real estate developers",
-        "lead": "Smart home packages for residential developments: locks, MixPad panels, switches and sensors for each unit type, a sample apartment and support through to handover."
-      },
-      "hospitality": {
-        "meta": {
-          "title": "Hotels",
-          "description": "Guest room control for hotels and serviced apartments: MixPad panels, curtain motors, lighting and air conditioning control with simple scenes."
-        },
-        "title": "Hotels",
-        "lead": "Guest room control for hotels and serviced apartments: MixPad panels, curtain motors, lighting and air conditioning control with simple scenes."
-      }
     }
   },
   "products": {
@@ -820,6 +613,157 @@
       "title": "Smoke Alarm",
       "tabs": {
         "overview": "Overview"
+      },
+      "sections": {}
+    },
+    "artisbox_1": {
+      "title": "ArtisBox 1 Wall Art Speaker",
+      "tabs": {
+        "overview": "Overview",
+        "spec": "Specifications"
+      },
+      "sections": {}
+    },
+    "roundmirror": {
+      "title": "Smart Round Mirror",
+      "tabs": {
+        "overview": "Overview"
+      },
+      "sections": {}
+    },
+    "p20": {
+      "title": "Smart Lock P20",
+      "tabs": {
+        "overview": "Overview",
+        "spec": "Specifications"
+      },
+      "sections": {}
+    },
+    "mixpad_s": {
+      "title": "MixPad S Smart Control Panel",
+      "tabs": {
+        "overview": "Overview",
+        "spec": "Specifications"
+      },
+      "sections": {}
+    },
+    "c1": {
+      "title": "Smart Lock C1",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "camera_s3": {
+      "title": "S3 Outdoor Camera",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "g1_curtain_motor": {
+      "title": "G1 Curtain Motor",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "gauss_q10": {
+      "title": "Gauss Anti-glare Spotlight Q10",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "halo": {
+      "title": "Halo Ceiling Light",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "magic_dot": {
+      "title": "Magic Dot IR Controller",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "mixpad_m5": {
+      "title": "MixPad M5 Smart Panel",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "mixsense_s361": {
+      "title": "MixSense S361 Presence Sensor",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "mixswitch_gauss_ii": {
+      "title": "MixSwitch Gauss II Smart Switch",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "moon": {
+      "title": "Moon Ceiling Light",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "sky_dome_lite": {
+      "title": "Sky Dome Lite Ceiling Light",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "sopro_s0": {
+      "title": "SOPRO S0 Spotlight & Downlight",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "starfield": {
+      "title": "Starfield Ceiling Light",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "touch_pro": {
+      "title": "Touch Pro Smart Switch",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
+      },
+      "sections": {}
+    },
+    "ts41_thermostat": {
+      "title": "TS41 Three-in-one Thermostat",
+      "tabs": {
+        "overview": "Overview",
+        "specs": "Specifications"
       },
       "sections": {}
     }

@@ -210,5 +210,81 @@
   "photoelectric_alarm": {
     "en": "The smart smoke alarm catches danger at the first spark",
     "ro": "Detectorul inteligent de fum prinde pericolul de la prima scânteie"
+  },
+  "artisbox_1": {
+    "en": "A fresh delight for eyes and ears, for a home with taste",
+    "ro": "O bucurie nouă pentru ochi și urechi, pentru o casă cu gust"
+  },
+  "roundmirror": {
+    "en": "A mirror at rest, a smart screen when awake",
+    "ro": "Oglindă în repaus, ecran inteligent când se trezește"
+  },
+  "p20": {
+    "en": "Fully automatic, and it shows who is at the door",
+    "ro": "Complet automată și îți arată cine e la ușă"
+  },
+  "mixpad_s": {
+    "en": "One super switch for your whole smart home",
+    "ro": "Un super‑întrerupător pentru toată casa inteligentă"
+  },
+  "c1": {
+    "en": "Fingerprint, card, NFC, code or app, with 400+ days of battery",
+    "ro": "Amprentă, card, NFC, cod sau aplicație, cu peste 400 de zile de baterie"
+  },
+  "camera_s3": {
+    "en": "4 MP outdoor camera with AI person alerts and PoE",
+    "ro": "Cameră de exterior de 4 MP, cu alerte AI pentru persoane și PoE"
+  },
+  "g1_curtain_motor": {
+    "en": "Slim 4.5 cm curtain motor for up to 50 kg, at just 28 dB",
+    "ro": "Motor de draperii de doar 4,5 cm, pentru până la 50 kg, la 28 dB"
+  },
+  "gauss_q10": {
+    "en": "Anti-glare spotlight with a KR micro-prism lens, UGR below 10 and Ra90 colour rendering",
+    "ro": "Spot antiorbire cu lentilă KR cu microprisme, UGR sub 10 și redare a culorilor Ra90"
+  },
+  "halo": {
+    "en": "58 W ring ceiling light with Ra97 colour and four scene modes",
+    "ro": "Plafonieră inel de 58 W, cu Ra97 și patru moduri de scenă"
+  },
+  "magic_dot": {
+    "en": "Makes your existing air conditioner and TV smart without replacing them",
+    "ro": "Face inteligente aerul condiționat și televizorul pe care le ai deja, fără să le schimbi"
+  },
+  "mixpad_m5": {
+    "en": "4-inch panel with Alexa built in and 4-gang lighting",
+    "ro": "Panou de 4 inchi cu Alexa integrată și 4 circuite de iluminat"
+  },
+  "mixsense_s361": {
+    "en": "Radar and infrared presence sensing for lighting and climate scenes",
+    "ro": "Detectează prezența cu radar și infraroșu, pentru scene de lumină și climatizare"
+  },
+  "mixswitch_gauss_ii": {
+    "en": "Tempered-glass panel in graphite or white; any key controls a device, a group or a whole scene",
+    "ro": "Panou din sticlă securizată, grafit sau alb; orice clapă comandă un dispozitiv, un grup sau o scenă întreagă"
+  },
+  "moon": {
+    "en": "47 W aluminium-framed ceiling light for rooms of 20–35 m²",
+    "ro": "Plafonieră de 47 W cu ramă din aluminiu, pentru camere de 20–35 m²"
+  },
+  "sky_dome_lite": {
+    "en": "40 W full-spectrum ceiling light for rooms of 10–18 m²: 2700–6500 K, Ra97 and four scene presets",
+    "ro": "Plafonieră cu spectru complet de 40 W pentru camere de 10–18 m²: 2700–6500 K, Ra97 și patru scene presetate"
+  },
+  "sopro_s0": {
+    "en": "Soft-arc optic, 10,000-level SPWM dimming and Ra90 colour",
+    "ro": "Optică soft‑arc, reglaj SPWM în 10.000 de trepte și redare a culorilor Ra90"
+  },
+  "starfield": {
+    "en": "58 W ceiling light with a textured star surface and Ra97 colour",
+    "ro": "Plafonieră de 58 W cu suprafață înstelată și redare a culorilor Ra97"
+  },
+  "touch_pro": {
+    "en": "Rectangular 120 × 72 mm touch switch for 120-type wall boxes, with US and Australian mounting spacing",
+    "ro": "Întrerupător tactil dreptunghiular de 120 × 72 mm pentru dozele de tip 120, cu distanțele de montaj americane și australiene"
+  },
+  "ts41_thermostat": {
+    "en": "One screen for air conditioning, floor heating and fresh-air ventilation, with ±1 °C accuracy",
+    "ro": "Un singur ecran pentru aer condiționat, încălzire în pardoseală și ventilație cu aer proaspăt, cu precizie de ±1 °C"
   }
 }

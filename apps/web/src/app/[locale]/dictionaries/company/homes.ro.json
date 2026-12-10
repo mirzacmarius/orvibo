@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "Casă inteligentă pentru vile și apartamente | ORVIBO",
+    "description": "Control pentru toată casa, în vile și apartamente, cu ORVIBO: panouri MixPad, întrerupătoare inteligente, iluminat, draperii, încuietori și senzori, instalate de parteneri locali."
+  },
+  "hero": {
+    "eyebrow": "Case și vile",
+    "title": "O casă care merge cu câteva butoane clare",
+    "lead": "Un panou în fiecare cameră, întrerupătoare potrivite cu interiorul și scene pentru plecare, sosire și somn. Instalate de un partener ORVIBO local.",
+    "buttons": ["Găsește un partener local", "Devino partener"]
+  },
+  "rooms": {
+    "eyebrow": "Cameră cu cameră",
+    "title": "Ce pui și unde",
+    "items": [
+      {
+        "title": "Living",
+        "text": "MixPad 7 sau MixPad 12 arată starea casei și pornește scene pentru TV, cină și musafiri."
+      },
+      {
+        "title": "Dormitoare",
+        "text": "MixPad 4 lângă pat comandă luminile, draperiile și aerul condiționat; un buton inteligent poate porni Noapte bună."
+      },
+      {
+        "title": "Intrare",
+        "text": "O încuietoare inteligentă cu amprentă sau recunoaștere facială; Plecare de acasă stinge luminile, oprește aerul condiționat și activează alertele de la ușă și de mișcare."
+      },
+      {
+        "title": "Iluminat",
+        "text": "Spoturi și plafoniere antiorbire, cu reglaj al intensității, grupate pe scene în loc de întrerupătoare."
+      }
+    ]
+  },
+  "day": {
+    "eyebrow": "Scene de zi cu zi",
+    "title": "Ce face un singur sistem într‑o zi",
+    "lead": "Scenele leagă mai multe dispozitive, așa că proprietarii folosesc câteva butoane clare în loc de un perete de întrerupătoare.",
+    "steps": [
+      {
+        "time": "08:30",
+        "title": "Plecare de acasă",
+        "items": [
+          "O atingere pe panoul de lângă ușă",
+          "Luminile și aerul condiționat se opresc",
+          "Senzorii de ușă și de mișcare încep să‑ți trimită alerte pe telefon"
+        ]
+      },
+      {
+        "time": "14:00",
+        "title": "Cât ești plecat",
+        "items": [
+          "O scurgere de apă sau o alarmă de fum îți trimite imediat o alertă",
+          "Camerele înregistrează când detectează pe cineva",
+          "Luminile pot urma un program, ca să pară că e cineva acasă"
+        ]
+      },
+      {
+        "time": "19:00",
+        "title": "Sosire acasă",
+        "items": [
+          "Ușa se descuie cu amprenta, fața sau codul",
+          "Luminile de la intrare se aprind și draperiile se deschid",
+          "Aerul condiționat pornește înainte să ajungi în living"
+        ]
+      },
+      {
+        "time": "23:00",
+        "title": "Noapte bună",
+        "items": [
+          "Draperiile se închid și luminile se sting treptat",
+          "Noaptea, mișcarea aprinde lumina pe hol la intensitate mică",
+          "Dormitorul rămâne la temperatura pe care ai setat‑o"
+        ]
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "Alese des pentru case",
+    "title": "De aici încep cele mai multe case",
+    "link": "Toate produsele"
+  },
+  "faq": {
+    "eyebrow": "Întrebări",
+    "title": "Înainte să începi",
+    "items": [
+      {
+        "q": "De unde pot cumpăra ORVIBO?",
+        "a": "ORVIBO vinde prin distribuitori locali și parteneri de instalare. Trimite‑ne o cerere cu țara și orașul tău și te punem în legătură cu partenerul potrivit sau îți răspundem direct dacă în zona ta nu există încă un partener."
+      },
+      {
+        "q": "Vindeți direct proprietarilor de locuințe?",
+        "a": "Proiectele sunt instalate de parteneri locali, care asigură și service la fața locului. Proprietarii de locuințe ne pot trimite o cerere și îi punem în legătură cu un partener."
+      },
+      {
+        "q": "Se poate instala ORVIBO într‑o casă existentă?",
+        "a": "Da. Întrerupătoarele și panourile există în formatele 86 și 120, pentru dozele obișnuite, iar încuietorile, motoarele pentru draperii și senzorii se montează fără lucrări de construcție. Instalatorul verifică întâi instalația electrică."
+      },
+      {
+        "q": "Produsele au nevoie de un hub?",
+        "a": "Panourile MixPad sunt gateway pentru dispozitivele ORVIBO Zigbee, așa că în majoritatea caselor un MixPad este și hub, și panou de control."
+      },
+      {
+        "q": "Ce se întâmplă dacă pică internetul?",
+        "a": "Întrerupătoarele și panourile continuă să comande luminile local, iar încuietorile inteligente se deschid cu amprenta, codul, cardul sau cheia, fără internet."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Plănuiești un proiect?",
+    "lead": "Spune‑ne la ce lucrezi și îți răspundem în cel mult o zi lucrătoare.",
+    "cta": "Vorbește cu echipa noastră"
+  }
+}

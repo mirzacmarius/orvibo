@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "About ORVIBO: Smart Home Manufacturer since 2011",
+    "description": "ORVIBO has designed and made smart home systems in Shenzhen since 2011: 4.5M+ households, 500+ real estate projects, 100+ countries, 17 iF awards."
+  },
+  "hero": {
+    "eyebrow": "About ORVIBO",
+    "title": "Smart home systems, designed in Shenzhen since 2011",
+    "lead": "ORVIBO designs and makes smart-home systems: control panels, switches, lighting, curtain motors, locks, sensors and climate control that work together in one app.",
+    "text": "ORVIBO was founded in Shenzhen in 2011. It started with single smart devices and grew into whole-home systems, from MixPad control panels to MixStation for air conditioning, floor heating and hot water. Today ORVIBO systems run in homes, apartment buildings and hotels in more than 100 countries and regions.",
+    "alt": "About ORVIBO"
+  },
+  "numbers": {
+    "eyebrow": "In numbers",
+    "title": "ORVIBO today",
+    "items": [
+      {
+        "value": "4.5M+",
+        "label": "households served worldwide"
+      },
+      {
+        "value": "100+",
+        "label": "countries and regions"
+      },
+      {
+        "value": "500+",
+        "label": "real estate projects with ORVIBO systems"
+      },
+      {
+        "value": "17",
+        "label": "iF Design Awards"
+      }
+    ]
+  },
+  "abroad": {
+    "eyebrow": "How we work abroad",
+    "title": "Local partners, supported from headquarters",
+    "lead": "Outside China, ORVIBO works with distributors, integrators and installers who sell, install and service systems in their market.",
+    "text": "Our Shenzhen team helps partners turn floor plans into device lists and trains their sales and installation teams. Local partners install and service the systems and handle after-sales cases through the Partner Hub.",
+    "alt": "Local partners, supported from headquarters"
+  },
+  "solutions": {
+    "eyebrow": "Solutions",
+    "title": "Built for the way you work",
+    "link": "Explore solutions",
+    "cards": [
+      {
+        "eyebrow": "Developers",
+        "title": "Give buyers a reason to choose your building",
+        "text": "We plan the system from your floor plans, so every unit is specified before construction starts: from 113 apartments at The Harmony in Dubai to 900 at PiCity High Park in Ho Chi Minh City.",
+        "more": "See the solution",
+        "alt": "Developers"
+      },
+      {
+        "eyebrow": "Hotels",
+        "title": "Rooms guests enjoy, and costs you can control",
+        "text": "One panel by the bed runs the lights, curtains and air conditioning. When a room is empty, the lights and air conditioning switch off on their own.",
+        "more": "See the solution",
+        "alt": "Hotels"
+      },
+      {
+        "eyebrow": "Homeowners",
+        "title": "Come home to a house that's ready for you",
+        "text": "The lights come on, the curtains close and the air conditioning is already set.",
+        "more": "See the solution",
+        "alt": "Homeowners"
+      }
+    ]
+  },
+  "awards": {
+    "eyebrow": "Recognition",
+    "title": "Awards",
+    "items": [
+      {
+        "value": "17",
+        "label": "iF Design Awards for ORVIBO products"
+      },
+      {
+        "value": "80+",
+        "label": "international product design awards"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Talk to our international team",
+    "lead": "Tell us what you're working on, and we'll reply within one business day.",
+    "cta": "Talk to our team"
+  }
+}
