@@ -37,8 +37,8 @@
   --ov-pad: clamp(20px, 4.4vw, 56px);
   --ov-hdr: 76px;
   --ov-ease: cubic-bezier(0.2, 0.65, 0.2, 1);
-  font-family: var(--font-inter), "PingFang SC", Helvetica, "Microsoft YaHei",
-    sans-serif;
+  font-family:
+    var(--font-inter), "PingFang SC", Helvetica, "Microsoft YaHei", sans-serif;
   font-weight: 500;
   color: #111;
   background-color: #f0f2f5;
@@ -354,13 +354,23 @@ html.ov-lock {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(0deg, rgba(6, 7, 9, 0.82) 0%, rgba(6, 7, 9, 0.42) 34%, rgba(6, 7, 9, 0) 62%),
+    linear-gradient(
+      0deg,
+      rgba(6, 7, 9, 0.82) 0%,
+      rgba(6, 7, 9, 0.42) 34%,
+      rgba(6, 7, 9, 0) 62%
+    ),
     linear-gradient(90deg, rgba(6, 7, 9, 0.5) 0%, rgba(6, 7, 9, 0) 55%);
 }
 
 @media (max-width: 760px) {
   .ov-hero-media::after {
-    background: linear-gradient(0deg, rgba(6, 7, 9, 0.88) 0%, rgba(6, 7, 9, 0.5) 42%, rgba(6, 7, 9, 0.05) 72%);
+    background: linear-gradient(
+      0deg,
+      rgba(6, 7, 9, 0.88) 0%,
+      rgba(6, 7, 9, 0.5) 42%,
+      rgba(6, 7, 9, 0.05) 72%
+    );
   }
 }
 

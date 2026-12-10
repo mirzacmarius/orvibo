@@ -488,11 +488,7 @@ export function Faq({ items }: { items: { q: string; a: string }[] }) {
 }
 
 /** Numbered steps over a thin rule (global's `.steps`). */
-export function Steps({
-  items,
-}: {
-  items: { title: string; text: string }[];
-}) {
+export function Steps({ items }: { items: { title: string; text: string }[] }) {
   return (
     <ol className="grid grid-cols-4 gap-[clamp(12px,2vw,24px)] max-[1023px]:grid-cols-2 max-[760px]:grid-cols-1">
       {items.map((item, index) => (

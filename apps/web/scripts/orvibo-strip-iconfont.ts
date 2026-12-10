@@ -23,7 +23,9 @@ async function stripIndexCss(filePath: string) {
 async function main() {
   await stripBaseCss(path.join(ROOT, "base.css"));
   await stripIndexCss(path.join(ROOT, "index_2020.css"));
-  console.log("Removed iconfont @font-face and .icon-youjiantou rules from Orvibo CSS.");
+  console.log(
+    "Removed iconfont @font-face and .icon-youjiantou rules from Orvibo CSS.",
+  );
 }
 
 main().catch((err) => {

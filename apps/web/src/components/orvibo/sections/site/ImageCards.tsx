@@ -15,7 +15,10 @@ export interface ImageCard {
 export function ImageCards({
   cards,
   label,
-}: { cards: ImageCard[]; label: string }) {
+}: {
+  cards: ImageCard[];
+  label: string;
+}) {
   return (
     <section aria-label={label} className="bg-white py-[clamp(64px,8vw,112px)]">
       <ul className="ov-wrap grid gap-[clamp(12px,1.6vw,20px)] min-[761px]:grid-cols-3">

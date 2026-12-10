@@ -9,13 +9,13 @@ were removed in December 2026.
 
 ## What's in the repo
 
-| Path | What it is | Used by the live site |
-| --- | --- | --- |
-| `apps/web` | The ORVIBO site: Next.js 14 App Router, Tailwind, shadcn/ui | Yes, this is the site |
-| `packages/ui` | Shared shadcn/ui components and Tailwind preset | Yes |
-| `packages/analytics` | OpenPanel analytics provider | Only when `NEXT_PUBLIC_OPENPANEL_CLIENT_ID` is set |
-| `packages/logger` | Small logger used by `packages/analytics` | Indirectly |
-| `tooling/typescript` | Shared TypeScript configs | Build tooling |
+| Path                 | What it is                                                  | Used by the live site                              |
+| -------------------- | ----------------------------------------------------------- | -------------------------------------------------- |
+| `apps/web`           | The ORVIBO site: Next.js 14 App Router, Tailwind, shadcn/ui | Yes, this is the site                              |
+| `packages/ui`        | Shared shadcn/ui components and Tailwind preset             | Yes                                                |
+| `packages/analytics` | OpenPanel analytics provider                                | Only when `NEXT_PUBLIC_OPENPANEL_CLIENT_ID` is set |
+| `packages/logger`    | Small logger used by `packages/analytics`                   | Indirectly                                         |
+| `tooling/typescript` | Shared TypeScript configs                                   | Build tooling                                      |
 
 ## Getting started
 
@@ -30,11 +30,11 @@ bun dev:web        # http://localhost:3001/en
 The site needs no environment variables to build or run. Optional ones, set in
 `apps/web/.env.local` locally and in the Vercel project for production:
 
-| Variable | Purpose |
-| --- | --- |
-| `NEXT_PUBLIC_ORVIBO_ASSETS_URL` | Public URL of the R2 media bucket. When set, films (`.mp4`, …) load from it; pictures always come from the site itself. |
-| `ORVIBO_ASSETS_ORIGIN` | Same origin; Next.js rewrites media paths that are missing from `public/` to it. |
-| `NEXT_PUBLIC_OPENPANEL_CLIENT_ID` | OpenPanel client id. Analytics only loads when this is set. |
+| Variable                          | Purpose                                                                                                                 |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `NEXT_PUBLIC_ORVIBO_ASSETS_URL`   | Public URL of the R2 media bucket. When set, films (`.mp4`, …) load from it; pictures always come from the site itself. |
+| `ORVIBO_ASSETS_ORIGIN`            | Same origin; Next.js rewrites media paths that are missing from `public/` to it.                                        |
+| `NEXT_PUBLIC_OPENPANEL_CLIENT_ID` | OpenPanel client id. Analytics only loads when this is set.                                                             |
 
 Without the two media variables, the videos that are too large for git are missing
 locally. See "Media and the CDN" below.
@@ -43,15 +43,16 @@ locally. See "Media and the CDN" below.
 
 ```bash
 bun run lint                          # Biome + sherif
+bun fmt                               # format every file (bun fmt --check only reports)
 bun run typecheck                     # bun check (TypeScript 7) in every package that has a typecheck script
 bunx turbo run build --filter=@v1/web # production build of the site
-bun run ci:checks                     # CI's checks job: lint and typecheck in parallel, every failure listed
+bun run ci:checks                     # CI's checks job: lint, typecheck and format check in parallel, every failure listed
 bun run ci:build                      # CI's build job: the build, then bun check with the route types it generated
 ```
 
 CI is [heavy](https://github.com/pnkfluffy/heavy) on Marius's Mac, as for devize. Every minute it
 tests each open pull request into `main` (merged into `main`) with the checks of `.ci/factory.json`
-(`checks`: lint and typecheck; `build`), and posts the commit status `ci-cd/gate` on the PR's head. It runs only the
+(`checks`: lint, typecheck and format; `build`), and posts the commit status `ci-cd/gate` on the PR's head. It runs only the
 PRs that Marius's login opened and pushed, never forks. Running it costs nothing, but it runs only while
 the Mac is awake: a `pending` that lasts means the Mac sleeps or is off.
 

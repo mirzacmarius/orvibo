@@ -4,12 +4,7 @@
     "enabled": true
   },
   "linter": {
-    "ignore": [
-      "node_modules",
-      ".next",
-      "packages/tsconfig",
-      "apps/web/public"
-    ],
+    "ignore": ["node_modules", ".next", "packages/tsconfig", "apps/web/public"],
     "enabled": true,
     "rules": {
       "recommended": true,
@@ -28,6 +23,6 @@
     }
   },
   "formatter": {
-    "indentStyle": "space"
+    "enabled": false
   }
 }

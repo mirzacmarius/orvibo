@@ -166,12 +166,7 @@
         },
         {
           "table": {
-            "head": [
-              "",
-              "Silver",
-              "Gold",
-              "Platinum"
-            ],
+            "head": ["", "Silver", "Gold", "Platinum"],
             "rows": [
               [
                 "Monthly purchase equivalent",
@@ -339,10 +334,7 @@
         },
         {
           "table": {
-            "head": [
-              "Unit type",
-              "Example package"
-            ],
+            "head": ["Unit type", "Example package"],
             "rows": [
               [
                 "Studio and one bedroom",
@@ -441,11 +433,7 @@
         },
         {
           "table": {
-            "head": [
-              "Panel",
-              "Screen",
-              "Suited to"
-            ],
+            "head": ["Panel", "Screen", "Suited to"],
             "rows": [
               [
                 "[MixPad 4](/products/mixpad-4/)",
@@ -577,12 +565,7 @@
         },
         {
           "table": {
-            "head": [
-              "",
-              "Wi-Fi",
-              "Zigbee",
-              "Wired bus"
-            ],
+            "head": ["", "Wi-Fi", "Zigbee", "Wired bus"],
             "rows": [
               [
                 "Connection",
@@ -596,24 +579,14 @@
                 "Switches, panels, sensors, locks, curtains",
                 "Large new buildings"
               ],
-              [
-                "Battery devices",
-                "Few",
-                "Common",
-                "Rare"
-              ],
+              ["Battery devices", "Few", "Common", "Rare"],
               [
                 "Without internet",
                 "Depends on the device",
                 "Local control through the gateway",
                 "Local control"
               ],
-              [
-                "Retrofit",
-                "Easy",
-                "Easy, no new cables",
-                "Difficult"
-              ],
+              ["Retrofit", "Easy", "Easy, no new cables", "Difficult"],
               [
                 "Planning",
                 "Router coverage",

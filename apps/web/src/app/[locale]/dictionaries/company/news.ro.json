@@ -166,12 +166,7 @@
         },
         {
           "table": {
-            "head": [
-              "",
-              "Silver",
-              "Gold",
-              "Platinum"
-            ],
+            "head": ["", "Silver", "Gold", "Platinum"],
             "rows": [
               [
                 "Echivalent lunar în achiziții",
@@ -339,10 +334,7 @@
         },
         {
           "table": {
-            "head": [
-              "Tip de apartament",
-              "Exemplu de pachet"
-            ],
+            "head": ["Tip de apartament", "Exemplu de pachet"],
             "rows": [
               [
                 "Garsonieră și apartament cu un dormitor",
@@ -441,11 +433,7 @@
         },
         {
           "table": {
-            "head": [
-              "Panou",
-              "Ecran",
-              "Potrivit pentru"
-            ],
+            "head": ["Panou", "Ecran", "Potrivit pentru"],
             "rows": [
               [
                 "[MixPad 4](/products/mixpad-4/)",
@@ -577,12 +565,7 @@
         },
         {
           "table": {
-            "head": [
-              "",
-              "Wi‑Fi",
-              "Zigbee",
-              "Cablat pe magistrală"
-            ],
+            "head": ["", "Wi‑Fi", "Zigbee", "Cablat pe magistrală"],
             "rows": [
               [
                 "Conexiune",
@@ -596,12 +579,7 @@
                 "Întrerupătoare, panouri, senzori, încuietori, draperii",
                 "Clădiri noi mari"
               ],
-              [
-                "Dispozitive pe baterii",
-                "Puține",
-                "Frecvente",
-                "Rare"
-              ],
+              ["Dispozitive pe baterii", "Puține", "Frecvente", "Rare"],
               [
                 "Fără internet",
                 "Depinde de dispozitiv",

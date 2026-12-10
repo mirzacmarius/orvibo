@@ -12,6 +12,7 @@
 Rebuild all Orvibo clone pages in `apps/web` using Tailwind utilities and shadcn primitives (via `@v1/ui`), replacing legacy HTML-class styling. Legacy CSS stays loaded until each route is converted.
 
 **User decisions (locked in):**
+
 - **Visual target:** Pixel-perfect clone of current Orvibo layout/colors — not a redesign.
 - **Rollout:** Incremental, page-by-page; shippable slices; no big-bang rewrite.
 
@@ -29,20 +30,20 @@ Full phased plan, architecture diagram, component mapping, and PR sequence:
 
 ## Repo snapshot (Orvibo web)
 
-| Item | Location / notes |
-|------|------------------|
-| Marketing app | `apps/web` (port 3001, `bun dev:web`) |
-| Locale routes | `apps/web/src/app/[locale]/` — only `en` today |
-| Legacy CSS imports | `apps/web/src/app/[locale]/layout.tsx` → `src/styles/orvibo/*.css` |
-| Orvibo components | `apps/web/src/components/orvibo/` — 23 files, ~2.4k LOC |
-| shadcn package | `packages/ui` — has `components.json`, exports `button`, `dialog`, etc. **Orvibo pages do not use them** |
-| Tailwind | `apps/web/tailwind.config.ts` extends `@v1/ui/tailwind.config` |
-| Package manager | **bun** (required) |
+| Item               | Location / notes                                                                                         |
+| ------------------ | -------------------------------------------------------------------------------------------------------- |
+| Marketing app      | `apps/web` (port 3001, `bun dev:web`)                                                                    |
+| Locale routes      | `apps/web/src/app/[locale]/` — only `en` today                                                           |
+| Legacy CSS imports | `apps/web/src/app/[locale]/layout.tsx` → `src/styles/orvibo/*.css`                                       |
+| Orvibo components  | `apps/web/src/components/orvibo/` — 23 files, ~2.4k LOC                                                  |
+| shadcn package     | `packages/ui` — has `components.json`, exports `button`, `dialog`, etc. **Orvibo pages do not use them** |
+| Tailwind           | `apps/web/tailwind.config.ts` extends `@v1/ui/tailwind.config`                                           |
+| Package manager    | **bun** (required)                                                                                       |
 
 ### Route maturity
 
 - **Fully built:** `/en`, `/en/product/mixstation`, `/en/product/mixpad_7`
-- **Placeholders:** cooperation, store, app, explore, about/*, services/*, product index, unregistered product slugs
+- **Placeholders:** cooperation, store, app, explore, about/_, services/_, product index, unregistered product slugs
 - **Non-Orvibo:** `/talk-to-us` (already Tailwind)
 
 ### Highest-risk files (convert late / carefully)
@@ -84,12 +85,12 @@ Verify: `bun run lint`, `bun run typecheck`, visual check at 1280/1440/1760px.
 
 ## Suggested skills (next session)
 
-| Skill | When |
-|-------|------|
-| `shadcn` | Adding components to `@v1/ui`, CVA variants, init/add CLI |
-| `vercel-react-best-practices` / `nextjs` | RSC vs client boundaries, layout patterns |
+| Skill                                                   | When                                                                                     |
+| ------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| `shadcn`                                                | Adding components to `@v1/ui`, CVA variants, init/add CLI                                |
+| `vercel-react-best-practices` / `nextjs`                | RSC vs client boundaries, layout patterns                                                |
 | `redesign-existing-projects` or `design-taste-frontend` | Pixel-perfect section rebuilds (use sparingly — user wants clone fidelity, not redesign) |
-| `webapp-testing` | Screenshot/visual regression at key breakpoints |
+| `webapp-testing`                                        | Screenshot/visual regression at key breakpoints                                          |
 
 ---
 

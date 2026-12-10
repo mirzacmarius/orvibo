@@ -47,7 +47,10 @@ function isCorruptImage(bytes: Uint8Array, filePath: string): boolean {
   if (bytes.length < 12) return true;
   if (bytes[0] === 0x3c || bytes[1] === 0x21) return true;
   if (ext === ".png" && !(bytes[0] === 0x89 && bytes[1] === 0x50)) return true;
-  if ((ext === ".jpg" || ext === ".jpeg") && !(bytes[0] === 0xff && bytes[1] === 0xd8))
+  if (
+    (ext === ".jpg" || ext === ".jpeg") &&
+    !(bytes[0] === 0xff && bytes[1] === 0xd8)
+  )
     return true;
   if (ext === ".gif" && !(bytes[0] === 0x47 && bytes[1] === 0x49)) return true;
   if (ext === ".webp" && !(bytes[0] === 0x52 && bytes[1] === 0x49)) return true;
@@ -161,16 +164,24 @@ async function main() {
         }),
       );
       uploaded += 1;
-      if (uploaded % 50 === 0) console.log(`Uploaded ${uploaded}/${jobs.length}…`);
+      if (uploaded % 50 === 0)
+        console.log(`Uploaded ${uploaded}/${jobs.length}…`);
     } catch (err) {
       failed += 1;
       console.error(`Failed ${key}:`, err);
     }
   });
 
-  const publicBase = process.env.NEXT_PUBLIC_ORVIBO_ASSETS_URL?.replace(/\/$/, "");
+  const publicBase = process.env.NEXT_PUBLIC_ORVIBO_ASSETS_URL?.replace(
+    /\/$/,
+    "",
+  );
   console.log(
-    JSON.stringify({ bucket, uploaded, skipped, failed, publicBase: publicBase ?? null }, null, 2),
+    JSON.stringify(
+      { bucket, uploaded, skipped, failed, publicBase: publicBase ?? null },
+      null,
+      2,
+    ),
   );
 
   if (!publicBase) {

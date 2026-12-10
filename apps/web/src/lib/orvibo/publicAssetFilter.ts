@@ -5,7 +5,8 @@ export function isLegacyOrviboScript(publicPath: string): boolean {
   if (path.includes("bower_components/")) return true;
   if (path.includes("jquery")) return true;
   if (path.endsWith(".js") && path.startsWith("guanwang_second/")) return true;
-  if (path.endsWith(".js") && path.startsWith("orvibo/guanwang_second/")) return true;
+  if (path.endsWith(".js") && path.startsWith("orvibo/guanwang_second/"))
+    return true;
   if (path.endsWith(".js") && path.startsWith("open/")) return true;
   return false;
 }
@@ -13,7 +14,9 @@ export function isLegacyOrviboScript(publicPath: string): boolean {
 /** Dev-only files bundled into the Next app — not CDN assets. */
 export function isOrviboAppMetadata(publicPath: string): boolean {
   const path = publicPath.replace(/^\//, "");
-  return path === "orvibo/asset-manifest.json" || path === "orvibo/redirect-map.json";
+  return (
+    path === "orvibo/asset-manifest.json" || path === "orvibo/redirect-map.json"
+  );
 }
 
 export function shouldHostOnCdn(publicPath: string): boolean {

@@ -21,7 +21,7 @@ Run the same checks as CI (`.ci/factory.json`):
 
 ```bash
 bun install --frozen-lockfile
-bun run ci:checks   # lint and typecheck in parallel
+bun run ci:checks   # lint, typecheck and format check in parallel (bun fmt fixes formatting)
 bun run ci:build    # web build, then bun check with its route types
 ```
 

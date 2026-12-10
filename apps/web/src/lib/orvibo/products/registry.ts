@@ -686,18 +686,16 @@ const definitions: ProductDefinition[] = [
     segmentViews: { spec: ProductSpecView },
   },
   // Products only global.orvibo.com shows: one shared page after its layout.
-  ...GLOBAL_PRODUCT_SLUGS.map(
-    (slug): ProductDefinition => ({
-      slug,
-      title: GLOBAL_PRODUCTS[slug].title,
-      rootClass: "global_product",
-      tabs: [
-        { id: "overview", label: "Overview", sectionId: "overview" },
-        { id: "specs", label: "Specifications", sectionId: "specs" },
-      ],
-      View: globalProductView(slug),
-    }),
-  ),
+  ...GLOBAL_PRODUCT_SLUGS.map((slug): ProductDefinition => ({
+    slug,
+    title: GLOBAL_PRODUCTS[slug].title,
+    rootClass: "global_product",
+    tabs: [
+      { id: "overview", label: "Overview", sectionId: "overview" },
+      { id: "specs", label: "Specifications", sectionId: "specs" },
+    ],
+    View: globalProductView(slug),
+  })),
 ];
 
 const bySlug = new Map(definitions.map((product) => [product.slug, product]));
