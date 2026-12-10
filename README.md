@@ -77,8 +77,9 @@ get slower without anyone noticing (`.ci/run.ts`; the log prints each step's tim
 budget). The checks job runs its install (15 s) and `ci:checks` (5 s) through `.ci/budget.ts`. The
 build job has 15 s for its setup (slot, copy, install) and 60 s for the build on a cache hit; a cache
 miss (a dependency change, a slot's first build, or no free slot) gets 60 s and 180 s. The build's 60 s
-fits the iMac (a warm build takes about 23 s on the Mac and 40–47 s on the iMac). When a budget
-fails, find what got slower and fix that. Raise a budget only on purpose, in a change of its own.
+fits the iMac, where a warm build takes about 35 s (35 s stopped two of its builds at the limit). When
+a budget fails, find what got slower and fix that. heavy posts the failing log, the host and the time
+in a "Heavy gate" comment on the PR. Raise a budget only on purpose, in a change of its own.
 
 To make a Mac the CI machine, turn on Remote Login (System Settings → General → Sharing), then run
 `sh .ci/setup-mac.sh` from an up-to-date checkout of `main`. Run it again after `packageManager` in
