@@ -139,7 +139,11 @@ say "Heavy can send a check to any of its hosts: each one needs this Bun in ~/co
 heavy project add
 
 # The gate: a launchd agent that checks the open PRs of every enrolled
-# repository every minute. Restarting it makes it read the new enrollment.
+# repository every 20 s. Restarting it makes it read the new enrollment.
+# 20 s, not heavy's 60 s: the loop was the biggest wait before a PR's checks
+# start. One pass over six repositories makes about 10 GitHub API calls, so
+# 20 s costs about 1,700 calls an hour of the account's 5,000; 10 s would
+# leave too little for everything else that uses the account.
 plist=$HOME/Library/LaunchAgents/$LABEL.plist
 log=$HOME/Library/Logs/heavy-pr-gate.log
 mkdir -p "$HOME/Library/LaunchAgents" "$HOME/Library/Logs"
@@ -157,7 +161,7 @@ cat >"$plist" <<EOF
     <string>$HEAVY_SRC/gh-tools/pr_gate.py</string>
     <string>run</string>
     <string>--interval</string>
-    <string>60</string>
+    <string>20</string>
   </array>
   <key>EnvironmentVariables</key>
   <dict>
