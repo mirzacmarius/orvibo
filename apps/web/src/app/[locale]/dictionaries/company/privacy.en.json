@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Privacy notice",
+    "description": "How orvibo.ro handles the details you send through its contact forms, and what it measures."
+  },
+  "title": "Privacy notice",
+  "updated": "Last updated: 10 December 2026",
+  "blocks": [
+    {
+      "h2": "What we collect"
+    },
+    {
+      "p": "This website does not store what you type in its forms. When you press Send, your email app (or WhatsApp) opens with a message made from the details you entered: business type, name, company, email, phone, WhatsApp, country or city, your message and the page you sent it from. Nothing is sent until you send that message yourself."
+    },
+    {
+      "h2": "Why we use it"
+    },
+    {
+      "p": "To answer your inquiry and, when that is the best way to help, to connect you with an ORVIBO partner in your country."
+    },
+    {
+      "h2": "Who receives it"
+    },
+    {
+      "p": "Messages go to the ORVIBO international team in Shenzhen (sales@orvibo.com, support@orvibo.com or ORVIBO's WhatsApp). If a local partner will handle your project, your contact details and request are shared with that partner only."
+    },
+    {
+      "h2": "Cookies and analytics"
+    },
+    {
+      "p": "This website sets no advertising cookies. It may count page visits with OpenPanel, a privacy-friendly analytics tool that works without cookies. Videos from YouTube load only when you press play, from youtube-nocookie.com."
+    },
+    {
+      "h2": "Your choices"
+    },
+    {
+      "p": "You can ask to see, correct or delete your details at any time by writing to the email below."
+    },
+    {
+      "h2": "Contact"
+    },
+    {
+      "p": "Shenzhen ORVIBO Technology Co., Ltd., 7F, East Tower, Galaxy World Twin Towers, Longgang District, Shenzhen, China. Email: support@orvibo.com."
+    }
+  ]
+}

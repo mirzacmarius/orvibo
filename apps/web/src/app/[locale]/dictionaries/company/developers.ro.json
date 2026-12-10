@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Apartamente inteligente pentru dezvoltatori imobiliari | ORVIBO",
+    "description": "Pachete smart home pentru ansambluri rezidențiale: încuietori, panouri MixPad, întrerupătoare și senzori pentru fiecare tip de apartament, un apartament de prezentare și sprijin până la predare."
+  },
+  "hero": {
+    "eyebrow": "Apartamente și ansambluri",
+    "title": "Apartamente inteligente, livrate la scară de proiect",
+    "lead": "Un pachet pentru fiecare tip de apartament, un apartament de prezentare înainte de implementare și un singur furnizor pentru încuietori, panouri, întrerupătoare și senzori.",
+    "buttons": ["Trimite o cerere", "Vezi proiectele"],
+    "caption": "The Velaris Residences, Pasig, Filipine, un proiect ORVIBO (randare de arhitectură)"
+  },
+  "packages": {
+    "eyebrow": "Pachete",
+    "title": "Trei moduri de a echipa un apartament",
+    "lead": "Pachetele se adaptează pentru fiecare proiect și fiecare tip de apartament. Partenerul tău local face oferta.",
+    "tiers": [
+      {
+        "unit": "Pentru ușa fiecărui apartament",
+        "title": "Acces",
+        "items": [
+          "Încuietoarea inteligentă C1: amprentă, cod, card, NFC și aplicație",
+          "Coduri temporare pentru agenți, personal de curățenie și oaspeți",
+          "Baterie pentru peste 400 de zile, cheie mecanică de rezervă"
+        ],
+        "note": "Potrivit pentru clădirile în care încuietoarea inteligentă e principalul argument de vânzare."
+      },
+      {
+        "unit": "Pentru apartamente de gamă medie",
+        "title": "Acces + control",
+        "items": [
+          "Încuietoare inteligentă C1 sau V5",
+          "Panou MixPad în living",
+          "Întrerupătoare inteligente și un motor pentru draperii",
+          "O singură aplicație pentru proprietar"
+        ],
+        "note": "Adaugă la pachetul cu încuietoare un panou în living, întrerupătoare inteligente și un motor pentru draperii."
+      },
+      {
+        "unit": "Pentru apartamente premium și vile",
+        "title": "Apartament inteligent",
+        "items": [
+          "Încuietoare inteligentă cu interfon video (V5)",
+          "Panouri MixPad în living și dormitoare",
+          "Întrerupătoare inteligente, draperii și scene de iluminat",
+          "Senzori de fum, de inundație și de ușă",
+          "Control IR pentru TV și aer condiționat prin IR sau cu un sistem MixStation"
+        ],
+        "note": "Pentru proiectele care vând casa inteligentă ca parte a apartamentului."
+      }
+    ],
+    "note": "Nu publicăm prețuri: ofertele depind de țară, de partener și de volum."
+  },
+  "planner": {
+    "title": "Obține o primă listă de dispozitive",
+    "text": "Alege un pachet și scrie câte apartamente de fiecare tip construiești. Trimite lista împreună cu cererea ta, iar partenerul local o confirmă pe baza planurilor.",
+    "packageLabel": "Pachet",
+    "unitsLabel": "Apartamente pe tip",
+    "empty": "Scrie numărul de apartamente ca să vezi lista de dispozitive.",
+    "send": "Trimite lista cu cererea mea",
+    "note": "Cantități orientative, pentru planificare. Partenerul local confirmă lista finală și face oferta pe baza planurilor.",
+    "products": {
+      "c1": "Încuietoarea inteligentă C1",
+      "v5": "Încuietoarea inteligentă V5 cu recunoaștere facială",
+      "mp7": "MixPad 7",
+      "mp10": "MixPad 10",
+      "mp4": "MixPad 4",
+      "tp": "Touch Pro",
+      "ms": "Seria MixSwitch",
+      "g1": "Motorul pentru draperii G1",
+      "smoke": "Senzor de fum",
+      "leak": "Senzor de inundație",
+      "door": "Senzor pentru uși și ferestre"
+    },
+    "packages": ["Acces", "Acces + control", "Apartament inteligent"],
+    "types": [
+      "Garsonieră / 1 dormitor",
+      "2 dormitoare",
+      "3 dormitoare",
+      "4+ dormitoare sau vilă"
+    ],
+    "per": "{q} pe apartament",
+    "units": "Total apartamente",
+    "topic": "Estimare listă de dispozitive",
+    "projectTotal": "Total proiect"
+  },
+  "steps": {
+    "eyebrow": "Cum decurge un proiect",
+    "title": "De la planuri la predare",
+    "items": [
+      {
+        "title": "Trimiți planurile",
+        "text": "Trimite planurile pentru fiecare tip de apartament și data predării."
+      },
+      {
+        "title": "Pachet și ofertă",
+        "text": "Propunem o listă de dispozitive pentru fiecare tip de apartament, iar partenerul face oferta."
+      },
+      {
+        "title": "Apartament de prezentare",
+        "text": "Un apartament se echipează primul, ca echipa ta și cumpărătorii să‑l poată încerca."
+      },
+      {
+        "title": "Implementare și predare",
+        "text": "Instalare apartament cu apartament, configurarea aplicației pentru proprietar și service după vânzare."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Proiecte",
+    "title": "Ansambluri cu ORVIBO",
+    "link": "Toate proiectele"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Plănuiești un proiect?",
+    "lead": "Trimite numărul de apartamente, tipurile lor și data predării. Dacă planurile sunt gata, revenim prin e‑mail ca să le analizăm împreună.",
+    "cta": "Vorbește cu echipa noastră"
+  }
+}

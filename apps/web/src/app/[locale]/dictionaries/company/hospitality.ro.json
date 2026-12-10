@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "Controlul inteligent al camerelor de hotel | ORVIBO",
+    "description": "Controlul camerelor de oaspeți ORVIBO pentru hoteluri și apartamente în regim hotelier: panouri MixPad, motoare pentru draperii, iluminat și controlul aerului condiționat, cu scene simple."
+  },
+  "hero": {
+    "eyebrow": "Hoteluri și apartamente hoteliere",
+    "title": "Camere de oaspeți ușor de folosit",
+    "lead": "Luminile, draperiile și aerul condiționat pe un panou lângă pat și unul lângă ușă, cu scene pentru sosire și somn.",
+    "buttons": ["Trimite o cerere", "Vezi proiectul hotelier"]
+  },
+  "types": {
+    "eyebrow": "După tipul proprietății",
+    "title": "De la hoteluri boutique la apartamente în regim hotelier",
+    "items": [
+      {
+        "title": "Hoteluri boutique și resorturi",
+        "text": "Panouri lângă pat și lângă ușă, scene Bun venit și Somn și draperii care se deschid odată cu scena de dimineață."
+      },
+      {
+        "title": "Apartamente hoteliere și co‑living",
+        "text": "Încuietori inteligente cu coduri temporare și carduri pentru fiecare sejur și controlul camerei pe care oaspeții îl înțeleg fără instrucțiuni."
+      },
+      {
+        "title": "Modernizarea camerelor existente",
+        "text": "Dispozitivele Zigbee fără fir, panourile pentru doze standard și controlul IR al aparatelor de aer condiționat existente reduc lucrările la minimum."
+      }
+    ]
+  },
+  "room": {
+    "eyebrow": "În cameră",
+    "title": "Ce include o cameră de oaspeți",
+    "items": [
+      {
+        "title": "Panouri lângă pat și lângă ușă",
+        "text": "Panourile MixPad comandă luminile, draperiile și aerul condiționat din cameră de pe un singur ecran, cu pictograme clare pentru orice oaspete."
+      },
+      {
+        "title": "Scene pentru fiecare moment",
+        "text": "Scenele Bun venit, Somn, Lectură și Plecare comută mai multe dispozitive dintr‑o atingere."
+      },
+      {
+        "title": "Draperii și iluminat",
+        "text": "Motoare pentru draperii de 28 dB și lumini reglabile, pentru o cameră liniștită."
+      },
+      {
+        "title": "Climatizare care urmează camera",
+        "text": "Termostate și control IR pentru aparatele de aer condiționat existente, cu senzori de ușă care pot opri răcirea când o fereastră sau ușa balconului e deschisă."
+      },
+      {
+        "title": "Încuietori inteligente",
+        "text": "Acces cu card, cod și aplicație pentru apartamente hoteliere și hoteluri boutique."
+      },
+      {
+        "title": "Un singur sistem de întreținut",
+        "text": "Dispozitive de la un singur producător, cu suport de la partenerul ORVIBO local."
+      }
+    ]
+  },
+  "develop": {
+    "eyebrow": "Dezvoltare pe proiect",
+    "title": "Dezvoltat pentru hotelul tău",
+    "lead": "Pentru proiectele hoteliere confirmate, echipa noastră de ingineri definește și dezvoltă funcțiile de care are nevoie proprietatea, împreună cu tine și cu partenerul local.",
+    "cta": "Discută un proiect hotelier",
+    "items": [
+      "Integrare cu sistemul PMS al hotelului pentru check‑in, check‑out și starea camerei",
+      "Stările Nu deranjați și Curățenie din panoul camerei",
+      "Economie de energie când camera e goală: luminile și aerul condiționat se opresc",
+      "Un panou de bord pentru personal, cu camerele, dispozitivele și alertele",
+      "Ecrane și scene ale panourilor cu brandul hotelului",
+      "Legături cu sistemele existente de aer condiționat, control acces și management al clădirii"
+    ]
+  },
+  "steps": {
+    "eyebrow": "Cum decurge un proiect hotelier",
+    "title": "De la tipurile de camere la ultimul etaj",
+    "items": [
+      {
+        "title": "Trimiți tipurile de camere",
+        "text": "Trimite planurile, enumeră tipurile de camere și spune‑ne ce sisteme de aer condiționat și control acces folosește deja hotelul."
+      },
+      {
+        "title": "Lista de dispozitive și oferta",
+        "text": "Propunem dispozitivele pentru fiecare tip de cameră, iar partenerul local face oferta."
+      },
+      {
+        "title": "Camera de probă",
+        "text": "Echipăm o cameră de probă, ca echipa ta să testeze comenzile înainte de instalarea celorlalte etaje."
+      },
+      {
+        "title": "Implementare și suport",
+        "text": "Instalare etaj cu etaj, instruirea personalului și service după vânzare de la partener."
+      }
+    ]
+  },
+  "project": {
+    "eyebrow": "Proiect hotelier",
+    "title": "Trembesi Hotel",
+    "lead": "BSD City, Indonezia",
+    "link": "Vezi proiectul",
+    "text": "Trembesi Hotel din BSD City folosește panouri MixPad, draperii motorizate și iluminat inteligent în camere și în spațiile comune."
+  },
+  "products": {
+    "eyebrow": "Produse",
+    "title": "Folosite în camerele de oaspeți"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Plănuiești un proiect?",
+    "lead": "Construiești un hotel nou sau modernizezi unul existent? Spune‑ne numărul și tipurile de camere și ce sisteme de climatizare sau control acces există, ca să analizăm împreună proiectul.",
+    "cta": "Vorbește cu echipa noastră"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "title": "Contact ORVIBO",
+    "description": "Contact the ORVIBO international team for distribution, projects and product questions. WhatsApp, email and inquiry form."
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Talk to the ORVIBO international team",
+    "lead": "For partnerships, projects and product questions. We reply within one business day."
+  },
+  "inquiry": {
+    "eyebrow": "Contact",
+    "title": "Send us a message",
+    "lead": "Distributor, installer, developer or hotel: tell us what you are working on. We reply within one business day, and connect homeowners with a local partner.",
+    "ways": [
+      {
+        "label": "WhatsApp",
+        "value": "+86 181 2624 1078"
+      },
+      {
+        "label": "Business email",
+        "value": "sales@orvibo.com"
+      },
+      {
+        "label": "Headquarters",
+        "value": "7F, East Tower, Galaxy World Twin Towers, Longgang District, Shenzhen, China"
+      }
+    ]
+  },
+  "emails": [
+    {
+      "title": "Business cooperation",
+      "text": "Distribution, projects and partnerships.",
+      "email": "sales@orvibo.com"
+    },
+    {
+      "title": "Marketing",
+      "text": "Media, events and brand cooperation.",
+      "email": "marketing@orvibo.com"
+    },
+    {
+      "title": "Customer service",
+      "text": "Help with products already installed.",
+      "email": "support@orvibo.com"
+    }
+  ]
+}

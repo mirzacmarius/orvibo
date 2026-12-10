@@ -1,0 +1,232 @@
+{
+  "meta": {
+    "title": "Proiecte smart home în toată lumea | ORVIBO",
+    "description": "Proiecte ORVIBO de casă inteligentă în Dubai, Ho Chi Minh City, Bangkok, Indonezia, Filipine, Australia și China: apartamente, reședințe și hoteluri."
+  },
+  "hero": {
+    "eyebrow": "Proiecte",
+    "title": "Proiecte realizate cu partenerii ORVIBO",
+    "lead": "Apartamente, vile, reședințe și hoteluri. Pentru fiecare proiect de mai jos găsești locul, amploarea și produsele folosite."
+  },
+  "cases": [
+    {
+      "id": "harmony",
+      "eyebrow": "Reședințe conectate",
+      "title": "The Harmony",
+      "text": "The Harmony, din Dubai South Residential City, este o clădire cu șase etaje și 113 apartamente. MixPad, încuietorile inteligente și jaluzelele inteligente reunesc controlul, accesul și lumina naturală. Imagini: ilustrații ale proiectului.",
+      "facts": {
+        "location": "Dubai, Emiratele Arabe Unite",
+        "type": "Reședințe conectate",
+        "scope": "113 apartamente pe șase etaje",
+        "products": "MixPad, Încuietori inteligente, Jaluzele inteligente"
+      },
+      "note": "Imagini: ilustrații de arhitectură furnizate de proiect.",
+      "alts": [
+        "The Harmony · ilustrație de arhitectură",
+        "The Harmony · ilustrație de interior"
+      ]
+    },
+    {
+      "id": "picity",
+      "eyebrow": "Ansamblu de apartamente",
+      "title": "PiCity High Park",
+      "text": "În Districtul 12 din Ho Chi Minh City, PiCity High Park aduce panouri MixPad și întrerupătoare MixSwitch în 900 de apartamente. Fotografiile arată turnul și comenzile instalate în locuințe.",
+      "facts": {
+        "location": "Ho Chi Minh City, Vietnam",
+        "type": "Ansamblu de apartamente",
+        "scope": "900 de apartamente în proiect",
+        "products": "MixPad, MixSwitch"
+      },
+      "note": "Imagini: fotografii din proiect.",
+      "alts": [
+        "Turnul C1 de la PiCity High Park",
+        "Întrerupător ORVIBO instalat într‑un apartament",
+        "Comenzi de perete instalate"
+      ]
+    },
+    {
+      "id": "trembesi",
+      "eyebrow": "Ospitalitate",
+      "title": "Trembesi Hotel",
+      "text": "Trembesi Hotel din BSD City folosește panouri MixPad, draperii motorizate și iluminat inteligent în camere și în spațiile comune.",
+      "facts": {
+        "location": "BSD City, Indonezia",
+        "type": "Ospitalitate",
+        "products": "MixPad, Draperii motorizate, Iluminat inteligent",
+        "scope": ""
+      },
+      "note": "Imagini: fotografii din proiect.",
+      "alts": [
+        "Cameră la Trembesi Hotel",
+        "Sală de evenimente la Trembesi Hotel"
+      ]
+    },
+    {
+      "id": "velaris",
+      "eyebrow": "Apartamente premium",
+      "title": "The Velaris Residences",
+      "text": "The Velaris Residences din Pasig cuprinde aproximativ 400 de locuințe cu produse ORVIBO: întrerupătoare MixSwitch, Mini Hub și senzori de mișcare. Imagine: ilustrație a proiectului.",
+      "facts": {
+        "location": "Pasig, Filipine",
+        "type": "Apartamente premium",
+        "scope": "~400 de locuințe în proiect",
+        "products": "MixSwitch, Mini Hub, Senzori de mișcare"
+      },
+      "note": "Imagini: ilustrații de arhitectură furnizate de proiect.",
+      "alts": ["The Velaris Residences · ilustrație de arhitectură"]
+    },
+    {
+      "id": "hyde",
+      "eyebrow": "Reședințe premium",
+      "title": "HYDE Heritage Thonglor",
+      "text": "Pe Sukhumvit Road din Bangkok, HYDE Heritage Thonglor aduce controlul ORVIBO într‑un ansamblu rezidențial premium: panouri MixPad, întrerupătoare MixSwitch și senzori de securitate în locuințe.",
+      "facts": {
+        "location": "Bangkok, Thailanda",
+        "type": "Reședințe premium",
+        "products": "MixPad, MixSwitch, Senzori de securitate",
+        "scope": ""
+      },
+      "note": "Imagini: fotografii din proiect.",
+      "alts": [
+        "Exteriorul HYDE Heritage Thonglor",
+        "Control ORVIBO instalat într‑o locuință",
+        "Detaliu al unui întrerupător instalat"
+      ]
+    },
+    {
+      "id": "marston",
+      "eyebrow": "Comunitate rezidențială",
+      "title": "Marston Living",
+      "text": "Proiectul Marston Living din Sydney aduce în locuințe panouri MixPad, întrerupătoare MixSwitch și încuietori inteligente C1.",
+      "facts": {
+        "location": "Sydney, Australia",
+        "type": "Comunitate rezidențială",
+        "products": "MixPad, MixSwitch, Încuietoarea inteligentă C1",
+        "scope": ""
+      },
+      "note": "Imagini: fotografii din proiect.",
+      "alts": [
+        "Locuințele Marston Living",
+        "Interior la Marston Living",
+        "Panou ORVIBO instalat"
+      ]
+    },
+    {
+      "id": "guomao",
+      "eyebrow": "Comunitate rezidențială inteligentă",
+      "title": "Guomao Xueyuan",
+      "text": "Guomao Xueyuan din Xiamen este o comunitate rezidențială premium cu 1.421 de locuințe echipate cu produse ORVIBO. Imagine: ilustrație a proiectului.",
+      "facts": {
+        "location": "Xiamen, China",
+        "type": "Comunitate rezidențială inteligentă",
+        "scope": "1.421 de locuințe echipate cu produse ORVIBO",
+        "products": "Produse ORVIBO pentru toată casa"
+      },
+      "note": "Imagini: ilustrații de arhitectură furnizate de proiect.",
+      "alts": ["Guomao Xueyuan · ilustrație a proiectului"]
+    },
+    {
+      "id": "gemdale",
+      "eyebrow": "Reședințe premium",
+      "title": "Gemdale Yunshu",
+      "text": "Proiectul rezidențial Gemdale Yunshu din Shanghai include produse ORVIBO pentru toată casa în 456 de locuințe. Imagine: ilustrație a proiectului.",
+      "facts": {
+        "location": "Shanghai, China",
+        "type": "Reședințe premium",
+        "scope": "456 de locuințe cu sistem smart home",
+        "products": "Produse ORVIBO pentru toată casa"
+      },
+      "note": "Imagini: ilustrații de arhitectură furnizate de proiect.",
+      "alts": ["Gemdale Yunshu · ilustrație a proiectului"]
+    }
+  ],
+  "videos": {
+    "eyebrow": "Videoclipuri",
+    "title": "Showroomuri și locuințe finalizate",
+    "lead": "Ziua deschiderii magazinului ORVIBO din Qatar, showroomul din Abu Dhabi și locuințe finalizate de partenerii noștri din Malaezia, de la prima vizită pe șantier până la camerele gata.",
+    "sub": "Locuințe finalizate de parteneri în Malaezia",
+    "note": "Videoclipurile rulează de pe YouTube, de pe canalul ORVIBO și de pe canalele partenerilor noștri.",
+    "items": [
+      {
+        "id": "Wm1DDBC24JM",
+        "place": "Qatar",
+        "caption": "Deschiderea magazinului",
+        "label": "Pornește videoclipul: deschiderea magazinului din Qatar"
+      },
+      {
+        "id": "nwd7PPMcE6g",
+        "place": "Abu Dhabi, EAU",
+        "caption": "Tur al showroomului",
+        "label": "Pornește videoclipul: tur al showroomului din Abu Dhabi"
+      },
+      {
+        "id": "0PIq1W7nWoM",
+        "place": "Casă nouă",
+        "caption": "De la vizita pe șantier la dormitorul finalizat",
+        "label": "Pornește videoclipul: o casă nouă în Malaezia, de la vizita pe șantier la dormitorul finalizat"
+      },
+      {
+        "id": "LFRuYWNN2E4",
+        "place": "Apartament",
+        "caption": "Încuietoarea inteligentă, draperiile și panoul de perete",
+        "label": "Pornește videoclipul: încuietoarea inteligentă, draperiile și panoul de perete dintr‑un apartament din Malaezia"
+      },
+      {
+        "id": "ikd_bHB_OCk",
+        "place": "Apartament",
+        "caption": "Tur cameră cu cameră",
+        "label": "Pornește videoclipul: tur cameră cu cameră al unui apartament din Malaezia"
+      }
+    ]
+  },
+  "refs": {
+    "eyebrow": "Alte referințe",
+    "title": "Alte proiecte cu ORVIBO",
+    "items": [
+      {
+        "title": "Mughni",
+        "place": "Riad, Arabia Saudită"
+      },
+      {
+        "title": "Ansamblu de apartamente",
+        "place": "Riad, Arabia Saudită"
+      },
+      {
+        "title": "Comunitate de vile",
+        "place": "Muscat, Oman"
+      },
+      {
+        "title": "Comunitate cu clădiri joase",
+        "place": "Hanoi, Vietnam"
+      },
+      {
+        "title": "Reședință privată",
+        "place": "Ciudad de México, Mexic"
+      },
+      {
+        "title": "Apartamente de lux",
+        "place": "Batumi, Georgia"
+      },
+      {
+        "title": "Reședințe premium",
+        "place": "Ulaanbaatar, Mongolia"
+      },
+      {
+        "title": "Reședințe de vacanță",
+        "place": "Kyrenia, Cipru"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Plănuiești un proiect asemănător?",
+    "lead": "Spune‑ne la ce lucrezi și îți răspundem în cel mult o zi lucrătoare.",
+    "cta": "Vorbește cu echipa noastră"
+  },
+  "factLabels": {
+    "location": "Locație",
+    "type": "Tip",
+    "scope": "Amploare",
+    "products": "Produse"
+  }
+}

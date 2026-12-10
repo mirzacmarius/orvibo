@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Smart Home Projects Worldwide | ORVIBO",
+    "description": "ORVIBO smart home projects in Dubai, Ho Chi Minh City, Bangkok, Indonesia, the Philippines, Australia and China: apartments, residences and hotels."
+  },
+  "hero": {
+    "eyebrow": "Projects",
+    "title": "Projects delivered with ORVIBO partners",
+    "lead": "Apartments, villas, residences and hotels. Each project below names the place, the scope and the products used."
+  },
+  "cases": [
+    {
+      "id": "harmony",
+      "eyebrow": "Connected residences",
+      "title": "The Harmony",
+      "text": "The Harmony, in Dubai South Residential City, is a six-storey building with 113 apartments. MixPad, smart locks and smart shading bring together control, access and daylight. Images: project illustrations.",
+      "facts": {
+        "location": "Dubai, United Arab Emirates",
+        "type": "Connected residences",
+        "scope": "113 apartments on six floors",
+        "products": "MixPad, Smart locks, Smart shading"
+      },
+      "note": "Images: architectural illustrations provided by the project.",
+      "alts": [
+        "The Harmony · architectural illustration",
+        "The Harmony · interior illustration"
+      ]
+    },
+    {
+      "id": "picity",
+      "eyebrow": "Apartment development",
+      "title": "PiCity High Park",
+      "text": "In District 12 of Ho Chi Minh City, PiCity High Park brings MixPad panels and MixSwitch switches into 900 apartments. The photos show the tower and the controls installed in the homes.",
+      "facts": {
+        "location": "Ho Chi Minh City, Vietnam",
+        "type": "Apartment development",
+        "scope": "900 apartments in the project scope",
+        "products": "MixPad, MixSwitch"
+      },
+      "note": "Images: photos from the project.",
+      "alts": [
+        "Tower C1 at PiCity High Park",
+        "ORVIBO switch installed in an apartment",
+        "Wall controls installed"
+      ]
+    },
+    {
+      "id": "trembesi",
+      "eyebrow": "Hospitality",
+      "title": "Trembesi Hotel",
+      "text": "Trembesi Hotel in BSD City uses MixPad panels, motorized curtains and smart lighting in its rooms and shared spaces.",
+      "facts": {
+        "location": "BSD City, Indonesia",
+        "type": "Hospitality",
+        "products": "MixPad, Motorized curtains, Smart lighting",
+        "scope": ""
+      },
+      "note": "Images: photos from the project.",
+      "alts": ["Trembesi Hotel guest room", "Trembesi Hotel event space"]
+    },
+    {
+      "id": "velaris",
+      "eyebrow": "Premium apartments",
+      "title": "The Velaris Residences",
+      "text": "The Velaris Residences in Pasig includes approximately 400 residences with ORVIBO products: MixSwitch switches, Mini Hub and motion sensors. Image: project illustration.",
+      "facts": {
+        "location": "Pasig, Philippines",
+        "type": "Premium apartments",
+        "scope": "~400 residences in the case scope",
+        "products": "MixSwitch, Mini Hub, Motion sensors"
+      },
+      "note": "Images: architectural illustrations provided by the project.",
+      "alts": ["The Velaris Residences · architectural illustration"]
+    },
+    {
+      "id": "hyde",
+      "eyebrow": "Premium residences",
+      "title": "HYDE Heritage Thonglor",
+      "text": "On Bangkok’s Sukhumvit Road, HYDE Heritage Thonglor brings ORVIBO control into a premium residential setting: MixPad panels, MixSwitch switches and security sensors in the residences.",
+      "facts": {
+        "location": "Bangkok, Thailand",
+        "type": "Premium residences",
+        "products": "MixPad, MixSwitch, Security sensors",
+        "scope": ""
+      },
+      "note": "Images: photos from the project.",
+      "alts": [
+        "HYDE Heritage Thonglor exterior",
+        "ORVIBO control installed in a residence",
+        "Installed wall switch detail"
+      ]
+    },
+    {
+      "id": "marston",
+      "eyebrow": "Residential community",
+      "title": "Marston Living",
+      "text": "The Marston Living project in Sydney brings MixPad panels, MixSwitch switches and C1 smart locks into its homes.",
+      "facts": {
+        "location": "Sydney, Australia",
+        "type": "Residential community",
+        "products": "MixPad, MixSwitch, C1 smart lock",
+        "scope": ""
+      },
+      "note": "Images: photos from the project.",
+      "alts": [
+        "Marston Living homes",
+        "Marston Living interior",
+        "Installed ORVIBO panel"
+      ]
+    },
+    {
+      "id": "guomao",
+      "eyebrow": "Smart residential community",
+      "title": "Guomao Xueyuan",
+      "text": "Guomao Xueyuan in Xiamen is a premium residential community with 1,421 homes fitted with ORVIBO products. Image: project illustration.",
+      "facts": {
+        "location": "Xiamen, China",
+        "type": "Smart residential community",
+        "scope": "1,421 homes fitted with ORVIBO products",
+        "products": "ORVIBO whole-home products"
+      },
+      "note": "Images: architectural illustrations provided by the project.",
+      "alts": ["Guomao Xueyuan · project illustration"]
+    },
+    {
+      "id": "gemdale",
+      "eyebrow": "Premium residences",
+      "title": "Gemdale Yunshu",
+      "text": "The Gemdale Yunshu residential project in Shanghai incorporates ORVIBO whole-home products into 456 fitted homes. Image: project illustration.",
+      "facts": {
+        "location": "Shanghai, China",
+        "type": "Premium residences",
+        "scope": "456 homes with a smart-home system",
+        "products": "ORVIBO whole-home products"
+      },
+      "note": "Images: architectural illustrations provided by the project.",
+      "alts": ["Gemdale Yunshu · project illustration"]
+    }
+  ],
+  "videos": {
+    "eyebrow": "Videos",
+    "title": "Showrooms and finished homes",
+    "lead": "Opening day at the ORVIBO store in Qatar, the showroom in Abu Dhabi, and homes our partners in Malaysia have finished, from the first site visit to the finished rooms.",
+    "sub": "Homes finished by partners in Malaysia",
+    "note": "Videos play from YouTube, on the ORVIBO channel and our partners' channels.",
+    "items": [
+      {
+        "id": "Wm1DDBC24JM",
+        "place": "Qatar",
+        "caption": "Store opening",
+        "label": "Play video: store opening in Qatar"
+      },
+      {
+        "id": "nwd7PPMcE6g",
+        "place": "Abu Dhabi, UAE",
+        "caption": "Showroom walk-through",
+        "label": "Play video: showroom walk-through in Abu Dhabi"
+      },
+      {
+        "id": "0PIq1W7nWoM",
+        "place": "New house",
+        "caption": "From the site visit to the finished bedroom",
+        "label": "Play video: a new house in Malaysia, from the site visit to the finished bedroom"
+      },
+      {
+        "id": "LFRuYWNN2E4",
+        "place": "Condo",
+        "caption": "Smart lock, curtains and the wall panel",
+        "label": "Play video: smart lock, curtains and the wall panel in a condo in Malaysia"
+      },
+      {
+        "id": "ikd_bHB_OCk",
+        "place": "Condo",
+        "caption": "Room-by-room walk-through",
+        "label": "Play video: room-by-room walk-through of a condo in Malaysia"
+      }
+    ]
+  },
+  "refs": {
+    "eyebrow": "More references",
+    "title": "Other projects with ORVIBO",
+    "items": [
+      {
+        "title": "Mughni",
+        "place": "Riyadh, Saudi Arabia"
+      },
+      {
+        "title": "Apartment development",
+        "place": "Riyadh, Saudi Arabia"
+      },
+      {
+        "title": "Villa community",
+        "place": "Muscat, Oman"
+      },
+      {
+        "title": "Low-rise community",
+        "place": "Hanoi, Vietnam"
+      },
+      {
+        "title": "Private residence",
+        "place": "Mexico City, Mexico"
+      },
+      {
+        "title": "High-end apartments",
+        "place": "Batumi, Georgia"
+      },
+      {
+        "title": "Premium residences",
+        "place": "Ulaanbaatar, Mongolia"
+      },
+      {
+        "title": "Resort residences",
+        "place": "Kyrenia, Cyprus"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Planning a similar project?",
+    "lead": "Tell us what you're working on, and we'll reply within one business day.",
+    "cta": "Talk to our team"
+  },
+  "factLabels": {
+    "location": "Location",
+    "type": "Type",
+    "scope": "Scope",
+    "products": "Products"
+  }
+}

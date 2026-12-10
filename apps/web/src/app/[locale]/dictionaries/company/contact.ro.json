@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "title": "Contact ORVIBO",
+    "description": "Contactează echipa internațională ORVIBO pentru distribuție, proiecte și întrebări despre produse. WhatsApp, e-mail și formular de contact."
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Vorbește cu echipa internațională ORVIBO",
+    "lead": "Pentru parteneriate, proiecte și întrebări despre produse. Răspundem în cel mult o zi lucrătoare."
+  },
+  "inquiry": {
+    "eyebrow": "Contact",
+    "title": "Trimite‑ne un mesaj",
+    "lead": "Distribuitor, instalator, dezvoltator sau hotel: spune‑ne la ce lucrezi. Răspundem în cel mult o zi lucrătoare, iar proprietarilor de locuințe le recomandăm un partener local.",
+    "ways": [
+      {
+        "label": "WhatsApp",
+        "value": "+86 181 2624 1078"
+      },
+      {
+        "label": "E‑mail pentru afaceri",
+        "value": "sales@orvibo.com"
+      },
+      {
+        "label": "Sediul central",
+        "value": "Etajul 7, East Tower, Galaxy World Twin Towers, districtul Longgang, Shenzhen, China"
+      }
+    ]
+  },
+  "emails": [
+    {
+      "title": "Colaborări de afaceri",
+      "text": "Distribuție, proiecte și parteneriate.",
+      "email": "sales@orvibo.com"
+    },
+    {
+      "title": "Marketing",
+      "text": "Presă, evenimente și colaborări de brand.",
+      "email": "marketing@orvibo.com"
+    },
+    {
+      "title": "Relații cu clienții",
+      "text": "Ajutor pentru produsele deja instalate.",
+      "email": "support@orvibo.com"
+    }
+  ]
+}

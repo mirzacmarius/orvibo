@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Despre ORVIBO: producător de sisteme smart home din 2011",
+    "description": "ORVIBO proiectează și produce sisteme de casă inteligentă în Shenzhen din 2011: peste 4,5 milioane de locuințe, peste 500 de proiecte imobiliare, peste 100 de țări, 17 premii iF."
+  },
+  "hero": {
+    "eyebrow": "Despre ORVIBO",
+    "title": "Sisteme de casă inteligentă, proiectate în Shenzhen din 2011",
+    "lead": "ORVIBO proiectează și produce sisteme de casă inteligentă: panouri de control, întrerupătoare, iluminat, motoare pentru draperii, încuietori, senzori și climatizare, care funcționează împreună într‑o singură aplicație.",
+    "text": "ORVIBO a fost înființată în Shenzhen în 2011. A pornit cu dispozitive inteligente individuale și a ajuns la sisteme pentru toată casa, de la panourile de control MixPad la MixStation pentru aer condiționat, încălzire în pardoseală și apă caldă. Astăzi, sistemele ORVIBO funcționează în case, blocuri de apartamente și hoteluri din peste 100 de țări și regiuni.",
+    "alt": "Sediul ORVIBO"
+  },
+  "numbers": {
+    "eyebrow": "În cifre",
+    "title": "ORVIBO astăzi",
+    "items": [
+      {
+        "value": "4,5 mil.+",
+        "label": "locuințe deservite în toată lumea"
+      },
+      {
+        "value": "100+",
+        "label": "țări și regiuni"
+      },
+      {
+        "value": "500+",
+        "label": "proiecte imobiliare cu sisteme ORVIBO"
+      },
+      {
+        "value": "17",
+        "label": "premii iF Design"
+      }
+    ]
+  },
+  "abroad": {
+    "eyebrow": "Cum lucrăm în afara Chinei",
+    "title": "Parteneri locali, susținuți de la sediul central",
+    "lead": "În afara Chinei, ORVIBO lucrează cu distribuitori, integratori și instalatori care vând, instalează și întrețin sistemele pe piața lor.",
+    "text": "Echipa noastră din Shenzhen îi ajută pe parteneri să transforme planurile în liste de dispozitive și le instruiește echipele de vânzări și de instalare. Partenerii locali instalează și întrețin sistemele și rezolvă cazurile de service prin Partner Hub.",
+    "alt": "Parteneri locali, susținuți de la sediul central"
+  },
+  "solutions": {
+    "eyebrow": "Soluții",
+    "title": "Gândite pentru felul în care lucrezi",
+    "link": "Descoperă soluțiile",
+    "cards": [
+      {
+        "eyebrow": "Dezvoltatori",
+        "title": "Dă‑le cumpărătorilor un motiv să‑ți aleagă clădirea",
+        "text": "Planificăm sistemul pornind de la planurile tale, așa că fiecare apartament e definit înainte de începerea construcției: de la 113 apartamente la The Harmony în Dubai la 900 la PiCity High Park în Ho Chi Minh City.",
+        "more": "Vezi soluția",
+        "alt": "Dezvoltatori"
+      },
+      {
+        "eyebrow": "Hoteluri",
+        "title": "Camere pe placul oaspeților și costuri pe care le controlezi",
+        "text": "Un singur panou lângă pat comandă luminile, draperiile și aerul condiționat. Când camera e goală, luminile și aerul condiționat se opresc singure.",
+        "more": "Vezi soluția",
+        "alt": "Hoteluri"
+      },
+      {
+        "eyebrow": "Proprietari de locuințe",
+        "title": "Vino acasă într‑o casă pregătită pentru tine",
+        "text": "Luminile se aprind, draperiile se închid, iar aerul condiționat e deja reglat.",
+        "more": "Vezi soluția",
+        "alt": "Proprietari de locuințe"
+      }
+    ]
+  },
+  "awards": {
+    "eyebrow": "Recunoaștere",
+    "title": "Premii",
+    "items": [
+      {
+        "value": "17",
+        "label": "premii iF Design pentru produsele ORVIBO"
+      },
+      {
+        "value": "80+",
+        "label": "premii internaționale de design de produs"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Vorbește cu echipa noastră internațională",
+    "lead": "Spune‑ne la ce lucrezi și îți răspundem în cel mult o zi lucrătoare.",
+    "cta": "Vorbește cu echipa noastră"
+  }
+}

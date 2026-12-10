@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Suport: aplicația ORVIBO Home, întrebări frecvente și service",
+    "description": "Suport ORVIBO: descarcă aplicația ORVIBO Home, citește întrebările frecvente și obține service prin partenerul tău local sau prin echipa noastră internațională."
+  },
+  "hero": {
+    "eyebrow": "Suport",
+    "title": "Ajutor pentru produsele ORVIBO",
+    "lead": "Configurează aplicația, găsește răspunsuri sau contactează echipa potrivită pentru service."
+  },
+  "cards": [
+    {
+      "title": "Aplicația ORVIBO Home",
+      "text": "Adaugă dispozitive, creează scene și controlează‑ți casa de oriunde.",
+      "buttons": ["App Store", "Google Play"]
+    },
+    {
+      "title": "Service pentru instalația ta",
+      "text": "Instalatorul sau partenerul tău local asigură service la fața locului. Dacă nu reușești să‑l contactezi, trimite‑ne o cerere cu țara ta și produsul.",
+      "buttons": ["Cere asistență", "support@orvibo.com"]
+    },
+    {
+      "title": "Parteneri și instalatori",
+      "text": "Întrebările tehnice, fișele tehnice și cazurile de service ale partenerilor trec prin Partner Hub sau prin echipa noastră de suport.",
+      "buttons": ["support@orvibo.com"]
+    }
+  ],
+  "faq": {
+    "eyebrow": "Întrebări frecvente",
+    "title": "Întrebări frecvente",
+    "items": [
+      {
+        "q": "De unde pot cumpăra ORVIBO?",
+        "a": "ORVIBO vinde prin distribuitori locali și parteneri de instalare. Trimite‑ne o cerere cu țara și orașul tău și te punem în legătură cu partenerul potrivit sau îți răspundem direct dacă în zona ta nu există încă un partener."
+      },
+      {
+        "q": "Vindeți direct proprietarilor de locuințe?",
+        "a": "Proiectele sunt instalate de parteneri locali, care asigură și service la fața locului. Proprietarii de locuințe ne pot trimite o cerere și îi punem în legătură cu un partener."
+      },
+      {
+        "q": "Se poate instala ORVIBO într‑o casă existentă?",
+        "a": "Da. Întrerupătoarele și panourile există în formatele 86 și 120, pentru dozele obișnuite, iar încuietorile, motoarele pentru draperii și senzorii se montează fără lucrări de construcție. Instalatorul verifică întâi instalația electrică."
+      },
+      {
+        "q": "Produsele au nevoie de un hub?",
+        "a": "Panourile MixPad sunt gateway pentru dispozitivele ORVIBO Zigbee, așa că în majoritatea caselor un MixPad este și hub, și panou de control."
+      },
+      {
+        "q": "Ce se întâmplă dacă pică internetul?",
+        "a": "Întrerupătoarele și panourile continuă să comande luminile local, iar încuietorile inteligente se deschid cu amprenta, codul, cardul sau cheia, fără internet."
+      },
+      {
+        "q": "Ce aplicație folosesc produsele?",
+        "a": "Aplicația ORVIBO Home pentru iOS și Android, pentru configurare, scene și control de la distanță."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Mai ai nevoie de ajutor?",
+    "lead": "Spune‑ne produsul și ce s‑a întâmplat, iar noi îți răspundem în cel mult o zi lucrătoare.",
+    "cta": "Cere asistență"
+  }
+}

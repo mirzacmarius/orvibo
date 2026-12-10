@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Smart Home Solutions for Homes, Developers and Hotels | ORVIBO",
+    "description": "ORVIBO smart home solutions for villas, apartment developments and hotels: panels, switches, lighting, curtains, locks, sensors and climate control."
+  },
+  "hero": {
+    "title": "Smart systems for every type of project",
+    "lead": "The same ORVIBO products, packaged for a single home, a residential development or a hotel."
+  },
+  "alt": "Glass villa at dusk with ORVIBO lighting",
+  "cards": [
+    {
+      "tag": "Homes and villas",
+      "title": "Whole-home control for villas and apartments",
+      "more": "See the solution"
+    },
+    {
+      "tag": "Apartments and developments",
+      "title": "Smart apartments at project scale",
+      "more": "See the solution"
+    },
+    {
+      "tag": "Hotels and serviced apartments",
+      "title": "Guest rooms that are simple to use",
+      "more": "See the solution"
+    }
+  ],
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Planning a project?",
+    "lead": "Tell us what you're working on, and we'll reply within one business day.",
+    "cta": "Talk to our team"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "crumbs": {
+    "home": "Home",
+    "label": "Breadcrumb"
+  },
+  "whatsapp": "WhatsApp",
+  "whatsappHello": "Hello ORVIBO, I found you on orvibo.ro.",
+  "productDetails": "Details",
+  "productInquiry": "Request a quote",
+  "allProducts": "All products",
+  "form": {
+    "title": "Tell us about your project",
+    "note": "Our international team replies within one business day.",
+    "fields": {
+      "bussiness": {
+        "label": "I am a",
+        "error": "Select your business type.",
+        "options": [
+          "Choose one",
+          "Distributor",
+          "Installer / Integrator",
+          "Builder / Developer",
+          "Hotel / Hospitality",
+          "Designer / Architect",
+          "Online Seller",
+          "Telecom Operator",
+          "Homeowner",
+          "Other"
+        ]
+      },
+      "name": {
+        "label": "Name",
+        "error": "Enter your name."
+      },
+      "company": {
+        "label": "Company",
+        "error": "Please check this field."
+      },
+      "email": {
+        "label": "Email",
+        "error": "Enter your email address."
+      },
+      "phone": {
+        "label": "Phone",
+        "error": "Enter a phone number, including the country code."
+      },
+      "country": {
+        "label": "Country / city",
+        "error": "Enter your country or city."
+      },
+      "app": {
+        "label": "WhatsApp",
+        "error": "Please check this field.",
+        "placeholder": "If different from phone"
+      },
+      "remarks": {
+        "label": "What do you need?",
+        "error": "Tell us briefly what you need.",
+        "placeholder": "Project type, products, quantities or questions"
+      }
+    },
+    "consent": "By sending this form you agree that ORVIBO uses your details to answer your inquiry.",
+    "privacy": "Privacy notice",
+    "send": "SEND",
+    "success": {
+      "title": "Thank you！",
+      "desc": "Your form has been submitted.",
+      "text": "Our international team will contact you within one business day. For a faster answer, message us on WhatsApp."
+    },
+    "sendWhatsapp": "Send on WhatsApp",
+    "required": "required",
+    "mailSubject": "Inquiry from orvibo.ro: {type}",
+    "mailIntro": "Hello ORVIBO team,",
+    "fromPage": "Sent from: {page}",
+    "opened": {
+      "title": "Your message is ready",
+      "desc": "We opened it in your email app.",
+      "text": "Press Send there to deliver it to our international team; it replies within one business day. If no email app opened, write to {email} or message us on WhatsApp.",
+      "again": "Edit the message"
+    }
+  }
+}

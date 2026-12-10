@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "Smart Home for Villas and Apartments | ORVIBO",
+    "description": "Whole-home control for villas and apartments with ORVIBO: MixPad panels, smart switches, lighting, curtains, locks and sensors, installed by local partners."
+  },
+  "hero": {
+    "eyebrow": "Homes and villas",
+    "title": "A home that runs on a few clear buttons",
+    "lead": "One panel per room, switches that match the interior, and scenes for arriving, leaving and sleeping. Installed by a local ORVIBO partner.",
+    "buttons": ["Find a local partner", "Become a Partner"]
+  },
+  "rooms": {
+    "eyebrow": "Room by room",
+    "title": "What goes where",
+    "items": [
+      {
+        "title": "Living room",
+        "text": "MixPad 7 or MixPad 12 shows the state of the home and runs scenes for TV, dinner and guests."
+      },
+      {
+        "title": "Bedrooms",
+        "text": "MixPad 4 by the bed controls lights, curtains and the air conditioner; a smart button can run Good night."
+      },
+      {
+        "title": "Entrance",
+        "text": "A smart lock with fingerprint or face recognition; Leave home turns off the lights and air conditioning and switches on door and motion alerts."
+      },
+      {
+        "title": "Lighting",
+        "text": "Anti-glare spotlights and ceiling lights with dimming, grouped by scene instead of by switch."
+      }
+    ]
+  },
+  "day": {
+    "eyebrow": "Everyday scenes",
+    "title": "What one system does in a day",
+    "lead": "Scenes link several devices, so owners use a few clear buttons instead of a wall of switches.",
+    "steps": [
+      {
+        "time": "08:30",
+        "title": "Leave home",
+        "items": [
+          "One tap on the panel by the door",
+          "Lights and air conditioning turn off",
+          "Door and motion sensors start reporting to your phone"
+        ]
+      },
+      {
+        "time": "14:00",
+        "title": "While you are away",
+        "items": [
+          "A water leak or smoke alarm sends an alert at once",
+          "Cameras record when someone is detected",
+          "Lights can run a schedule so the home looks lived in"
+        ]
+      },
+      {
+        "time": "19:00",
+        "title": "Arrive home",
+        "items": [
+          "The door unlocks with fingerprint, face or code",
+          "Entry lights turn on and curtains open",
+          "The air conditioner starts before you reach the living room"
+        ]
+      },
+      {
+        "time": "23:00",
+        "title": "Good night",
+        "items": [
+          "Curtains close and lights dim to off",
+          "At night, motion turns the hallway light on at low brightness",
+          "The bedroom stays at the temperature you set"
+        ]
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "Popular in homes",
+    "title": "Where most homes start",
+    "link": "All products"
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Before you start",
+    "items": [
+      {
+        "q": "Where can I buy ORVIBO?",
+        "a": "ORVIBO sells through local distributors and installation partners. Send an inquiry with your country and city and we will connect you with the right partner, or answer directly if there is no partner in your area yet."
+      },
+      {
+        "q": "Do you sell to homeowners directly?",
+        "a": "Projects are installed by local partners, who also provide on-site service. Homeowners can send an inquiry and we will put them in touch with a partner."
+      },
+      {
+        "q": "Can ORVIBO be installed in an existing home?",
+        "a": "Yes. Switches and panels come in 86-type and 120-type formats for common wall boxes, and locks, curtain motors and sensors install without building work. Your installer checks the wiring first."
+      },
+      {
+        "q": "Do the products need a hub?",
+        "a": "MixPad panels work as the gateway for ORVIBO Zigbee devices, so most homes use a MixPad as the hub as well as the control panel."
+      },
+      {
+        "q": "What happens if the internet goes down?",
+        "a": "Wall switches and panels keep controlling lights locally, and smart locks open with fingerprint, code, card or key without internet."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Planning a project?",
+    "lead": "Tell us what you're working on, and we'll reply within one business day.",
+    "cta": "Talk to our team"
+  }
+}
