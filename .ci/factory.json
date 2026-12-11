@@ -10,6 +10,7 @@
   },
   "gate": {
     "budgetSeconds": 300,
+    "failRetries": 0,
     "checks": [
       {
         "id": "checks",

@@ -59,7 +59,9 @@ CI is [heavy](https://github.com/pnkfluffy/heavy) on Marius's Mac, as for devize
 `.ci/setup-mac.sh` sets it up) it tests each open pull request into `main` (merged into `main`) with the checks of `.ci/factory.json`
 (`checks`: lint, typecheck and format; `build`), and posts the commit status `ci-cd/gate` on the PR's head. It runs only the
 PRs that Marius's login opened and pushed, never forks. Running it costs nothing, but it runs only while
-the Mac is awake: a `pending` that lasts means the Mac sleeps or is off.
+the Mac is awake: a `pending` that lasts means the Mac sleeps or is off. A failed check is final:
+`"failRetries": 0` in the factory turns off heavy's one retry, so a check that fails only sometimes
+shows up as a red gate to fix, not as a pass "on retry".
 
 `bun lint` exists only in Bun's canary builds so far, so `lint:code` runs one pinned canary with
 `bunx bun@1.4.5-canary.20261210.1 lint`; everything else uses the Bun in `packageManager`. Every rule
